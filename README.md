@@ -7,6 +7,7 @@
 | Skill | 版本 | 用途 |
 | --- | --- | --- |
 | [self-improvement](self-improvement/SKILL.md) | `3.0.24-lite.1` | 把重要报错、用户纠正和已验证的经验写入当前项目，方便以后查找和复用。 |
+| [playwright-cli](playwright-cli/SKILL.md) | `0.1.27`（CLI） | 操作浏览器、复现网页问题、检查页面和网络请求，以及编写回归测试。 |
 | [universal-file-converter](universal-file-converter/SKILL.md) | `1.0.4` | 批量处理 PDF、图片和结构化数据，以及从 Word、Excel、PPT 中提取内容。 |
 
 ### 项目经验记录 · `self-improvement`
@@ -28,3 +29,13 @@
 在 Codex 中可以这样调用：`$universal-file-converter 把 report.pdf 的第 1–3 页转成 PNG。`
 
 来源为 [ReadyKit 在 SkillHub 发布的版本](https://skillhub.cn/skills/user_0a920786/universal-file-converter)。转换范围和依赖见[支持矩阵](universal-file-converter/references/matrix.md)。
+
+### 网页自动化 · `playwright-cli`
+
+- 在浏览器中打开页面、点击按钮、填写表单、读取结果和截图。
+- 用控制台、网络请求和操作追踪复现网页问题，也可以把常用流程写成 Playwright 测试。
+- 运行前需准备 Playwright CLI 和受支持的浏览器。当前收录的 Skill 来自 CLI `0.1.27` 对应的源码。
+
+在 Codex 中可以这样调用：`$playwright-cli 打开本地工作台，检查省钱日报的文章预览。`
+
+来源为 [Microsoft Playwright CLI](https://github.com/microsoft/playwright-cli/tree/d699ce8a1bab86b75e25caf3c465b821b1ca24a1/skills/playwright-cli)，遵循 [Apache-2.0 许可证](playwright-cli/LICENSE)。
