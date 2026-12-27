@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [self-improvement](self-improvement/SKILL.md) | `3.0.24-lite.1` | 把重要报错、用户纠正和已验证的经验写入当前项目，方便以后查找和复用。 |
 | [playwright-cli](playwright-cli/SKILL.md) | `0.1.27`（CLI） | 操作浏览器、复现网页问题、检查页面和网络请求，以及编写回归测试。 |
+| [skill-installer](skill-installer/SKILL.md) | Codex 内置版 | 列出可安装的 Skills，并从 OpenAI 精选目录或指定 GitHub 仓库安装 Skill。 |
 | [universal-file-converter](universal-file-converter/SKILL.md) | `1.0.4` | 批量处理 PDF、图片和结构化数据，以及从 Word、Excel、PPT 中提取内容。 |
 
 ### 项目经验记录 · `self-improvement`
@@ -39,3 +40,11 @@
 在 Codex 中可以这样调用：`$playwright-cli 打开本地工作台，检查省钱日报的文章预览。`
 
 来源为 [Microsoft Playwright CLI](https://github.com/microsoft/playwright-cli/tree/d699ce8a1bab86b75e25caf3c465b821b1ca24a1/skills/playwright-cli)，遵循 [Apache-2.0 许可证](playwright-cli/LICENSE)。
+
+### 安装 Skill · `skill-installer`
+
+- 列出 OpenAI 精选目录里的可安装 Skills，标明已安装项。
+- 根据 GitHub 仓库或目录链接安装指定 Skill。安装脚本会检查目标目录，避免覆盖现有 Skill。
+- 在 Codex 中可以这样调用：`$skill-installer 列出可以安装的 Skills。`
+
+来源为 [OpenAI Codex 内置 Skill](https://github.com/openai/skills/tree/main/skills/.system/skill-installer)，随附 [Apache-2.0 许可证](skill-installer/LICENSE.txt)。
