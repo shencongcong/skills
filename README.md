@@ -9,6 +9,7 @@
 | [self-improvement](self-improvement/SKILL.md) | `3.0.24-lite.1` | 把重要报错、用户纠正和已验证的经验写入当前项目，方便以后查找和复用。 |
 | [playwright-cli](playwright-cli/SKILL.md) | `0.1.27`（CLI） | 操作浏览器、复现网页问题、检查页面和网络请求，以及编写回归测试。 |
 | [skill-installer](skill-installer/SKILL.md) | Codex 内置版 | 列出可安装的 Skills，并从 OpenAI 精选目录或指定 GitHub 仓库安装 Skill。 |
+| [wechat-draft](wechat-draft/SKILL.md) | 自建版 | 将已有文章与封面存入指定公众号的草稿箱，并读回核对标题、正文和封面。 |
 | [universal-file-converter](universal-file-converter/SKILL.md) | `1.0.4` | 批量处理 PDF、图片和结构化数据，以及从 Word、Excel、PPT 中提取内容。 |
 
 ### 项目经验记录 · `self-improvement`
@@ -48,3 +49,11 @@
 - 在 Codex 中可以这样调用：`$skill-installer 列出可以安装的 Skills。`
 
 来源为 [OpenAI Codex 内置 Skill](https://github.com/openai/skills/tree/main/skills/.system/skill-installer)，随附 [Apache-2.0 许可证](skill-installer/LICENSE.txt)。
+
+### 微信公众号草稿 · `wechat-draft`
+
+- 使用已有文章和封面，保存前核对公众号的真实账号与 AppID。
+- 用工作台或已授权的公众号连接存入草稿，读回确认内容。重试前先查现有草稿，避免重复创建。
+- 在 Codex 中可说：`$wechat-draft 把这篇文章和封面存入我指定的公众号草稿箱，并核对结果。`
+
+工作台接入细节见[接口与核验方法](wechat-draft/references/workbench.md)。
