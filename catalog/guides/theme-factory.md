@@ -6,6 +6,8 @@
 
 Skill ID：`theme-factory`
 
+[打开 Agent 使用的 SKILL.md](../../theme-factory/SKILL.md)
+
 给一组文档、网页或演示统一主题。明确色值、字体角色和常见应用，便于后续素材保持一致。
 
 ## 适用场景

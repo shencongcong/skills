@@ -6,6 +6,8 @@
 
 Skill ID：`ppt-generator`
 
+[打开 Agent 使用的 SKILL.md](../../ppt-generator/SKILL.md)
+
 把一份已经有材料的大纲变成可继续修改的演示文稿。先确定听众、讲述顺序和时长，再决定哪些内容上屏、哪些内容留在讲稿里。
 
 ## 适用场景

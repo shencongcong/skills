@@ -6,6 +6,8 @@
 
 Skill ID：`baoyu-format-markdown`
 
+[打开 Agent 使用的 SKILL.md](../../baoyu-format-markdown/SKILL.md)
+
 适合给已有中文稿件梳理标题、列表、引文和重点段落。输出是排好结构的 Markdown，可以先在本地校对，准备发布时再做公众号预览。
 
 ## 适用场景

@@ -6,6 +6,8 @@
 
 Skill ID：`wewrite-write`
 
+[打开 Agent 使用的 SKILL.md](../../wewrite-write/SKILL.md)
+
 把主题、素材和目标读者变成一篇有结构的长文。先将核心主张与证据对齐，再把选择和例子写完整。
 
 ## 适用场景

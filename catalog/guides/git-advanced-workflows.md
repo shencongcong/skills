@@ -6,6 +6,8 @@
 
 Skill ID：`git-advanced-workflows`
 
+[打开 Agent 使用的 SKILL.md](../../git-advanced-workflows/SKILL.md)
+
 Git 有不同工具处理不同问题。想挑一个修复到另一条分支、定位哪个提交引入回归，或找回移动分支前的提交时，先判断处于哪类情况。
 
 ## 适用场景

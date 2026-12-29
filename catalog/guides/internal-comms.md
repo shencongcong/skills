@@ -6,6 +6,8 @@
 
 Skill ID：`internal-comms`
 
+[打开 Agent 使用的 SKILL.md](../../internal-comms/SKILL.md)
+
 把杂乱的团队信息写成可发送给成员核对的内部通知、周报或 FAQ。突出事项、负责人和时间。
 
 ## 适用场景

@@ -6,6 +6,8 @@
 
 Skill ID：`content-research-writer`
 
+[打开 Agent 使用的 SKILL.md](../../content-research-writer/SKILL.md)
+
 将不同来源的材料整理成可查证的文章。对于数字、引用和案例保留出处，方便写完后重查。
 
 ## 适用场景

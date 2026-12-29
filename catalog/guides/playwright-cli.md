@@ -6,6 +6,8 @@
 
 Skill ID：`playwright-cli`
 
+[打开 Agent 使用的 SKILL.md](../../playwright-cli/SKILL.md)
+
 用 Playwright CLI 对自己维护的网页做交互检查。先明确页面、输入和预期结果，再用浏览器实际走一遍，留下可复核的步骤、截图或测试结果。
 
 ## 适用场景

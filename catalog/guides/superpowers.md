@@ -6,6 +6,8 @@
 
 Skill ID：`superpowers`
 
+[打开 Agent 使用的 SKILL.md](../../superpowers/SKILL.md)
+
 将开发任务串成需求确认、计划、实现和验证。适合涉及多个文件、需要区分产品决定和技术步骤的工作。
 
 ## 适用场景

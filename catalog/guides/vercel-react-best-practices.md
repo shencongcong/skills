@@ -6,6 +6,8 @@
 
 Skill ID：`vercel-react-best-practices`
 
+[打开 Agent 使用的 SKILL.md](../../vercel-react-best-practices/SKILL.md)
+
 检查 React 或 Next.js 项目中可能拖慢加载和更新的代码。先根据调用关系找热点，再用观测数据确认。
 
 ## 适用场景

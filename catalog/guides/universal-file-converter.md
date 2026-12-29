@@ -6,6 +6,8 @@
 
 Skill ID：`universal-file-converter`
 
+[打开 Agent 使用的 SKILL.md](../../universal-file-converter/SKILL.md)
+
 适合在本地批量转换常见文件，例如把 PDF 页面导出为图片、拆合 PDF，或在 CSV 和 JSON 之间转换。Office 文档的内容提取与保留原版式的转换是不同任务，选操作前先看仓库的支持矩阵。
 
 ## 适用场景

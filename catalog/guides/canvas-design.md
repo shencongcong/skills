@@ -6,6 +6,8 @@
 
 Skill ID：`canvas-design`
 
+[打开 Agent 使用的 SKILL.md](../../canvas-design/SKILL.md)
+
 为明确主题制作静态海报或视觉稿。把时间、地点等行动信息和装饰分层，方便实际发布和检查。
 
 ## 适用场景

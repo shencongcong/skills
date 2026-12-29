@@ -6,6 +6,8 @@
 
 Skill ID：`convert-documents-to-markdown`
 
+[打开 Agent 使用的 SKILL.md](../../convert-documents-to-markdown/SKILL.md)
+
 把办公文档转换成可搜索、可引用的 Markdown。适合把内容放入笔记库，转换后需要核对表格、脚注和图注。
 
 ## 适用场景

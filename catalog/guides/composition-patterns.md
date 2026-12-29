@@ -6,6 +6,8 @@
 
 Skill ID：`composition-patterns`
 
+[打开 Agent 使用的 SKILL.md](../../composition-patterns/SKILL.md)
+
 组件要在多个页面用不同方式显示时，可以把标题区、内容区和操作区等部分设计成可组合结构。
 
 ## 适用场景

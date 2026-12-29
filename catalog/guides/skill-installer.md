@@ -6,6 +6,8 @@
 
 Skill ID：`skill-installer`
 
+[打开 Agent 使用的 SKILL.md](../../skill-installer/SKILL.md)
+
 用于在 Codex 中发现和安装 Skill。可以先查看官方精选目录，也可以给出具体的 GitHub 仓库和目录。安装前核对名称、来源和已有条目，安装后验证 Codex 能找到它。
 
 ## 适用场景

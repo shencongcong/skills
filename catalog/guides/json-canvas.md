@@ -6,6 +6,8 @@
 
 Skill ID：`json-canvas`
 
+[打开 Agent 使用的 SKILL.md](../../json-canvas/SKILL.md)
+
 将概念关系做成可编辑的 JSON Canvas。用分组、节点和连线表达结构，适合后续在画布里移动和补充。
 
 ## 适用场景

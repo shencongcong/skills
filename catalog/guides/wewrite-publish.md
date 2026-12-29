@@ -6,6 +6,8 @@
 
 Skill ID：`wewrite-publish`
 
+[打开 Agent 使用的 SKILL.md](../../wewrite-publish/SKILL.md)
+
 把成稿排成适合微信公众号的 HTML。可先核对本地预览，有适用接口权限时再写入草稿箱。
 
 ## 适用场景

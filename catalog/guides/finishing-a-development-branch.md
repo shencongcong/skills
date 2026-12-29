@@ -6,6 +6,8 @@
 
 Skill ID：`finishing-a-development-branch`
 
+[打开 Agent 使用的 SKILL.md](../../finishing-a-development-branch/SKILL.md)
+
 把功能做完后的收尾查清楚，比如测试是否通过、改动是否已经提交、目标分支是哪条，以及这次适合走哪种交付方式。
 
 ## 适用场景

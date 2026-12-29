@@ -6,6 +6,8 @@
 
 Skill ID：`code-review`
 
+[打开 Agent 使用的 SKILL.md](../../code-review/SKILL.md)
+
 按项目标准和需求两条线看当前改动，把可复现的行为问题反馈给作者。
 
 ## 适用场景

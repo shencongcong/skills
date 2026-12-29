@@ -6,6 +6,8 @@
 
 Skill ID：`srt-whiteboard-animation`
 
+[打开 Agent 使用的 SKILL.md](../../srt-whiteboard-animation/SKILL.md)
+
 将一段带时间码的 SRT 变成白板解说动画。重点是画面随旁白步骤出现，让读者能跟上解释。
 
 ## 适用场景

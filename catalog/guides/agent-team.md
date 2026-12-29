@@ -6,6 +6,8 @@
 
 Skill ID：`agent-team`
 
+[打开 Agent 使用的 SKILL.md](../../agent-team/SKILL.md)
+
 将一个复杂任务按角色分工，并规定如何交接和复核。适合先确定依赖与合并规则，再并行推进相互独立的部分。
 
 ## 适用场景

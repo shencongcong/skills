@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 const assert = require('node:assert/strict')
-const { mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } = require('node:fs')
+const { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } = require('node:fs')
 const { join, resolve } = require('node:path')
 
 const projectArgument = process.argv[2]
@@ -59,6 +59,7 @@ const entries = skills.map((skill) => {
     ...(hasText(requirements) ? { requirements } : {}),
     source,
     guidePath: `guides/${id}.md`,
+    ...(existsSync(join(catalogDirectory, '..', id, 'SKILL.md')) ? { skillPath: `../${id}/SKILL.md` } : {}),
     guide: {
       overview: guide.overview,
       scenarios: guide.scenarios,
@@ -107,6 +108,7 @@ function renderGuide(entry) {
     `# ${escapeMarkdown(title)}`, '',
     `分类：${categoryById.get(category).name}`, '',
     `Skill ID：\`${id}\``, '',
+    ...(entry.skillPath ? [`[打开 Agent 使用的 SKILL.md](../${entry.skillPath})`, ''] : []),
     guide.overview, '',
     '## 适用场景', '', ...guide.scenarios.map((text) => `- ${text}`), '',
     '## 开始前准备', '', ...preparation.map((text) => `- ${text}`), '',
@@ -128,6 +130,7 @@ const indexLines = [
   '# Skill 好用指南', '',
   `微信小程序「Skill 好用指南」的公开目录，共 **${entries.length} 个 AI Skills**。每条包含中文使用指南、可复制的示例和 GitHub 来源。`, '',
   '[返回个人 Skills 仓库](../README.md) · [查看 JSON 数据](skills.json)', '',
+  '表中的 SKILL.md 是给 Agent 加载的工作流程。安装时使用对应的完整目录，浏览用途和示例可直接打开中文指南。', '',
   '## 按使用场景查找', '',
 ]
 for (const scene of scenes) {
@@ -142,9 +145,10 @@ for (const scene of scenes) {
 indexLines.push('## 按分类浏览全部技能', '')
 for (const { id, name } of categoryById.values()) {
   const items = entries.filter(({ category }) => category === id)
-  indexLines.push(`### ${name}（${items.length}）`, '', '| Skill | 用途 | 来源 |', '| --- | --- | --- |')
+  indexLines.push(`### ${name}（${items.length}）`, '', '| Skill 指南 | 用途 | 安装文件 | 来源 |', '| --- | --- | --- | --- |')
   for (const entry of items) {
-    indexLines.push(`| [${tableCell(entry.title)}](${entry.guidePath}) | ${tableCell(entry.summary)} | [GitHub](${entry.source}) |`)
+    const installLink = entry.skillPath ? `[SKILL.md](${entry.skillPath})` : '待整理'
+    indexLines.push(`| [${tableCell(entry.title)}](${entry.guidePath}) | ${tableCell(entry.summary)} | ${installLink} | [上游](${entry.source}) |`)
   }
   indexLines.push('')
 }

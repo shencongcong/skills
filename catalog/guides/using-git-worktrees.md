@@ -6,6 +6,8 @@
 
 Skill ID：`using-git-worktrees`
 
+[打开 Agent 使用的 SKILL.md](../../using-git-worktrees/SKILL.md)
+
 开发做到一半时，可以为紧急修复另开一套工作目录。两个目录分别检出相应分支，方便独立运行和检查。
 
 ## 适用场景

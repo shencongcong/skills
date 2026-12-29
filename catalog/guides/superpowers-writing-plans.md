@@ -6,6 +6,8 @@
 
 Skill ID：`superpowers-writing-plans`
 
+[打开 Agent 使用的 SKILL.md](../../superpowers-writing-plans/SKILL.md)
+
 将已确认设计整理成可交接的实施步骤。每项计划要指出改变的文件、依赖和可执行的验证。
 
 ## 适用场景

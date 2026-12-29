@@ -6,6 +6,8 @@
 
 Skill ID：`qwen3-asr-assistant`
 
+[打开 Agent 使用的 SKILL.md](../../qwen3-asr-assistant/SKILL.md)
+
 把录音整理成能够回查的文字稿。对专有名词、重叠声音和听不清的片段保留标记，便于人工校对。
 
 ## 适用场景

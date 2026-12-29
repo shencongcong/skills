@@ -6,6 +6,8 @@
 
 Skill ID：`gh-address-comments`
 
+[打开 Agent 使用的 SKILL.md](../../gh-address-comments/SKILL.md)
+
 把 PR 的评审意见整理成可执行的修改清单。先确认 PR 和分支，再区分未解决、已经处理和待讨论事项。
 
 ## 适用场景

@@ -6,6 +6,8 @@
 
 Skill ID：`docx`
 
+[打开 Agent 使用的 SKILL.md](../../docx/SKILL.md)
+
 用来创建或编辑可继续修改的 Word 文件。涉及正式模板时，先明确须沿用的样式，再改内容和结构。
 
 ## 适用场景

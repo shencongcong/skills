@@ -6,6 +6,8 @@
 
 Skill ID：`improve-codebase-architecture`
 
+[打开 Agent 使用的 SKILL.md](../../improve-codebase-architecture/SKILL.md)
+
 先盘点现有结构，按变更成本与收益筛选候选点，便于逐项讨论是否实施。
 
 ## 适用场景

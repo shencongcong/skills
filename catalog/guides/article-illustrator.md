@@ -6,6 +6,8 @@
 
 Skill ID：`article-illustrator`
 
+[打开 Agent 使用的 SKILL.md](../../article-illustrator/SKILL.md)
+
 给文章设计有信息作用的配图。优先画需要解释的步骤或结构，再决定是否需要封面和装饰性插画。
 
 ## 适用场景

@@ -462,6 +462,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
       "guidePath": "guides/xlsx.md",
+      "skillPath": "../xlsx/SKILL.md",
       "guide": {
         "overview": "适合两份表格按同一编号核对、整理重复记录，或把多个工作表清洗成一份统一格式的台账。先明确匹配规则，再让工具生成单独的结果文件，方便追溯每条差异。",
         "scenarios": [
@@ -509,6 +510,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/pdf-processing-pro",
       "guidePath": "guides/pdf-processing-pro.md",
+      "skillPath": "../pdf-processing-pro/SKILL.md",
       "guide": {
         "overview": "用于把报价单、目录或表单里的表格提取成可编辑数据。文字版 PDF 可优先提取现有文字，扫图版需要文字识别，结果最好带页码，方便逐项复核。",
         "scenarios": [
@@ -556,6 +558,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/ppt-generator",
       "guidePath": "guides/ppt-generator.md",
+      "skillPath": "../ppt-generator/SKILL.md",
       "guide": {
         "overview": "把一份已经有材料的大纲变成可继续修改的演示文稿。先确定听众、讲述顺序和时长，再决定哪些内容上屏、哪些内容留在讲稿里。",
         "scenarios": [
@@ -604,6 +607,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/convert-documents-to-markdown",
       "guidePath": "guides/convert-documents-to-markdown.md",
+      "skillPath": "../convert-documents-to-markdown/SKILL.md",
       "guide": {
         "overview": "把办公文档转换成可搜索、可引用的 Markdown。适合把内容放入笔记库，转换后需要核对表格、脚注和图注。",
         "scenarios": [
@@ -651,6 +655,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/data-storytelling",
       "guidePath": "guides/data-storytelling.md",
+      "skillPath": "../data-storytelling/SKILL.md",
       "guide": {
         "overview": "把已经完成的数据分析变成供人决策的汇报。用正文讲结论，把口径和计算过程放进图注或附录，便于追溯。",
         "scenarios": [
@@ -698,6 +703,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/paper-analysis-assistant",
       "guidePath": "guides/paper-analysis-assistant.md",
+      "skillPath": "../paper-analysis-assistant/SKILL.md",
       "guide": {
         "overview": "把论文拆成研究问题、证据和限制，便于判断是否值得精读或用于汇报。让每个关键判断都能回到原文。",
         "scenarios": [
@@ -744,6 +750,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/content-research-writer",
       "guidePath": "guides/content-research-writer.md",
+      "skillPath": "../content-research-writer/SKILL.md",
       "guide": {
         "overview": "将不同来源的材料整理成可查证的文章。对于数字、引用和案例保留出处，方便写完后重查。",
         "scenarios": [
@@ -790,6 +797,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/article-illustrator",
       "guidePath": "guides/article-illustrator.md",
+      "skillPath": "../article-illustrator/SKILL.md",
       "guide": {
         "overview": "给文章设计有信息作用的配图。优先画需要解释的步骤或结构，再决定是否需要封面和装饰性插画。",
         "scenarios": [
@@ -836,6 +844,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/humanizer",
       "guidePath": "guides/humanizer.md",
+      "skillPath": "../humanizer/SKILL.md",
       "guide": {
         "overview": "用于让草稿读起来更自然。适合删掉套话、缩短绕口句子或统一语气，并保留原稿的事实和表达意图。",
         "scenarios": [
@@ -882,6 +891,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/product-marketing-copywriter",
       "guidePath": "guides/product-marketing-copywriter.md",
+      "skillPath": "../product-marketing-copywriter/SKILL.md",
       "guide": {
         "overview": "从规格、用法和受众需求提炼有依据的商品卖点，可按商品卡、介绍页或推广文案分别写版本。",
         "scenarios": [
@@ -928,6 +938,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/tailored-resume-generator",
       "guidePath": "guides/tailored-resume-generator.md",
+      "skillPath": "../tailored-resume-generator/SKILL.md",
       "guide": {
         "overview": "围绕真实经历调整简历的重点与顺序。先把岗位要求和已有项目对齐，再润色行动和结果。",
         "scenarios": [
@@ -975,6 +986,7 @@
       ],
       "source": "https://github.com/chengyi-ai/native-subtitle-quote-image",
       "guidePath": "guides/native-subtitle-quote-image.md",
+      "skillPath": "../native-subtitle-quote-image/SKILL.md",
       "guide": {
         "overview": "把视频里几段相关的画面和字幕做成一张竖版长图。能按真实时间点选画面，便于与原素材核对。",
         "scenarios": [
@@ -1021,6 +1033,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/video-frame-extractor",
       "guidePath": "guides/video-frame-extractor.md",
+      "skillPath": "../video-frame-extractor/SKILL.md",
       "guide": {
         "overview": "在指定时间点提取静态画面，用于选择封面或记录镜头。输出以时间命名，便于回到视频复核。",
         "scenarios": [
@@ -1067,6 +1080,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/srt-whiteboard-animation",
       "guidePath": "guides/srt-whiteboard-animation.md",
+      "skillPath": "../srt-whiteboard-animation/SKILL.md",
       "guide": {
         "overview": "将一段带时间码的 SRT 变成白板解说动画。重点是画面随旁白步骤出现，让读者能跟上解释。",
         "scenarios": [
@@ -1113,6 +1127,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/handraw-style",
       "guidePath": "guides/handraw-style.md",
+      "skillPath": "../handraw-style/SKILL.md",
       "guide": {
         "overview": "把主题变成可复用的手绘风格描述，便于同一个栏目持续用类似构图、线条和配色出图。",
         "scenarios": [
@@ -1159,6 +1174,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/qwen3-asr-assistant",
       "guidePath": "guides/qwen3-asr-assistant.md",
+      "skillPath": "../qwen3-asr-assistant/SKILL.md",
       "guide": {
         "overview": "把录音整理成能够回查的文字稿。对专有名词、重叠声音和听不清的片段保留标记，便于人工校对。",
         "scenarios": [
@@ -1205,6 +1221,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/diagram-design",
       "guidePath": "guides/diagram-design.md",
+      "skillPath": "../diagram-design/SKILL.md",
       "guide": {
         "overview": "把文字需求转换成可维护的流程图、时序图或系统图。让节点和箭头能追溯到文档里的明确步骤。",
         "scenarios": [
@@ -1251,6 +1268,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/archify",
       "guidePath": "guides/archify.md",
+      "skillPath": "../archify/SKILL.md",
       "guide": {
         "overview": "从项目的模块、数据或工作流说明整理一张关系图，用于交接或比较架构变化。标注来源可以把讨论拉回实际接口。",
         "scenarios": [
@@ -1299,6 +1317,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
       "guidePath": "guides/frontend-design.md",
+      "skillPath": "../frontend-design/SKILL.md",
       "guide": {
         "overview": "将界面需求具体化为页面层次、组件、视觉和交互状态。用真实的内容密度和设备尺寸确认方案可用。",
         "scenarios": [
@@ -1347,6 +1366,7 @@
       "publisher": "Superpowers",
       "source": "https://github.com/obra/superpowers",
       "guidePath": "guides/superpowers.md",
+      "skillPath": "../superpowers/SKILL.md",
       "guide": {
         "overview": "将开发任务串成需求确认、计划、实现和验证。适合涉及多个文件、需要区分产品决定和技术步骤的工作。",
         "scenarios": [
@@ -1393,6 +1413,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/skill-auditor",
       "guidePath": "guides/skill-auditor.md",
+      "skillPath": "../skill-auditor/SKILL.md",
       "guide": {
         "overview": "用静态检查了解 Skill 库的实际结构与重复情况。明确文件位置、来源和许可线索，适合做后续人工复核。",
         "scenarios": [
@@ -1439,6 +1460,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/obsidian-skills-integrated",
       "guidePath": "guides/obsidian-skills-integrated.md",
+      "skillPath": "../obsidian-skills-integrated/SKILL.md",
       "guide": {
         "overview": "整理 Obsidian 笔记和画布时，保留双链、属性和已有关系。用小样本预览后，再决定是否批量应用。",
         "scenarios": [
@@ -1485,6 +1507,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/agent-team",
       "guidePath": "guides/agent-team.md",
+      "skillPath": "../agent-team/SKILL.md",
       "guide": {
         "overview": "将一个复杂任务按角色分工，并规定如何交接和复核。适合先确定依赖与合并规则，再并行推进相互独立的部分。",
         "scenarios": [
@@ -1531,6 +1554,7 @@
       ],
       "source": "https://github.com/anbeime/skill/tree/main/skills/email-concierge",
       "guidePath": "guides/email-concierge.md",
+      "skillPath": "../email-concierge/SKILL.md",
       "guide": {
         "overview": "将邮件归类、提取行动项并准备回复草稿。适合先处理模拟或授权范围内的邮件，再由人确认是否发送。",
         "scenarios": [
@@ -1578,6 +1602,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
       "guidePath": "guides/academy-guide.md",
+      "skillPath": "../academy-guide/SKILL.md",
       "guide": {
         "overview": "按应用场景挑 Claude Academy 的课程，适合用短路径掌握产品功能。优先列出能完成目标的入门材料。",
         "scenarios": [
@@ -1625,6 +1650,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
       "guidePath": "guides/algorithmic-art.md",
+      "skillPath": "../algorithmic-art/SKILL.md",
       "guide": {
         "overview": "用代码生成可调整的图案。设定随机种子后可以找回同一画面，适合给同一栏目制作一组视觉变体。",
         "scenarios": [
@@ -1671,6 +1697,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
       "guidePath": "guides/brand-guidelines.md",
+      "skillPath": "../brand-guidelines/SKILL.md",
       "guide": {
         "overview": "将 Anthropic 品牌规范应用到明确需要采用该风格的演示或参考设计。用色彩和字体层级保持一致，发布时核实品牌使用范围。",
         "scenarios": [
@@ -1718,6 +1745,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
       "guidePath": "guides/canvas-design.md",
+      "skillPath": "../canvas-design/SKILL.md",
       "guide": {
         "overview": "为明确主题制作静态海报或视觉稿。把时间、地点等行动信息和装饰分层，方便实际发布和检查。",
         "scenarios": [
@@ -1765,6 +1793,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
       "guidePath": "guides/claude-api.md",
+      "skillPath": "../claude-api/SKILL.md",
       "guide": {
         "overview": "为 Claude API 接入查找官方 SDK 和接口用法。先确认语言、现有版本与功能，再给符合项目结构的示例。",
         "scenarios": [
@@ -1812,6 +1841,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
       "guidePath": "guides/discernment-nudge.md",
+      "skillPath": "../discernment-nudge/SKILL.md",
       "guide": {
         "overview": "帮你在采纳一份方案前找出最值得复核的假设。用少量具体问题替代重复讨论。",
         "scenarios": [
@@ -1859,6 +1889,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
       "guidePath": "guides/doc-coauthoring.md",
+      "skillPath": "../doc-coauthoring/SKILL.md",
       "guide": {
         "overview": "适合与 AI 来回讨论后定稿的提案和技术文档。先补读者需要的背景，再写段落并用陌生读者视角检查。",
         "scenarios": [
@@ -1907,6 +1938,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
       "guidePath": "guides/docx.md",
+      "skillPath": "../docx/SKILL.md",
       "guide": {
         "overview": "用来创建或编辑可继续修改的 Word 文件。涉及正式模板时，先明确须沿用的样式，再改内容和结构。",
         "scenarios": [
@@ -1954,6 +1986,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
       "guidePath": "guides/internal-comms.md",
+      "skillPath": "../internal-comms/SKILL.md",
       "guide": {
         "overview": "把杂乱的团队信息写成可发送给成员核对的内部通知、周报或 FAQ。突出事项、负责人和时间。",
         "scenarios": [
@@ -2001,6 +2034,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
       "guidePath": "guides/mcp-builder.md",
+      "skillPath": "../mcp-builder/SKILL.md",
       "guide": {
         "overview": "将现有服务的功能设计成结构清晰的 MCP 工具。合理限制输入、输出和权限，便于 Agent 稳定调用。",
         "scenarios": [
@@ -2049,6 +2083,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
       "guidePath": "guides/pdf.md",
+      "skillPath": "../pdf/SKILL.md",
       "guide": {
         "overview": "处理 PDF 合并、拆分、旋转或提取。先确定文件在什么位置需要改动，再以新文件交付，保留原件备查。",
         "scenarios": [
@@ -2097,6 +2132,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
       "guidePath": "guides/pptx.md",
+      "skillPath": "../pptx/SKILL.md",
       "guide": {
         "overview": "在已有演示文稿上更新内容或整理版式。适合必须沿用母版、备注或原有图片的汇报。",
         "scenarios": [
@@ -2144,6 +2180,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
       "guidePath": "guides/skill-creator.md",
+      "skillPath": "../skill-creator/SKILL.md",
       "guide": {
         "overview": "把重复做法写成可复用的 Skill，并用触发和输出用例判断说明是否清晰。先写可靠流程，再根据实测修改。",
         "scenarios": [
@@ -2191,6 +2228,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
       "guidePath": "guides/slack-gif-creator.md",
+      "skillPath": "../slack-gif-creator/SKILL.md",
       "guide": {
         "overview": "把一个动作做成轻量、可循环的 GIF，适合小尺寸头像或消息表情。",
         "scenarios": [
@@ -2238,6 +2276,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
       "guidePath": "guides/theme-factory.md",
+      "skillPath": "../theme-factory/SKILL.md",
       "guide": {
         "overview": "给一组文档、网页或演示统一主题。明确色值、字体角色和常见应用，便于后续素材保持一致。",
         "scenarios": [
@@ -2286,6 +2325,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
       "guidePath": "guides/web-artifacts-builder.md",
+      "skillPath": "../web-artifacts-builder/SKILL.md",
       "guide": {
         "overview": "把想法做成能实际点击的网页原型。适合验证筛选、详情与状态变化，再交给团队继续实现。",
         "scenarios": [
@@ -2333,6 +2373,7 @@
       "publisher": "Anthropic",
       "source": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
       "guidePath": "guides/webapp-testing.md",
+      "skillPath": "../webapp-testing/SKILL.md",
       "guide": {
         "overview": "用浏览器自动化核对自己项目里的常规用户操作。测试以明确的预期结果为基准，保存截图帮助复现界面问题。",
         "scenarios": [
@@ -2385,6 +2426,7 @@
       "requirements": "运行原项目的排版脚本需要 Bun，也可按项目说明通过 npx 调用。",
       "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-format-markdown",
       "guidePath": "guides/baoyu-format-markdown.md",
+      "skillPath": "../baoyu-format-markdown/SKILL.md",
       "guide": {
         "overview": "适合给已有中文稿件梳理标题、列表、引文和重点段落。输出是排好结构的 Markdown，可以先在本地校对，准备发布时再做公众号预览。",
         "scenarios": [
@@ -2440,6 +2482,7 @@
       "requirements": "生成图片需要已配置的生图工具，具体选项见上游说明。",
       "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-xhs-images",
       "guidePath": "guides/baoyu-xhs-images.md",
+      "skillPath": "../baoyu-xhs-images/SKILL.md",
       "guide": {
         "overview": "把较长的内容拆成一组适合手机浏览的图卡。先做逐页文案和封面，确定每页传达一个信息，再用同一套配色和版式生成整组图片。",
         "scenarios": [
@@ -2492,6 +2535,7 @@
       "requirements": "生成成品图片需要已配置的生图工具。",
       "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-infographic",
       "guidePath": "guides/baoyu-infographic.md",
+      "skillPath": "../baoyu-infographic/SKILL.md",
       "guide": {
         "overview": "把流程、比较或时间轴压缩成可扫读的一张信息图。文字、数字和顺序先确认，再生成画面。",
         "scenarios": [
@@ -2544,6 +2588,7 @@
       "requirements": "运行脚本需要 Bun，并按所选方式配置公众号 API 或已登录的浏览器。发布前请检查草稿与目标账号。",
       "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-post-to-wechat",
       "guidePath": "guides/baoyu-post-to-wechat.md",
+      "skillPath": "../baoyu-post-to-wechat/SKILL.md",
       "guide": {
         "overview": "将已经完成的 Markdown 或 HTML 稿件整理成公众号草稿。先核对封面、摘要、正文和目标账号，再确认正式发布。",
         "scenarios": [
@@ -2598,6 +2643,7 @@
       "requirements": "生成成品图片需要已配置的生图工具。",
       "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-cover-image",
       "guidePath": "guides/baoyu-cover-image.md",
+      "skillPath": "../baoyu-cover-image/SKILL.md",
       "guide": {
         "overview": "根据选题和发布位置做文章头图。先明确裁切范围和标题留白，再挑与文章有关的主体。",
         "scenarios": [
@@ -2650,6 +2696,7 @@
       "requirements": "先准备账号定位和历史选题。获取实时热点需要联网。",
       "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-topic",
       "guidePath": "guides/wewrite-topic.md",
+      "skillPath": "../wewrite-topic/SKILL.md",
       "guide": {
         "overview": "给一人运营的公众号或内容品牌做选题。把读者问题、现有素材和历史文章一起看，方便决定下一篇写什么。",
         "scenarios": [
@@ -2702,6 +2749,7 @@
       "requirements": "准备目标读者、主题和可引用资料。可以附自己写过的稿件帮助统一语气。",
       "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-write",
       "guidePath": "guides/wewrite-write.md",
+      "skillPath": "../wewrite-write/SKILL.md",
       "guide": {
         "overview": "把主题、素材和目标读者变成一篇有结构的长文。先将核心主张与证据对齐，再把选择和例子写完整。",
         "scenarios": [
@@ -2754,6 +2802,7 @@
       "requirements": "提供稿件和可访问的参考资料。涉及数据、引用和时效的信息由作者复核。",
       "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-review",
       "guidePath": "guides/wewrite-review.md",
+      "skillPath": "../wewrite-review/SKILL.md",
       "guide": {
         "overview": "在文章发布前核验关键证据并改稿。适合检查标题承诺、例子能否支撑结论，以及逻辑跳步。",
         "scenarios": [
@@ -2808,6 +2857,7 @@
       "requirements": "提供可使用的原稿、目标平台和篇幅要求。",
       "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-rewrite",
       "guidePath": "guides/wewrite-rewrite.md",
+      "skillPath": "../wewrite-rewrite/SKILL.md",
       "guide": {
         "overview": "把已有文章重组为不同平台的版本。图文侧重快速扫读和页面结构，口播侧重听得懂的句子与时间分配。",
         "scenarios": [
@@ -2860,6 +2910,7 @@
       "requirements": "排版和推送依赖 WeWrite CLI。推送还需为有权限的公众号配置接口凭证。",
       "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-publish",
       "guidePath": "guides/wewrite-publish.md",
+      "skillPath": "../wewrite-publish/SKILL.md",
       "guide": {
         "overview": "把成稿排成适合微信公众号的 HTML。可先核对本地预览，有适用接口权限时再写入草稿箱。",
         "scenarios": [
@@ -2912,6 +2963,7 @@
       "requirements": "自动回填需要配置微信数据分析接口。建议事先确认统计周期和口径。",
       "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-stats",
       "guidePath": "guides/wewrite-stats.md",
+      "skillPath": "../wewrite-stats/SKILL.md",
       "guide": {
         "overview": "用同一口径比较文章表现，给下一轮选题提出可验证的假设。区分数据波动与内容变化，方便小步试验。",
         "scenarios": [
@@ -2965,6 +3017,7 @@
       "requirements": "需要可运行 Remotion 的 Node.js 环境，以及有权使用的图片和视频素材。",
       "source": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-create",
       "guidePath": "guides/remotion-create.md",
+      "skillPath": "../remotion-create/SKILL.md",
       "guide": {
         "overview": "将视频的文字和素材拆成可重复使用的场景。可先预览一个真实样例，再从同一结构生成后续内容。",
         "scenarios": [
@@ -3018,6 +3071,7 @@
       "requirements": "需要 Remotion 项目和带时间的字幕数据。手头只有录音时，可先转写并校对。",
       "source": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",
       "guidePath": "guides/remotion-captions.md",
+      "skillPath": "../remotion-captions/SKILL.md",
       "guide": {
         "overview": "在 Remotion 场景中加入与台词对齐的字幕，并控制断行、可读区域和样式。可以从带时间信息的字幕开始。",
         "scenarios": [
@@ -3068,6 +3122,7 @@
       "requirements": "直接修改现有笔记时，需要让 Agent 访问相应的 Obsidian 库目录。",
       "source": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown",
       "guidePath": "guides/obsidian-markdown.md",
+      "skillPath": "../obsidian-markdown/SKILL.md",
       "guide": {
         "overview": "用于整理 Obsidian 里的 Markdown 笔记，包括双向链接、属性、标签和嵌入。适合先从少量笔记试做，确认链接规则后再扩大处理范围。",
         "scenarios": [
@@ -3116,6 +3171,7 @@
       "requirements": "用 Obsidian 或其他支持 JSON Canvas 的应用查看画布。",
       "source": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/json-canvas",
       "guidePath": "guides/json-canvas.md",
+      "skillPath": "../json-canvas/SKILL.md",
       "guide": {
         "overview": "将概念关系做成可编辑的 JSON Canvas。用分组、节点和连线表达结构，适合后续在画布里移动和补充。",
         "scenarios": [
@@ -3165,6 +3221,7 @@
       "requirements": "查看或使用特定视图需要支持相应 Bases 功能的 Obsidian 版本。",
       "source": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases",
       "guidePath": "guides/obsidian-bases.md",
+      "skillPath": "../obsidian-bases/SKILL.md",
       "guide": {
         "overview": "将具有共同属性的 Obsidian 笔记显示成表格或卡片。重点是统一字段类型，从而让筛选和排序稳定工作。",
         "scenarios": [
@@ -3214,6 +3271,7 @@
       "requirements": "适用于 React 项目。准备待调整组件与至少两个实际调用位置。",
       "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
       "guidePath": "guides/composition-patterns.md",
+      "skillPath": "../composition-patterns/SKILL.md",
       "guide": {
         "overview": "组件要在多个页面用不同方式显示时，可以把标题区、内容区和操作区等部分设计成可组合结构。",
         "scenarios": [
@@ -3263,6 +3321,7 @@
       "requirements": "让 Agent 访问 React 或 Next.js 项目的源码。",
       "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
       "guidePath": "guides/vercel-react-best-practices.md",
+      "skillPath": "../vercel-react-best-practices/SKILL.md",
       "guide": {
         "overview": "检查 React 或 Next.js 项目中可能拖慢加载和更新的代码。先根据调用关系找热点，再用观测数据确认。",
         "scenarios": [
@@ -3313,6 +3372,7 @@
       "requirements": "运行时会读取上游检查规则，需要网络访问和待检查的界面文件。",
       "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
       "guidePath": "guides/web-design-guidelines.md",
+      "skillPath": "../web-design-guidelines/SKILL.md",
       "guide": {
         "overview": "依据界面规则检查可用性、响应式布局和辅助技术支持，输出开发者能定位到的具体修复建议。",
         "scenarios": [
@@ -3366,6 +3426,7 @@
       "requirements": "需要 GitHub CLI 已登录，并有权限访问该 PR 的 Actions 检查和日志。",
       "source": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
       "guidePath": "guides/gh-fix-ci.md",
+      "skillPath": "../gh-fix-ci/SKILL.md",
       "guide": {
         "overview": "适合本地通过但 PR 检查失败时定位原因。先从失败的 job 和第一条有用的错误走到方案，再确认是否改代码。",
         "scenarios": [
@@ -3419,6 +3480,7 @@
       "requirements": "生成辅助脚本需要 Python，执行分析单元还需相应的 Jupyter 环境和依赖。",
       "source": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
       "guidePath": "guides/jupyter-notebook.md",
+      "skillPath": "../jupyter-notebook/SKILL.md",
       "guide": {
         "overview": "将分析变成可以逐格执行的 Notebook，读者可以查看输入、复现中间结果并重新绘图。",
         "scenarios": [
@@ -3472,6 +3534,7 @@
       "requirements": "需要已登录并有项目访问权限的 GitHub CLI，以及当前项目对应的 PR。",
       "source": "https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments",
       "guidePath": "guides/gh-address-comments.md",
+      "skillPath": "../gh-address-comments/SKILL.md",
       "guide": {
         "overview": "把 PR 的评审意见整理成可执行的修改清单。先确认 PR 和分支，再区分未解决、已经处理和待讨论事项。",
         "scenarios": [
@@ -3526,6 +3589,7 @@
       "requirements": "需要在 Git 仓库中运行，并能确认哪些改动属于本次任务。",
       "source": "https://github.com/github/awesome-copilot/tree/main/skills/git-commit",
       "guidePath": "guides/git-commit.md",
+      "skillPath": "../git-commit/SKILL.md",
       "guide": {
         "overview": "把混在一起的改动整理成便于审查的提交。比如先提交搜索修复与对应测试，再把单独的文档修改归到另一条提交。",
         "scenarios": [
@@ -3577,6 +3641,7 @@
       "requirements": "让 Agent 读取项目结构与已有配置，以便核对命令。",
       "source": "https://github.com/github/awesome-copilot/tree/main/skills/create-readme",
       "guidePath": "guides/create-readme.md",
+      "skillPath": "../create-readme/SKILL.md",
       "guide": {
         "overview": "依据项目实际文件编写 README，方便新用户理解用途、安装、运行和拿第一个结果。",
         "scenarios": [
@@ -3629,6 +3694,7 @@
       "requirements": "适用于 Vue 3 和 Pinia 项目，执行测试需要项目中的 Vitest 等测试依赖。",
       "source": "https://github.com/github/awesome-copilot/tree/main/skills/unit-test-vue-pinia",
       "guidePath": "guides/unit-test-vue-pinia.md",
+      "skillPath": "../unit-test-vue-pinia/SKILL.md",
       "guide": {
         "overview": "为 Vue 组件和 Pinia 状态行为写测试。关注用户操作可观察的变化，避免过度依赖内部实现。",
         "scenarios": [
@@ -3679,6 +3745,7 @@
       "requirements": "需要有可用的本地 Git 仓库，以及可供新工作目录使用的位置。",
       "source": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
       "guidePath": "guides/using-git-worktrees.md",
+      "skillPath": "../using-git-worktrees/SKILL.md",
       "guide": {
         "overview": "开发做到一半时，可以为紧急修复另开一套工作目录。两个目录分别检出相应分支，方便独立运行和检查。",
         "scenarios": [
@@ -3729,6 +3796,7 @@
       "requirements": "需要知道正确的目标分支，并具备运行相关测试的环境。远程操作按仓库权限和明确授权执行。",
       "source": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
       "guidePath": "guides/finishing-a-development-branch.md",
+      "skillPath": "../finishing-a-development-branch/SKILL.md",
       "guide": {
         "overview": "把功能做完后的收尾查清楚，比如测试是否通过、改动是否已经提交、目标分支是哪条，以及这次适合走哪种交付方式。",
         "scenarios": [
@@ -3778,6 +3846,7 @@
       "requirements": "准备原始复现步骤、预期结果和可运行的目标环境。",
       "source": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
       "guidePath": "guides/verification-before-completion.md",
+      "skillPath": "../verification-before-completion/SKILL.md",
       "guide": {
         "overview": "在原出错环境复测用户操作，避免把一次构建结果当成完整验收。",
         "scenarios": [
@@ -3826,6 +3895,7 @@
       "requirements": "先准备需求说明和项目结构，便于列出具体文件。",
       "source": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
       "guidePath": "guides/superpowers-writing-plans.md",
+      "skillPath": "../superpowers-writing-plans/SKILL.md",
       "guide": {
         "overview": "将已确认设计整理成可交接的实施步骤。每项计划要指出改变的文件、依赖和可执行的验证。",
         "scenarios": [
@@ -3875,6 +3945,7 @@
       "requirements": "最好提供可复现步骤、日志或失败的测试。",
       "source": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
       "guidePath": "guides/superpowers-systematic-debugging.md",
+      "skillPath": "../superpowers-systematic-debugging/SKILL.md",
       "guide": {
         "overview": "用复现和证据定位程序故障。对比正常和异常输入，先形成可证伪的假设，再处理根因。",
         "scenarios": [
@@ -3924,6 +3995,7 @@
       "requirements": "向 Agent 提供项目代码和希望改善的使用场景。",
       "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture",
       "guidePath": "guides/improve-codebase-architecture.md",
+      "skillPath": "../improve-codebase-architecture/SKILL.md",
       "guide": {
         "overview": "先盘点现有结构，按变更成本与收益筛选候选点，便于逐项讨论是否实施。",
         "scenarios": [
@@ -3973,6 +4045,7 @@
       "requirements": "准备变更范围、需求或验收条件，以及项目规范。",
       "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
       "guidePath": "guides/code-review.md",
+      "skillPath": "../code-review/SKILL.md",
       "guide": {
         "overview": "按项目标准和需求两条线看当前改动，把可复现的行为问题反馈给作者。",
         "scenarios": [
@@ -4022,6 +4095,7 @@
       "requirements": "需要项目已有测试框架或可运行的测试入口。",
       "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd",
       "guidePath": "guides/tdd.md",
+      "skillPath": "../tdd/SKILL.md",
       "guide": {
         "overview": "用一个小的、可复现的行为开始写功能或修 Bug。优先测试对调用方可见的输出与状态。",
         "scenarios": [
@@ -4071,6 +4145,7 @@
       "requirements": "提供方案草稿及已有项目文档，便于判断前后是否一致。",
       "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs",
       "guidePath": "guides/grill-with-docs.md",
+      "skillPath": "../grill-with-docs/SKILL.md",
       "guide": {
         "overview": "结合项目现有术语和文档逐项确认含糊需求。把已经决定的内容与必须由人确认的边界分开。",
         "scenarios": [
@@ -4120,6 +4195,7 @@
       "requirements": "提供现有的业务描述或相关代码，便于核对术语含义。",
       "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling",
       "guidePath": "guides/domain-modeling.md",
+      "skillPath": "../domain-modeling/SKILL.md",
       "guide": {
         "overview": "将业务名词、关系和变化规则变成团队共用的模型。用真实案例验证名称和约束能否解释不同状态。",
         "scenarios": [
@@ -4170,6 +4246,7 @@
       "requirements": "需要能访问 Git 工作区和提交历史。验证合并结果需要项目的测试或可重复运行的检查。",
       "source": "https://github.com/mlopscommunity/Coding-Agents-Conference-skills/tree/master/skills/merge-conflict-resolution",
       "guidePath": "guides/merge-conflict-resolution.md",
+      "skillPath": "../merge-conflict-resolution/SKILL.md",
       "guide": {
         "overview": "解决冲突时，先了解两边为什么改同一段代码。Git 冲突标记消失后，还要检查调用参数、配置和业务规则是否互相兼容。",
         "scenarios": [
@@ -4222,6 +4299,7 @@
       "requirements": "需要访问 Git 完整历史。涉及共享分支、改写历史或推送时，先确认操作范围和协作要求。",
       "source": "https://github.com/wshobson/agents/tree/main/plugins/developer-essentials/skills/git-advanced-workflows",
       "guidePath": "guides/git-advanced-workflows.md",
+      "skillPath": "../git-advanced-workflows/SKILL.md",
       "guide": {
         "overview": "Git 有不同工具处理不同问题。想挑一个修复到另一条分支、定位哪个提交引入回归，或找回移动分支前的提交时，先判断处于哪类情况。",
         "scenarios": [
@@ -4274,6 +4352,7 @@
       "requirements": "需要网络访问。访问受限数据集还需要对应的 Hugging Face 权限。",
       "source": "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets",
       "guidePath": "guides/huggingface-datasets.md",
+      "skillPath": "../huggingface-datasets/SKILL.md",
       "guide": {
         "overview": "在下载或使用数据集前，先查字段、划分、样例和来源，帮助判断数据是否覆盖要研究的问题。",
         "scenarios": [
@@ -4326,6 +4405,7 @@
       "requirements": "查询公开论文需要网络访问；公开论文页面无需登录。",
       "source": "https://github.com/huggingface/skills/tree/main/skills/huggingface-papers",
       "guidePath": "guides/huggingface-papers.md",
+      "skillPath": "../huggingface-papers/SKILL.md",
       "guide": {
         "overview": "从论文标题或 arXiv 编号定位摘要、原文与关联项目，适合扩大阅读范围和追查作者实现。",
         "scenarios": [
@@ -4378,6 +4458,7 @@
       "upstreamLabel": "pskoett · Self-Improving Agent（轻量改版）",
       "source": "https://github.com/shencongcong/skills/tree/main/self-improvement",
       "guidePath": "guides/self-improvement.md",
+      "skillPath": "../self-improvement/SKILL.md",
       "guide": {
         "overview": "把值得下次复用的项目经验留在代码旁边。报错条目记录如何复现和验证修复，经验条目记录已确认的项目规则或用户更正，方便同一个问题再次出现时直接查找。",
         "scenarios": [
@@ -4429,6 +4510,7 @@
       "upstreamLabel": "Microsoft · Playwright CLI",
       "source": "https://github.com/shencongcong/skills/tree/main/playwright-cli",
       "guidePath": "guides/playwright-cli.md",
+      "skillPath": "../playwright-cli/SKILL.md",
       "guide": {
         "overview": "用 Playwright CLI 对自己维护的网页做交互检查。先明确页面、输入和预期结果，再用浏览器实际走一遍，留下可复核的步骤、截图或测试结果。",
         "scenarios": [
@@ -4480,6 +4562,7 @@
       "upstreamLabel": "OpenAI · Codex 内置 Skill",
       "source": "https://github.com/shencongcong/skills/tree/main/skill-installer",
       "guidePath": "guides/skill-installer.md",
+      "skillPath": "../skill-installer/SKILL.md",
       "guide": {
         "overview": "用于在 Codex 中发现和安装 Skill。可以先查看官方精选目录，也可以给出具体的 GitHub 仓库和目录。安装前核对名称、来源和已有条目，安装后验证 Codex 能找到它。",
         "scenarios": [
@@ -4531,6 +4614,7 @@
       "upstreamLabel": "shencongcong · 自建 Skill",
       "source": "https://github.com/shencongcong/skills/tree/main/wechat-draft",
       "guidePath": "guides/wechat-draft.md",
+      "skillPath": "../wechat-draft/SKILL.md",
       "guide": {
         "overview": "把已经写好的文章与封面存到你指定的微信公众号草稿箱。保存前先确认账号，保存后读回比对标题、正文和封面，适合有多个公众号或需要复核的工作流。",
         "scenarios": [
@@ -4584,6 +4668,7 @@
       "upstreamLabel": "ReadyKit · SkillHub 发布版",
       "source": "https://github.com/shencongcong/skills/tree/main/universal-file-converter",
       "guidePath": "guides/universal-file-converter.md",
+      "skillPath": "../universal-file-converter/SKILL.md",
       "guide": {
         "overview": "适合在本地批量转换常见文件，例如把 PDF 页面导出为图片、拆合 PDF，或在 CSV 和 JSON 之间转换。Office 文档的内容提取与保留原版式的转换是不同任务，选操作前先看仓库的支持矩阵。",
         "scenarios": [

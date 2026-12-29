@@ -6,6 +6,8 @@
 
 Skill ID：`verification-before-completion`
 
+[打开 Agent 使用的 SKILL.md](../../verification-before-completion/SKILL.md)
+
 在原出错环境复测用户操作，避免把一次构建结果当成完整验收。
 
 ## 适用场景

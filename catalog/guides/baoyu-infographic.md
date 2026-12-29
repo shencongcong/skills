@@ -6,6 +6,8 @@
 
 Skill ID：`baoyu-infographic`
 
+[打开 Agent 使用的 SKILL.md](../../baoyu-infographic/SKILL.md)
+
 把流程、比较或时间轴压缩成可扫读的一张信息图。文字、数字和顺序先确认，再生成画面。
 
 ## 适用场景

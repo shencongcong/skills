@@ -6,6 +6,8 @@
 
 Skill ID：`webapp-testing`
 
+[打开 Agent 使用的 SKILL.md](../../webapp-testing/SKILL.md)
+
 用浏览器自动化核对自己项目里的常规用户操作。测试以明确的预期结果为基准，保存截图帮助复现界面问题。
 
 ## 适用场景

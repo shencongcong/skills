@@ -6,6 +6,8 @@
 
 Skill ID：`archify`
 
+[打开 Agent 使用的 SKILL.md](../../archify/SKILL.md)
+
 从项目的模块、数据或工作流说明整理一张关系图，用于交接或比较架构变化。标注来源可以把讨论拉回实际接口。
 
 ## 适用场景

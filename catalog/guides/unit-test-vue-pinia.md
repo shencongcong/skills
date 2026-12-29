@@ -6,6 +6,8 @@
 
 Skill ID：`unit-test-vue-pinia`
 
+[打开 Agent 使用的 SKILL.md](../../unit-test-vue-pinia/SKILL.md)
+
 为 Vue 组件和 Pinia 状态行为写测试。关注用户操作可观察的变化，避免过度依赖内部实现。
 
 ## 适用场景

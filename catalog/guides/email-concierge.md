@@ -6,6 +6,8 @@
 
 Skill ID：`email-concierge`
 
+[打开 Agent 使用的 SKILL.md](../../email-concierge/SKILL.md)
+
 将邮件归类、提取行动项并准备回复草稿。适合先处理模拟或授权范围内的邮件，再由人确认是否发送。
 
 ## 适用场景

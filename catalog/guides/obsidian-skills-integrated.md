@@ -6,6 +6,8 @@
 
 Skill ID：`obsidian-skills-integrated`
 
+[打开 Agent 使用的 SKILL.md](../../obsidian-skills-integrated/SKILL.md)
+
 整理 Obsidian 笔记和画布时，保留双链、属性和已有关系。用小样本预览后，再决定是否批量应用。
 
 ## 适用场景

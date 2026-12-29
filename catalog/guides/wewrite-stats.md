@@ -6,6 +6,8 @@
 
 Skill ID：`wewrite-stats`
 
+[打开 Agent 使用的 SKILL.md](../../wewrite-stats/SKILL.md)
+
 用同一口径比较文章表现，给下一轮选题提出可验证的假设。区分数据波动与内容变化，方便小步试验。
 
 ## 适用场景

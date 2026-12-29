@@ -6,6 +6,8 @@
 
 Skill ID：`skill-creator`
 
+[打开 Agent 使用的 SKILL.md](../../skill-creator/SKILL.md)
+
 把重复做法写成可复用的 Skill，并用触发和输出用例判断说明是否清晰。先写可靠流程，再根据实测修改。
 
 ## 适用场景

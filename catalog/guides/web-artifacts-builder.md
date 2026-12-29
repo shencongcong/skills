@@ -6,6 +6,8 @@
 
 Skill ID：`web-artifacts-builder`
 
+[打开 Agent 使用的 SKILL.md](../../web-artifacts-builder/SKILL.md)
+
 把想法做成能实际点击的网页原型。适合验证筛选、详情与状态变化，再交给团队继续实现。
 
 ## 适用场景

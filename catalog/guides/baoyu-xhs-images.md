@@ -6,6 +6,8 @@
 
 Skill ID：`baoyu-xhs-images`
 
+[打开 Agent 使用的 SKILL.md](../../baoyu-xhs-images/SKILL.md)
+
 把较长的内容拆成一组适合手机浏览的图卡。先做逐页文案和封面，确定每页传达一个信息，再用同一套配色和版式生成整组图片。
 
 ## 适用场景

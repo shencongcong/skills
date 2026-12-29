@@ -6,6 +6,8 @@
 
 Skill ID：`jupyter-notebook`
 
+[打开 Agent 使用的 SKILL.md](../../jupyter-notebook/SKILL.md)
+
 将分析变成可以逐格执行的 Notebook，读者可以查看输入、复现中间结果并重新绘图。
 
 ## 适用场景

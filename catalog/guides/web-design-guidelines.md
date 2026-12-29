@@ -6,6 +6,8 @@
 
 Skill ID：`web-design-guidelines`
 
+[打开 Agent 使用的 SKILL.md](../../web-design-guidelines/SKILL.md)
+
 依据界面规则检查可用性、响应式布局和辅助技术支持，输出开发者能定位到的具体修复建议。
 
 ## 适用场景

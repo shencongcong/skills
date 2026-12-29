@@ -6,6 +6,8 @@
 
 Skill ID：`data-storytelling`
 
+[打开 Agent 使用的 SKILL.md](../../data-storytelling/SKILL.md)
+
 把已经完成的数据分析变成供人决策的汇报。用正文讲结论，把口径和计算过程放进图注或附录，便于追溯。
 
 ## 适用场景

@@ -6,6 +6,8 @@
 
 Skill ID：`merge-conflict-resolution`
 
+[打开 Agent 使用的 SKILL.md](../../merge-conflict-resolution/SKILL.md)
+
 解决冲突时，先了解两边为什么改同一段代码。Git 冲突标记消失后，还要检查调用参数、配置和业务规则是否互相兼容。
 
 ## 适用场景

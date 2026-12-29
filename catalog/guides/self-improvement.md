@@ -6,6 +6,8 @@
 
 Skill ID：`self-improvement`
 
+[打开 Agent 使用的 SKILL.md](../../self-improvement/SKILL.md)
+
 把值得下次复用的项目经验留在代码旁边。报错条目记录如何复现和验证修复，经验条目记录已确认的项目规则或用户更正，方便同一个问题再次出现时直接查找。
 
 ## 适用场景

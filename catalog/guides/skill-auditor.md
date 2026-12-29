@@ -6,6 +6,8 @@
 
 Skill ID：`skill-auditor`
 
+[打开 Agent 使用的 SKILL.md](../../skill-auditor/SKILL.md)
+
 用静态检查了解 Skill 库的实际结构与重复情况。明确文件位置、来源和许可线索，适合做后续人工复核。
 
 ## 适用场景

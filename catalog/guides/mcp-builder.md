@@ -6,6 +6,8 @@
 
 Skill ID：`mcp-builder`
 
+[打开 Agent 使用的 SKILL.md](../../mcp-builder/SKILL.md)
+
 将现有服务的功能设计成结构清晰的 MCP 工具。合理限制输入、输出和权限，便于 Agent 稳定调用。
 
 ## 适用场景

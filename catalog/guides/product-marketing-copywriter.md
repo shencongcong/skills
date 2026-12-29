@@ -6,6 +6,8 @@
 
 Skill ID：`product-marketing-copywriter`
 
+[打开 Agent 使用的 SKILL.md](../../product-marketing-copywriter/SKILL.md)
+
 从规格、用法和受众需求提炼有依据的商品卖点，可按商品卡、介绍页或推广文案分别写版本。
 
 ## 适用场景

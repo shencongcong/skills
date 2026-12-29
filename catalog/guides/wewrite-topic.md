@@ -6,6 +6,8 @@
 
 Skill ID：`wewrite-topic`
 
+[打开 Agent 使用的 SKILL.md](../../wewrite-topic/SKILL.md)
+
 给一人运营的公众号或内容品牌做选题。把读者问题、现有素材和历史文章一起看，方便决定下一篇写什么。
 
 ## 适用场景

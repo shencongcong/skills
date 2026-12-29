@@ -6,6 +6,8 @@
 
 Skill ID：`diagram-design`
 
+[打开 Agent 使用的 SKILL.md](../../diagram-design/SKILL.md)
+
 把文字需求转换成可维护的流程图、时序图或系统图。让节点和箭头能追溯到文档里的明确步骤。
 
 ## 适用场景

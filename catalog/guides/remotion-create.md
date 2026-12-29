@@ -6,6 +6,8 @@
 
 Skill ID：`remotion-create`
 
+[打开 Agent 使用的 SKILL.md](../../remotion-create/SKILL.md)
+
 将视频的文字和素材拆成可重复使用的场景。可先预览一个真实样例，再从同一结构生成后续内容。
 
 ## 适用场景

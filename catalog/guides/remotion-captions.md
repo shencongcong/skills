@@ -6,6 +6,8 @@
 
 Skill ID：`remotion-captions`
 
+[打开 Agent 使用的 SKILL.md](../../remotion-captions/SKILL.md)
+
 在 Remotion 场景中加入与台词对齐的字幕，并控制断行、可读区域和样式。可以从带时间信息的字幕开始。
 
 ## 适用场景

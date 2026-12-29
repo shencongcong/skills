@@ -6,6 +6,8 @@
 
 Skill ID：`pdf-processing-pro`
 
+[打开 Agent 使用的 SKILL.md](../../pdf-processing-pro/SKILL.md)
+
 用于把报价单、目录或表单里的表格提取成可编辑数据。文字版 PDF 可优先提取现有文字，扫图版需要文字识别，结果最好带页码，方便逐项复核。
 
 ## 适用场景

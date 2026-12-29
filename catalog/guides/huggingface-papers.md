@@ -6,6 +6,8 @@
 
 Skill ID：`huggingface-papers`
 
+[打开 Agent 使用的 SKILL.md](../../huggingface-papers/SKILL.md)
+
 从论文标题或 arXiv 编号定位摘要、原文与关联项目，适合扩大阅读范围和追查作者实现。
 
 ## 适用场景

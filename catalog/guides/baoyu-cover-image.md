@@ -6,6 +6,8 @@
 
 Skill ID：`baoyu-cover-image`
 
+[打开 Agent 使用的 SKILL.md](../../baoyu-cover-image/SKILL.md)
+
 根据选题和发布位置做文章头图。先明确裁切范围和标题留白，再挑与文章有关的主体。
 
 ## 适用场景

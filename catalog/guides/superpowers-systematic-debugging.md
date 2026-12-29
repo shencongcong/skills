@@ -6,6 +6,8 @@
 
 Skill ID：`superpowers-systematic-debugging`
 
+[打开 Agent 使用的 SKILL.md](../../superpowers-systematic-debugging/SKILL.md)
+
 用复现和证据定位程序故障。对比正常和异常输入，先形成可证伪的假设，再处理根因。
 
 ## 适用场景

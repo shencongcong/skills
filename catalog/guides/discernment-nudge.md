@@ -6,6 +6,8 @@
 
 Skill ID：`discernment-nudge`
 
+[打开 Agent 使用的 SKILL.md](../../discernment-nudge/SKILL.md)
+
 帮你在采纳一份方案前找出最值得复核的假设。用少量具体问题替代重复讨论。
 
 ## 适用场景

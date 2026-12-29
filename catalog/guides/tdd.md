@@ -6,6 +6,8 @@
 
 Skill ID：`tdd`
 
+[打开 Agent 使用的 SKILL.md](../../tdd/SKILL.md)
+
 用一个小的、可复现的行为开始写功能或修 Bug。优先测试对调用方可见的输出与状态。
 
 ## 适用场景

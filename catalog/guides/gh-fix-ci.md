@@ -6,6 +6,8 @@
 
 Skill ID：`gh-fix-ci`
 
+[打开 Agent 使用的 SKILL.md](../../gh-fix-ci/SKILL.md)
+
 适合本地通过但 PR 检查失败时定位原因。先从失败的 job 和第一条有用的错误走到方案，再确认是否改代码。
 
 ## 适用场景

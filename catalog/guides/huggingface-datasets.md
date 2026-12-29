@@ -6,6 +6,8 @@
 
 Skill ID：`huggingface-datasets`
 
+[打开 Agent 使用的 SKILL.md](../../huggingface-datasets/SKILL.md)
+
 在下载或使用数据集前，先查字段、划分、样例和来源，帮助判断数据是否覆盖要研究的问题。
 
 ## 适用场景

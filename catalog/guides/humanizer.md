@@ -6,6 +6,8 @@
 
 Skill ID：`humanizer`
 
+[打开 Agent 使用的 SKILL.md](../../humanizer/SKILL.md)
+
 用于让草稿读起来更自然。适合删掉套话、缩短绕口句子或统一语气，并保留原稿的事实和表达意图。
 
 ## 适用场景

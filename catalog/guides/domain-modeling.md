@@ -6,6 +6,8 @@
 
 Skill ID：`domain-modeling`
 
+[打开 Agent 使用的 SKILL.md](../../domain-modeling/SKILL.md)
+
 将业务名词、关系和变化规则变成团队共用的模型。用真实案例验证名称和约束能否解释不同状态。
 
 ## 适用场景

@@ -6,6 +6,8 @@
 
 Skill ID：`brand-guidelines`
 
+[打开 Agent 使用的 SKILL.md](../../brand-guidelines/SKILL.md)
+
 将 Anthropic 品牌规范应用到明确需要采用该风格的演示或参考设计。用色彩和字体层级保持一致，发布时核实品牌使用范围。
 
 ## 适用场景

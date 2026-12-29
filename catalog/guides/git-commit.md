@@ -6,6 +6,8 @@
 
 Skill ID：`git-commit`
 
+[打开 Agent 使用的 SKILL.md](../../git-commit/SKILL.md)
+
 把混在一起的改动整理成便于审查的提交。比如先提交搜索修复与对应测试，再把单独的文档修改归到另一条提交。
 
 ## 适用场景

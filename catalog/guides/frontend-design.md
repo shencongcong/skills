@@ -6,6 +6,8 @@
 
 Skill ID：`frontend-design`
 
+[打开 Agent 使用的 SKILL.md](../../frontend-design/SKILL.md)
+
 将界面需求具体化为页面层次、组件、视觉和交互状态。用真实的内容密度和设备尺寸确认方案可用。
 
 ## 适用场景

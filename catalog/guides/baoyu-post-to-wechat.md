@@ -6,6 +6,8 @@
 
 Skill ID：`baoyu-post-to-wechat`
 
+[打开 Agent 使用的 SKILL.md](../../baoyu-post-to-wechat/SKILL.md)
+
 将已经完成的 Markdown 或 HTML 稿件整理成公众号草稿。先核对封面、摘要、正文和目标账号，再确认正式发布。
 
 ## 适用场景

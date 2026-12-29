@@ -6,6 +6,8 @@
 
 Skill ID：`create-readme`
 
+[打开 Agent 使用的 SKILL.md](../../create-readme/SKILL.md)
+
 依据项目实际文件编写 README，方便新用户理解用途、安装、运行和拿第一个结果。
 
 ## 适用场景

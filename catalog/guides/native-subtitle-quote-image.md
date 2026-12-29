@@ -6,6 +6,8 @@
 
 Skill ID：`native-subtitle-quote-image`
 
+[打开 Agent 使用的 SKILL.md](../../native-subtitle-quote-image/SKILL.md)
+
 把视频里几段相关的画面和字幕做成一张竖版长图。能按真实时间点选画面，便于与原素材核对。
 
 ## 适用场景

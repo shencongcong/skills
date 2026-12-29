@@ -6,6 +6,8 @@
 
 Skill ID：`tailored-resume-generator`
 
+[打开 Agent 使用的 SKILL.md](../../tailored-resume-generator/SKILL.md)
+
 围绕真实经历调整简历的重点与顺序。先把岗位要求和已有项目对齐，再润色行动和结果。
 
 ## 适用场景

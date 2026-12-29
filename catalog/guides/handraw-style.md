@@ -6,6 +6,8 @@
 
 Skill ID：`handraw-style`
 
+[打开 Agent 使用的 SKILL.md](../../handraw-style/SKILL.md)
+
 把主题变成可复用的手绘风格描述，便于同一个栏目持续用类似构图、线条和配色出图。
 
 ## 适用场景

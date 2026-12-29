@@ -6,6 +6,8 @@
 
 Skill ID：`slack-gif-creator`
 
+[打开 Agent 使用的 SKILL.md](../../slack-gif-creator/SKILL.md)
+
 把一个动作做成轻量、可循环的 GIF，适合小尺寸头像或消息表情。
 
 ## 适用场景

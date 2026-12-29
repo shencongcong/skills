@@ -6,6 +6,8 @@
 
 Skill ID：`academy-guide`
 
+[打开 Agent 使用的 SKILL.md](../../academy-guide/SKILL.md)
+
 按应用场景挑 Claude Academy 的课程，适合用短路径掌握产品功能。优先列出能完成目标的入门材料。
 
 ## 适用场景

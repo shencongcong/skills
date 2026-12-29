@@ -6,6 +6,8 @@
 
 Skill ID：`paper-analysis-assistant`
 
+[打开 Agent 使用的 SKILL.md](../../paper-analysis-assistant/SKILL.md)
+
 把论文拆成研究问题、证据和限制，便于判断是否值得精读或用于汇报。让每个关键判断都能回到原文。
 
 ## 适用场景

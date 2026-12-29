@@ -6,6 +6,8 @@
 
 Skill ID：`obsidian-markdown`
 
+[打开 Agent 使用的 SKILL.md](../../obsidian-markdown/SKILL.md)
+
 用于整理 Obsidian 里的 Markdown 笔记，包括双向链接、属性、标签和嵌入。适合先从少量笔记试做，确认链接规则后再扩大处理范围。
 
 ## 适用场景

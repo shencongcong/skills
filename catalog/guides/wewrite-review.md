@@ -6,6 +6,8 @@
 
 Skill ID：`wewrite-review`
 
+[打开 Agent 使用的 SKILL.md](../../wewrite-review/SKILL.md)
+
 在文章发布前核验关键证据并改稿。适合检查标题承诺、例子能否支撑结论，以及逻辑跳步。
 
 ## 适用场景

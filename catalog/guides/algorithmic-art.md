@@ -6,6 +6,8 @@
 
 Skill ID：`algorithmic-art`
 
+[打开 Agent 使用的 SKILL.md](../../algorithmic-art/SKILL.md)
+
 用代码生成可调整的图案。设定随机种子后可以找回同一画面，适合给同一栏目制作一组视觉变体。
 
 ## 适用场景

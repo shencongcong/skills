@@ -6,6 +6,8 @@
 
 Skill ID：`doc-coauthoring`
 
+[打开 Agent 使用的 SKILL.md](../../doc-coauthoring/SKILL.md)
+
 适合与 AI 来回讨论后定稿的提案和技术文档。先补读者需要的背景，再写段落并用陌生读者视角检查。
 
 ## 适用场景

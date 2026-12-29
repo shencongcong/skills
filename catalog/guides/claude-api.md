@@ -6,6 +6,8 @@
 
 Skill ID：`claude-api`
 
+[打开 Agent 使用的 SKILL.md](../../claude-api/SKILL.md)
+
 为 Claude API 接入查找官方 SDK 和接口用法。先确认语言、现有版本与功能，再给符合项目结构的示例。
 
 ## 适用场景

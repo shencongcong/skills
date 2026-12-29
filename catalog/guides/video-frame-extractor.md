@@ -6,6 +6,8 @@
 
 Skill ID：`video-frame-extractor`
 
+[打开 Agent 使用的 SKILL.md](../../video-frame-extractor/SKILL.md)
+
 在指定时间点提取静态画面，用于选择封面或记录镜头。输出以时间命名，便于回到视频复核。
 
 ## 适用场景

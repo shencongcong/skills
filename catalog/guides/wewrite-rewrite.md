@@ -6,6 +6,8 @@
 
 Skill ID：`wewrite-rewrite`
 
+[打开 Agent 使用的 SKILL.md](../../wewrite-rewrite/SKILL.md)
+
 把已有文章重组为不同平台的版本。图文侧重快速扫读和页面结构，口播侧重听得懂的句子与时间分配。
 
 ## 适用场景

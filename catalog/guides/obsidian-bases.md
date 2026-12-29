@@ -6,6 +6,8 @@
 
 Skill ID：`obsidian-bases`
 
+[打开 Agent 使用的 SKILL.md](../../obsidian-bases/SKILL.md)
+
 将具有共同属性的 Obsidian 笔记显示成表格或卡片。重点是统一字段类型，从而让筛选和排序稳定工作。
 
 ## 适用场景

@@ -6,6 +6,8 @@
 
 Skill ID：`grill-with-docs`
 
+[打开 Agent 使用的 SKILL.md](../../grill-with-docs/SKILL.md)
+
 结合项目现有术语和文档逐项确认含糊需求。把已经决定的内容与必须由人确认的边界分开。
 
 ## 适用场景
