@@ -2,7 +2,7 @@
 
 # Skill 好用指南
 
-微信小程序「Skill 好用指南」的公开目录，共 **85 个 AI Skills**。每条包含中文使用指南、可复制的示例和 GitHub 来源。
+微信小程序「Skill 好用指南」的公开目录。每条包含中文使用指南、可复制的示例和 GitHub 来源。
 
 [返回个人 Skills 仓库](../README.md) · [查看 JSON 数据](skills.json)
 
@@ -144,6 +144,8 @@
 
 ## 按分类浏览全部技能
 
+共 **85 个 Skill**。
+
 ### 办公文档（14）
 
 | Skill 指南 | 用途 | 安装文件 | 来源 |
@@ -262,6 +264,6 @@
 node scripts/export-catalog.cjs /path/to/mini-program
 ```
 
-脚本从小程序的 `data/skills.js` 和 `data/skill-guides.js` 生成此索引、中文指南和 JSON。
+脚本从小程序的 `data/skills.js` 和 `data/skill-guides.js` 生成此索引、仓库首页的目录、中文指南和 JSON。
 
 第三方 Skill 的安装文件和许可证以各条目的上游项目为准。
