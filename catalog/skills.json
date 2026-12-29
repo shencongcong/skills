@@ -1,0 +1,4620 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "office",
+      "name": "办公文档"
+    },
+    {
+      "id": "writing",
+      "name": "内容创作"
+    },
+    {
+      "id": "media",
+      "name": "图像视频"
+    },
+    {
+      "id": "dev",
+      "name": "开发工具"
+    },
+    {
+      "id": "automation",
+      "name": "自动化"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "wechat-creation",
+      "name": "公众号创作",
+      "flow": "选题 → 写稿 → 审稿 → 排版 → 存草稿 → 复盘",
+      "skills": [
+        {
+          "id": "wewrite-topic",
+          "stage": "选题"
+        },
+        {
+          "id": "content-research-writer",
+          "stage": "找资料"
+        },
+        {
+          "id": "wewrite-write",
+          "stage": "写稿"
+        },
+        {
+          "id": "humanizer",
+          "stage": "润色"
+        },
+        {
+          "id": "wewrite-review",
+          "stage": "审稿"
+        },
+        {
+          "id": "article-illustrator",
+          "stage": "配图"
+        },
+        {
+          "id": "baoyu-cover-image",
+          "stage": "封面"
+        },
+        {
+          "id": "baoyu-format-markdown",
+          "stage": "排版"
+        },
+        {
+          "id": "wewrite-publish",
+          "stage": "排版与草稿"
+        },
+        {
+          "id": "wechat-draft",
+          "stage": "存草稿"
+        },
+        {
+          "id": "baoyu-post-to-wechat",
+          "stage": "发布"
+        },
+        {
+          "id": "wewrite-stats",
+          "stage": "复盘"
+        }
+      ]
+    },
+    {
+      "id": "rednote-creation",
+      "name": "小红书创作",
+      "flow": "改写文案 → 拆分图卡 → 制作封面",
+      "skills": [
+        {
+          "id": "wewrite-rewrite",
+          "stage": "文案"
+        },
+        {
+          "id": "baoyu-xhs-images",
+          "stage": "图卡"
+        },
+        {
+          "id": "baoyu-cover-image",
+          "stage": "封面"
+        },
+        {
+          "id": "baoyu-infographic",
+          "stage": "信息图"
+        },
+        {
+          "id": "canvas-design",
+          "stage": "海报"
+        },
+        {
+          "id": "product-marketing-copywriter",
+          "stage": "卖点"
+        },
+        {
+          "id": "handraw-style",
+          "stage": "插画"
+        },
+        {
+          "id": "algorithmic-art",
+          "stage": "图案"
+        },
+        {
+          "id": "brand-guidelines",
+          "stage": "视觉规范"
+        }
+      ]
+    },
+    {
+      "id": "short-video",
+      "name": "短视频制作",
+      "skills": [
+        {
+          "id": "wewrite-rewrite",
+          "stage": "文案"
+        },
+        {
+          "id": "video-frame-extractor",
+          "stage": "取帧"
+        },
+        {
+          "id": "qwen3-asr-assistant",
+          "stage": "转写"
+        },
+        {
+          "id": "remotion-captions",
+          "stage": "字幕"
+        },
+        {
+          "id": "remotion-create",
+          "stage": "视频模板"
+        },
+        {
+          "id": "srt-whiteboard-animation",
+          "stage": "白板动画"
+        },
+        {
+          "id": "native-subtitle-quote-image",
+          "stage": "字幕长图"
+        },
+        {
+          "id": "slack-gif-creator",
+          "stage": "动图"
+        }
+      ]
+    },
+    {
+      "id": "office-productivity",
+      "name": "办公提效",
+      "skills": [
+        {
+          "id": "xlsx",
+          "stage": "表格对账"
+        },
+        {
+          "id": "pdf-processing-pro",
+          "stage": "提取表格"
+        },
+        {
+          "id": "ppt-generator",
+          "stage": "做 PPT"
+        },
+        {
+          "id": "universal-file-converter",
+          "stage": "文件转换"
+        },
+        {
+          "id": "tailored-resume-generator",
+          "stage": "整理简历"
+        },
+        {
+          "id": "internal-comms",
+          "stage": "写周报"
+        },
+        {
+          "id": "theme-factory",
+          "stage": "统一版式"
+        },
+        {
+          "id": "discernment-nudge",
+          "stage": "检查方案"
+        },
+        {
+          "id": "convert-documents-to-markdown"
+        },
+        {
+          "id": "data-storytelling"
+        },
+        {
+          "id": "paper-analysis-assistant"
+        },
+        {
+          "id": "doc-coauthoring"
+        },
+        {
+          "id": "docx"
+        },
+        {
+          "id": "pdf"
+        },
+        {
+          "id": "pptx"
+        },
+        {
+          "id": "jupyter-notebook"
+        },
+        {
+          "id": "huggingface-datasets"
+        },
+        {
+          "id": "huggingface-papers"
+        }
+      ]
+    },
+    {
+      "id": "programmer",
+      "name": "程序员",
+      "flow": "需求 → 实现 → 调试与测试 → 审查与交付",
+      "skills": [
+        {
+          "id": "grill-with-docs",
+          "stage": "澄清需求"
+        },
+        {
+          "id": "domain-modeling",
+          "stage": "业务建模"
+        },
+        {
+          "id": "superpowers-writing-plans",
+          "stage": "开发计划"
+        },
+        {
+          "id": "frontend-design",
+          "stage": "页面设计"
+        },
+        {
+          "id": "composition-patterns",
+          "stage": "组件设计"
+        },
+        {
+          "id": "using-git-worktrees",
+          "stage": "分支开发"
+        },
+        {
+          "id": "tdd",
+          "stage": "测试驱动开发"
+        },
+        {
+          "id": "superpowers-systematic-debugging",
+          "stage": "故障排查"
+        },
+        {
+          "id": "merge-conflict-resolution",
+          "stage": "解决代码冲突"
+        },
+        {
+          "id": "git-advanced-workflows",
+          "stage": "Git 进阶与恢复"
+        },
+        {
+          "id": "unit-test-vue-pinia",
+          "stage": "单元测试"
+        },
+        {
+          "id": "playwright-cli",
+          "stage": "网页验证"
+        },
+        {
+          "id": "verification-before-completion",
+          "stage": "修复后验证"
+        },
+        {
+          "id": "git-commit",
+          "stage": "整理 Git 提交"
+        },
+        {
+          "id": "code-review",
+          "stage": "代码审查"
+        },
+        {
+          "id": "gh-address-comments",
+          "stage": "处理评审反馈"
+        },
+        {
+          "id": "gh-fix-ci",
+          "stage": "排查 CI"
+        },
+        {
+          "id": "finishing-a-development-branch",
+          "stage": "合并与 PR"
+        },
+        {
+          "id": "vercel-react-best-practices",
+          "stage": "性能检查"
+        },
+        {
+          "id": "improve-codebase-architecture",
+          "stage": "寻找重构点"
+        },
+        {
+          "id": "create-readme",
+          "stage": "项目文档"
+        }
+      ]
+    },
+    {
+      "id": "development-automation",
+      "name": "开发与自动化",
+      "skills": [
+        {
+          "id": "diagram-design"
+        },
+        {
+          "id": "archify"
+        },
+        {
+          "id": "frontend-design"
+        },
+        {
+          "id": "superpowers"
+        },
+        {
+          "id": "skill-auditor"
+        },
+        {
+          "id": "obsidian-skills-integrated"
+        },
+        {
+          "id": "agent-team"
+        },
+        {
+          "id": "email-concierge"
+        },
+        {
+          "id": "academy-guide"
+        },
+        {
+          "id": "claude-api"
+        },
+        {
+          "id": "mcp-builder"
+        },
+        {
+          "id": "skill-creator"
+        },
+        {
+          "id": "web-artifacts-builder"
+        },
+        {
+          "id": "webapp-testing"
+        },
+        {
+          "id": "obsidian-markdown"
+        },
+        {
+          "id": "json-canvas"
+        },
+        {
+          "id": "obsidian-bases"
+        },
+        {
+          "id": "composition-patterns"
+        },
+        {
+          "id": "vercel-react-best-practices"
+        },
+        {
+          "id": "web-design-guidelines"
+        },
+        {
+          "id": "gh-fix-ci"
+        },
+        {
+          "id": "gh-address-comments"
+        },
+        {
+          "id": "git-commit"
+        },
+        {
+          "id": "create-readme"
+        },
+        {
+          "id": "unit-test-vue-pinia"
+        },
+        {
+          "id": "using-git-worktrees"
+        },
+        {
+          "id": "finishing-a-development-branch"
+        },
+        {
+          "id": "verification-before-completion"
+        },
+        {
+          "id": "superpowers-writing-plans"
+        },
+        {
+          "id": "superpowers-systematic-debugging"
+        },
+        {
+          "id": "improve-codebase-architecture"
+        },
+        {
+          "id": "code-review"
+        },
+        {
+          "id": "tdd"
+        },
+        {
+          "id": "grill-with-docs"
+        },
+        {
+          "id": "domain-modeling"
+        },
+        {
+          "id": "merge-conflict-resolution"
+        },
+        {
+          "id": "git-advanced-workflows"
+        },
+        {
+          "id": "self-improvement"
+        },
+        {
+          "id": "playwright-cli"
+        },
+        {
+          "id": "skill-installer"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "xlsx",
+      "title": "Excel 表格清洗",
+      "category": "office",
+      "summary": "清理重复数据、补齐公式，把多份台账整理成可核对的表格。",
+      "keywords": [
+        "Excel",
+        "电子表格",
+        "对账",
+        "数据清洗",
+        "透视表",
+        "公式"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "guidePath": "guides/xlsx.md",
+      "guide": {
+        "overview": "适合两份表格按同一编号核对、整理重复记录，或把多个工作表清洗成一份统一格式的台账。先明确匹配规则，再让工具生成单独的结果文件，方便追溯每条差异。",
+        "scenarios": [
+          "核对订单表和收款表，找出漏记、重复和金额差异。",
+          "合并多个月份的台账，统一日期、金额和列名。"
+        ],
+        "preparation": [
+          "在能读取工作簿的工具中准备好该 Skill，并提供两份 Excel 样例或工作簿副本。",
+          "确认哪一列用来匹配、金额用什么单位，以及遇到重复编号要先列出还是汇总。"
+        ],
+        "steps": [
+          {
+            "title": "标清输入",
+            "body": "说明哪张是原始台账、哪张是待核对表，并给出工作表名和匹配字段。"
+          },
+          {
+            "title": "先检查再匹配",
+            "body": "先找空编号、重复编号和格式不一致的值。编号中的前导零按文本保留，重复项先单列。"
+          },
+          {
+            "title": "导出差异表",
+            "body": "生成新工作簿，把金额不一致、仅在 A、仅在 B 的记录分别列出，并汇总条数。"
+          }
+        ],
+        "example": "请按订单编号核对表 A 和表 B。订单号按文本比较，保留前导零，把空编号和重复编号单独列出。金额统一按元保留两位小数。把金额不一致、仅在表 A、仅在表 B 的记录分别放在三个工作表，并写一页差异条数汇总。保留原始文件。",
+        "output": "一份独立的 Excel 对账文件，包含差异明细、异常编号与汇总。",
+        "checks": [
+          "抽查几个有前导零的编号，确认匹配到了正确记录。",
+          "核对汇总条数与各明细表行数，抽查金额单位和小数位。"
+        ]
+      }
+    },
+    {
+      "id": "pdf-processing-pro",
+      "title": "PDF 表格提取",
+      "category": "office",
+      "summary": "批量提取 PDF 表单和表格，也可处理需要 OCR 的扫描件。",
+      "keywords": [
+        "PDF",
+        "表格",
+        "扫描件",
+        "OCR",
+        "录入",
+        "批处理"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/pdf-processing-pro",
+      "guidePath": "guides/pdf-processing-pro.md",
+      "guide": {
+        "overview": "用于把报价单、目录或表单里的表格提取成可编辑数据。文字版 PDF 可优先提取现有文字，扫图版需要文字识别，结果最好带页码，方便逐项复核。",
+        "scenarios": [
+          "把多页报价单中的商品、数量和单价整理进一张表。",
+          "将扫描表单的字段批量录入并标出看不清的值。"
+        ],
+        "preparation": [
+          "准备原始 PDF、要处理的页码，以及希望输出的列名。",
+          "在运行该 Skill 的工具里配置好本地文件访问。扫描件还需要可用的 OCR 环境，依赖见上游说明。"
+        ],
+        "steps": [
+          {
+            "title": "先试一页",
+            "body": "挑一页有代表性的表格，确认是可选中文字的 PDF，还是需要 OCR 的扫描件。"
+          },
+          {
+            "title": "统一列和页码",
+            "body": "先确认样例列的顺序，再处理剩余页面。表头跨页重复时只保留一份，每行记录保留来源页码。"
+          },
+          {
+            "title": "导出并标记疑点",
+            "body": "导出可编辑表格，将模糊数字、合并单元格和识别不确定的内容单独标记。"
+          }
+        ],
+        "example": "请提取这两份报价 PDF 第 2 至 5 页的表格。输出商品名、规格、数量、单价和原文件页码，表头重复时只保留一次。扫描模糊或对齐不清的单元格写「待复核」，不要猜数值。请输出一份表格和待复核清单。",
+        "output": "一份带来源页码的可编辑表格，以及需要人工确认的单元格清单。",
+        "checks": [
+          "回看每份 PDF 的首页、末页和一处跨页表格，核对有没有漏行。",
+          "抽查小数点、数量和单价，尤其是 OCR 标记不确定的数字。"
+        ]
+      }
+    },
+    {
+      "id": "ppt-generator",
+      "title": "从大纲生成 PPT",
+      "category": "office",
+      "summary": "把主题和文字大纲整理成有页面结构的演示文稿。",
+      "keywords": [
+        "PPT",
+        "PPTX",
+        "PowerPoint",
+        "演示",
+        "周报",
+        "汇报"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/ppt-generator",
+      "guidePath": "guides/ppt-generator.md",
+      "guide": {
+        "overview": "把一份已经有材料的大纲变成可继续修改的演示文稿。先确定听众、讲述顺序和时长，再决定哪些内容上屏、哪些内容留在讲稿里。",
+        "scenarios": [
+          "把活动复盘或周报整理成 5–8 页简报。",
+          "把答辩提纲拆成背景、方法、结果和下一步。"
+        ],
+        "preparation": [
+          "准备大纲、可引用的数据或图片，并说明听众、汇报时长和页数。",
+          "如需沿用现有配色或版式，附一页参考或模板。需要导出文件时，请按上游说明配置生成环境。"
+        ],
+        "steps": [
+          {
+            "title": "先确认逐页结构",
+            "body": "要求先列页标题和每页要回答的问题，从大纲里标出缺少证据或数字的部分。"
+          },
+          {
+            "title": "生成演示稿",
+            "body": "确认结构后再生成 PPTX。每页保留一个主要结论，把补充说明放到备注。"
+          },
+          {
+            "title": "试讲并回查",
+            "body": "按汇报时长顺一遍，回查数字和图片来源，检查投影时的字号及页面溢出。"
+          }
+        ],
+        "example": "把我的社团活动复盘大纲做成一份 6 页、5 分钟的 PPT，给指导老师汇报。先给出逐页标题和一句核心结论，按目标、执行、结果、问题和改进整理。确认后生成可编辑的 PPTX，并为每页加一句讲解提示。大纲没有的数据标成待补充。",
+        "output": "一份可编辑的演示稿，含逐页标题、主要内容及讲解提示。",
+        "checks": [
+          "确认页数和讲解时长匹配，每页有一个能在短时间内说清的结论。",
+          "打开成品查看字体、图片和表格是否溢出，并对照材料核对所有数字。"
+        ]
+      }
+    },
+    {
+      "id": "convert-documents-to-markdown",
+      "title": "文档转 Markdown",
+      "category": "office",
+      "summary": "提取 Word、PPT、Excel 或 PDF 的文字与结构，方便整理成笔记。",
+      "keywords": [
+        "Word",
+        "DOCX",
+        "PPT",
+        "Excel",
+        "PDF",
+        "Markdown",
+        "格式转换"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/convert-documents-to-markdown",
+      "guidePath": "guides/convert-documents-to-markdown.md",
+      "guide": {
+        "overview": "把办公文档转换成可搜索、可引用的 Markdown。适合把内容放入笔记库，转换后需要核对表格、脚注和图注。",
+        "scenarios": [
+          "将供应商说明书纳入知识库",
+          "从旧培训课件提取标题、要点和练习题"
+        ],
+        "preparation": [
+          "准备原文的副本，注明哪些表格和链接必须保留",
+          "说明图片要保留原文件、写图注还是只加占位"
+        ],
+        "steps": [
+          {
+            "title": "拆分输入",
+            "body": "按文档分别转换，保留原文件名。"
+          },
+          {
+            "title": "重建层级",
+            "body": "区分标题、列表、引文和表格。"
+          },
+          {
+            "title": "对照抽查",
+            "body": "选一页复杂表格和一页图文混排，与原件对照。"
+          }
+        ],
+        "example": "把这份活动手册 DOCX 和培训 PPT 分别转成 Markdown。保留标题层级、编号与链接，表格尽量保持列对应，无法还原的图片写图注并标记原页。",
+        "output": "两个可独立查看的 Markdown 文件，以及需手工核对的内容清单。",
+        "checks": [
+          "确认超链接仍指向原地址",
+          "检查表格数字是否串列"
+        ]
+      }
+    },
+    {
+      "id": "data-storytelling",
+      "title": "把数据讲清楚",
+      "category": "office",
+      "summary": "用图表和业务背景把分析结果组织成便于理解的汇报。",
+      "keywords": [
+        "数据分析",
+        "图表",
+        "汇报",
+        "统计",
+        "报告",
+        "销售"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/data-storytelling",
+      "guidePath": "guides/data-storytelling.md",
+      "guide": {
+        "overview": "把已经完成的数据分析变成供人决策的汇报。用正文讲结论，把口径和计算过程放进图注或附录，便于追溯。",
+        "scenarios": [
+          "将季度业务数据做成一页汇报",
+          "向项目成员说明指标波动和后续验证方向"
+        ],
+        "preparation": [
+          "准备计算后的数据、周期和统计口径",
+          "写清楚听众要据此讨论或决定什么"
+        ],
+        "steps": [
+          {
+            "title": "定一个问题",
+            "body": "明确读者最需要理解的变化。"
+          },
+          {
+            "title": "选图并解释",
+            "body": "指出主要变化来自哪些类别或时段。"
+          },
+          {
+            "title": "补充依据",
+            "body": "注明基准、单位和暂不能解释的部分。"
+          }
+        ],
+        "example": "用这张模拟月度门店销量表写一页汇报。先写一句结论，再用趋势图标出变化最大的月份，按门店列出贡献，区分数据可见现象和待验证原因。",
+        "output": "一页含核心结论、图表、统计口径和后续问题的汇报。",
+        "checks": [
+          "回算变化幅度，核对基期和图表尺度",
+          "确保数据只支持相关性时，文案未写成因果"
+        ]
+      }
+    },
+    {
+      "id": "paper-analysis-assistant",
+      "title": "论文阅读助手",
+      "category": "office",
+      "summary": "梳理论文的研究问题、方法和结论，辅助整理阅读笔记。",
+      "keywords": [
+        "论文",
+        "文献",
+        "阅读",
+        "PDF",
+        "摘要",
+        "科研"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/paper-analysis-assistant",
+      "guidePath": "guides/paper-analysis-assistant.md",
+      "guide": {
+        "overview": "把论文拆成研究问题、证据和限制，便于判断是否值得精读或用于汇报。让每个关键判断都能回到原文。",
+        "scenarios": [
+          "为读书会整理一篇论文",
+          "比较几篇文章的实验设置和适用范围"
+        ],
+        "preparation": [
+          "准备可读的 PDF 或论文文本，并指明最关心的问题",
+          "注明哪些结论需要页码、章节或图表编号"
+        ],
+        "steps": [
+          {
+            "title": "定位研究问题",
+            "body": "从摘要和引言提取作者声称解决的问题。"
+          },
+          {
+            "title": "追踪证据",
+            "body": "关联方法、数据来源和对应实验。"
+          },
+          {
+            "title": "整理限制",
+            "body": "标出作者明确说明和读者还需验证的部分。"
+          }
+        ],
+        "example": "阅读我提供的论文，列出研究问题、主要实验、关键指标和作者承认的限制。每个结论写对应章节或图号。对无法从正文确认的内容标为待核对。",
+        "output": "一份可用页码、章节或图号回查的阅读笔记。",
+        "checks": [
+          "抽查关键数字和基线比较",
+          "检查作者结论和阅读者推断是否清晰区分"
+        ]
+      }
+    },
+    {
+      "id": "content-research-writer",
+      "title": "资料调研与写作",
+      "category": "writing",
+      "summary": "把已有资料整理成提纲和草稿，并保留关键出处。",
+      "keywords": [
+        "调研",
+        "文章",
+        "写作",
+        "大纲",
+        "引用"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/content-research-writer",
+      "guidePath": "guides/content-research-writer.md",
+      "guide": {
+        "overview": "将不同来源的材料整理成可查证的文章。对于数字、引用和案例保留出处，方便写完后重查。",
+        "scenarios": [
+          "根据采访和活动资料写专题",
+          "把几篇研究资料整理成有引用的教程"
+        ],
+        "preparation": [
+          "准备已有材料与目标读者",
+          "指定引文格式及必须保留的事实"
+        ],
+        "steps": [
+          {
+            "title": "建资料表",
+            "body": "登记来源、日期以及支持的主张。"
+          },
+          {
+            "title": "定结构",
+            "body": "把证据分配到各段并标出空白。"
+          },
+          {
+            "title": "写稿核对",
+            "body": "完成初稿后逐条回查数字和引文。"
+          }
+        ],
+        "example": "用提供的活动记录、现场采访和报名统计写一篇报道。先列大纲，每项数字注明出处，采访对象原话与转述分开。",
+        "output": "一份带大纲、引用和待核事实的稿件。",
+        "checks": [
+          "检查每条数字能否回到原材料",
+          "核对引语和转述有没有混在一起"
+        ]
+      }
+    },
+    {
+      "id": "article-illustrator",
+      "title": "为文章设计配图",
+      "category": "writing",
+      "summary": "判断文章哪些段落需要插图，给出配图主题和构图。",
+      "keywords": [
+        "文章配图",
+        "插画",
+        "公众号",
+        "说明图",
+        "内容"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/article-illustrator",
+      "guidePath": "guides/article-illustrator.md",
+      "guide": {
+        "overview": "给文章设计有信息作用的配图。优先画需要解释的步骤或结构，再决定是否需要封面和装饰性插画。",
+        "scenarios": [
+          "给公众号教程设计关键步骤图",
+          "把对照结论整理成一张说明图"
+        ],
+        "preparation": [
+          "准备正文和发布渠道",
+          "说明已有图片、配色及需要的尺寸"
+        ],
+        "steps": [
+          {
+            "title": "挑选图位",
+            "body": "找出文字难以单独表达的段落。"
+          },
+          {
+            "title": "写配图简报",
+            "body": "逐张定义用途、构图和图注。"
+          },
+          {
+            "title": "回放版面",
+            "body": "确认图片与前后段落匹配并写替代文本。"
+          }
+        ],
+        "example": "阅读这篇绿道指南，为路线分叉和装备清单各设计一张说明图。给插入位置、构图、图注和替代文本。",
+        "output": "一份按段落定位的配图清单及制作说明。",
+        "checks": [
+          "确认每张图解决了正文中的具体问题",
+          "核对图里的路线或数字与正文一致"
+        ]
+      }
+    },
+    {
+      "id": "humanizer",
+      "title": "让草稿更自然",
+      "category": "writing",
+      "summary": "清理套话和生硬表达，保留原稿里的事实与语气。",
+      "keywords": [
+        "润色",
+        "改写",
+        "口语化",
+        "文章",
+        "文案"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/humanizer",
+      "guidePath": "guides/humanizer.md",
+      "guide": {
+        "overview": "用于让草稿读起来更自然。适合删掉套话、缩短绕口句子或统一语气，并保留原稿的事实和表达意图。",
+        "scenarios": [
+          "重写生硬的活动通知",
+          "把冗长的产品说明改成口语化介绍"
+        ],
+        "preparation": [
+          "提供原稿及目标读者",
+          "标出必须保留的日期、链接和引用"
+        ],
+        "steps": [
+          {
+            "title": "确认边界",
+            "body": "列出不能改动的信息。"
+          },
+          {
+            "title": "逐段调整",
+            "body": "删冗余、换具体词，并保持语气适合受众。"
+          },
+          {
+            "title": "对读两稿",
+            "body": "检查改写是否改变承诺、条件或事实。"
+          }
+        ],
+        "example": "把这则社区活动通知改得自然简明。保留报名截止日、地点、费用和所有规则，末尾列出主要调整。",
+        "output": "一份自然的修订稿和改动摘要。",
+        "checks": [
+          "核对关键时间和链接",
+          "检查个人经验和评价没有被自行添加"
+        ]
+      }
+    },
+    {
+      "id": "product-marketing-copywriter",
+      "title": "产品卖点文案",
+      "category": "writing",
+      "summary": "从产品资料中提炼有依据的卖点，给出不同长度的文案。",
+      "keywords": [
+        "产品",
+        "卖点",
+        "电商",
+        "营销",
+        "商品介绍"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/product-marketing-copywriter",
+      "guidePath": "guides/product-marketing-copywriter.md",
+      "guide": {
+        "overview": "从规格、用法和受众需求提炼有依据的商品卖点，可按商品卡、介绍页或推广文案分别写版本。",
+        "scenarios": [
+          "为新品撰写商品卡标题和卖点",
+          "把产品规格整理成场景文案"
+        ],
+        "preparation": [
+          "提供产品规格和可引用的测试证据",
+          "明确渠道、字数及目标读者"
+        ],
+        "steps": [
+          {
+            "title": "整理证据",
+            "body": "为每条候选卖点标出素材依据。"
+          },
+          {
+            "title": "匹配场景",
+            "body": "说明在什么情境下解决什么问题。"
+          },
+          {
+            "title": "写成多个版本",
+            "body": "分别调整篇幅和语气，检查夸大表达。"
+          }
+        ],
+        "example": "用这份通勤背包的规格写一条 25 字商品卡标题和三条卖点。每条卖点标注依据，未验证的防水能力不作承诺。",
+        "output": "一套可直接复核的标题、卖点和依据表。",
+        "checks": [
+          "检查比较级和量化数字是否有凭据",
+          "确认不同渠道的文案没有超出字数"
+        ]
+      }
+    },
+    {
+      "id": "tailored-resume-generator",
+      "title": "按岗位整理简历",
+      "category": "writing",
+      "summary": "根据目标岗位调整简历重点，突出已有项目和经历。",
+      "keywords": [
+        "简历",
+        "求职",
+        "岗位",
+        "实习",
+        "项目经历"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/tailored-resume-generator",
+      "guidePath": "guides/tailored-resume-generator.md",
+      "guide": {
+        "overview": "围绕真实经历调整简历的重点与顺序。先把岗位要求和已有项目对齐，再润色行动和结果。",
+        "scenarios": [
+          "为实习岗位重排项目经历",
+          "根据另一份职位说明调整简历摘要"
+        ],
+        "preparation": [
+          "准备匿名履历和岗位描述",
+          "提供能说明成果的截图、指标或反馈"
+        ],
+        "steps": [
+          {
+            "title": "拆解岗位",
+            "body": "把主要职责和要求分组。"
+          },
+          {
+            "title": "匹配项目",
+            "body": "只选有材料支持的经历。"
+          },
+          {
+            "title": "改写经历",
+            "body": "写清承担的工作与结果，补不齐的数据标记出来。"
+          }
+        ],
+        "example": "根据这份设计实习描述与我的匿名项目笔记，选择三条相关经历。区分我负责的部分和团队成果，缺少量化数据时用有依据的描述。",
+        "output": "一份对应岗位的简历条目草稿。",
+        "checks": [
+          "回看每条技能是否确实用过",
+          "检查所有数字能否从项目记录核实"
+        ]
+      }
+    },
+    {
+      "id": "native-subtitle-quote-image",
+      "title": "视频字幕长图",
+      "category": "media",
+      "summary": "从有权使用的视频中选取带字幕的画面，组合成可阅读的长图。",
+      "keywords": [
+        "自媒体",
+        "视频",
+        "字幕",
+        "金句",
+        "拼图",
+        "长图"
+      ],
+      "source": "https://github.com/chengyi-ai/native-subtitle-quote-image",
+      "guidePath": "guides/native-subtitle-quote-image.md",
+      "guide": {
+        "overview": "把视频里几段相关的画面和字幕做成一张竖版长图。能按真实时间点选画面，便于与原素材核对。",
+        "scenarios": [
+          "从自录访谈选三句要点做宣传图",
+          "把授权教程制作成带字幕的步骤摘要"
+        ],
+        "preparation": [
+          "准备有权使用的视频及候选台词",
+          "说明使用画面内字幕还是依据已核对的文本后期加字"
+        ],
+        "steps": [
+          {
+            "title": "定位片段",
+            "body": "按台词回查具体时间点。"
+          },
+          {
+            "title": "选帧裁切",
+            "body": "选择完整且清晰的画面，保留原有字幕区。"
+          },
+          {
+            "title": "按顺序拼图",
+            "body": "统一宽度，检查主图与字幕缝隙。"
+          }
+        ],
+        "example": "用我拍摄的视频，把三句指定台词按顺序做成竖版长图。保留原画面字幕，另列每句对应时间点。",
+        "output": "一张字幕长图和时间点列表。",
+        "checks": [
+          "逐句回看原视频核台词",
+          "检查数字、标点及主体没有被裁掉"
+        ]
+      }
+    },
+    {
+      "id": "video-frame-extractor",
+      "title": "视频关键帧提取",
+      "category": "media",
+      "summary": "按给定的时间点从视频取帧，便于记录镜头和挑选封面。",
+      "keywords": [
+        "视频",
+        "截图",
+        "封面",
+        "关键帧",
+        "素材"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/video-frame-extractor",
+      "guidePath": "guides/video-frame-extractor.md",
+      "guide": {
+        "overview": "在指定时间点提取静态画面，用于选择封面或记录镜头。输出以时间命名，便于回到视频复核。",
+        "scenarios": [
+          "从自拍短片选两张封面候选",
+          "记录教学演示中器材变化的关键时刻"
+        ],
+        "preparation": [
+          "准备源视频及准确时间点",
+          "指定画面尺寸、是否保留比例和输出格式"
+        ],
+        "steps": [
+          {
+            "title": "列取帧表",
+            "body": "确认时间单位和每张截图用途。"
+          },
+          {
+            "title": "提取与命名",
+            "body": "按原比例生成，用时间点区分。"
+          },
+          {
+            "title": "检查相邻帧",
+            "body": "若有闭眼或模糊，复查邻近画面。"
+          }
+        ],
+        "example": "从我的活动短片提取 00:03、00:08、00:12 三张 PNG，保留画面比例，文件名附时间点。",
+        "output": "三张原比例截图和对应时间。",
+        "checks": [
+          "确认截图内容与所选秒数一致",
+          "检查图片没有不必要的拉伸或裁剪"
+        ]
+      }
+    },
+    {
+      "id": "srt-whiteboard-animation",
+      "title": "字幕转白板动画",
+      "category": "media",
+      "summary": "按字幕的时间轴组织手绘解说内容，辅助制作白板式视频。",
+      "keywords": [
+        "SRT",
+        "字幕",
+        "白板",
+        "动画",
+        "视频"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/srt-whiteboard-animation",
+      "guidePath": "guides/srt-whiteboard-animation.md",
+      "guide": {
+        "overview": "将一段带时间码的 SRT 变成白板解说动画。重点是画面随旁白步骤出现，让读者能跟上解释。",
+        "scenarios": [
+          "把安全用电科普字幕做成流程示意",
+          "为一段课程旁白添加白板演示"
+        ],
+        "preparation": [
+          "准备校对后的 SRT、旁白和画面方向",
+          "标记必须按顺序展示的概念或步骤"
+        ],
+        "steps": [
+          {
+            "title": "分解镜头",
+            "body": "按字幕段落选择画面动作。"
+          },
+          {
+            "title": "对齐动画",
+            "body": "让关键线条和标注匹配字幕时间。"
+          },
+          {
+            "title": "通播检查",
+            "body": "复核字幕时长和画面节奏。"
+          }
+        ],
+        "example": "基于我提供的 30 秒 SRT，制作两个白板镜头解释雨水收集。标注进水口和储水桶，字幕和绘图同步。",
+        "output": "一段按指定时间轴编排的白板动画。",
+        "checks": [
+          "核对字幕起止时间是否对齐",
+          "检查关键线条和文字在手机上是否清楚"
+        ]
+      }
+    },
+    {
+      "id": "handraw-style",
+      "title": "手绘插画风格提示词",
+      "category": "media",
+      "summary": "为主题选择相应的手绘质感、构图和色彩，形成生图描述。",
+      "keywords": [
+        "插画",
+        "手绘",
+        "生图",
+        "提示词",
+        "配色"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/handraw-style",
+      "guidePath": "guides/handraw-style.md",
+      "guide": {
+        "overview": "把主题变成可复用的手绘风格描述，便于同一个栏目持续用类似构图、线条和配色出图。",
+        "scenarios": [
+          "给知识专栏设计统一的手绘横幅",
+          "为活动海报确定两个可比较的插画方向"
+        ],
+        "preparation": [
+          "准备主题、受众和图片用途",
+          "选一两张有权参考的画风示意，说明只参考哪些特征"
+        ],
+        "steps": [
+          {
+            "title": "定画面任务",
+            "body": "确认主体和需留白的位置。"
+          },
+          {
+            "title": "写风格指令",
+            "body": "明确线条、材质、颜色和构图。"
+          },
+          {
+            "title": "比较候选",
+            "body": "检查两版差别是否来自风格而非主题变化。"
+          }
+        ],
+        "example": "为读书会写两版手绘海报提示词。都只画书签和翻开的书，一版用细线稿，一版用粗笔纹理，顶部留标题位置。",
+        "output": "一组可用于生成插画的提示词与版式说明。",
+        "checks": [
+          "检查画面元素是否与主题吻合",
+          "对照画幅确认文字区没有被占"
+        ]
+      }
+    },
+    {
+      "id": "qwen3-asr-assistant",
+      "title": "音频转文字",
+      "category": "media",
+      "summary": "将提供的录音转写成文本，方便回查和后续整理。",
+      "keywords": [
+        "音频",
+        "录音",
+        "ASR",
+        "转写",
+        "会议纪要"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/qwen3-asr-assistant",
+      "guidePath": "guides/qwen3-asr-assistant.md",
+      "guide": {
+        "overview": "把录音整理成能够回查的文字稿。对专有名词、重叠声音和听不清的片段保留标记，便于人工校对。",
+        "scenarios": [
+          "转写经同意的项目讨论",
+          "为自己的课程录音制作字幕底稿"
+        ],
+        "preparation": [
+          "准备经授权的音频和语言信息",
+          "提供可能出现的人名、术语及所需时间标记"
+        ],
+        "steps": [
+          {
+            "title": "确定转写格式",
+            "body": "选择逐句或按时间区间组织。"
+          },
+          {
+            "title": "转写并标疑点",
+            "body": "对重叠声和低置信片段添加标注。"
+          },
+          {
+            "title": "按点复听",
+            "body": "优先核对数字、人名和发言归属。"
+          }
+        ],
+        "example": "转写这份经同意的讨论录音。每段写开始时间，能区分才写发言人，听不清标时间，保留专业术语原拼写。",
+        "output": "一份带时间点和待复听标记的转写稿。",
+        "checks": [
+          "复听数字、人名和结尾",
+          "确认讲话重叠处没有误归给某位发言人"
+        ]
+      }
+    },
+    {
+      "id": "diagram-design",
+      "title": "把流程画成图",
+      "category": "dev",
+      "summary": "将文字里的步骤、角色和关系整理成流程图或时序图。",
+      "keywords": [
+        "流程图",
+        "时序图",
+        "Mermaid",
+        "架构图",
+        "绘图"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/diagram-design",
+      "guidePath": "guides/diagram-design.md",
+      "guide": {
+        "overview": "把文字需求转换成可维护的流程图、时序图或系统图。让节点和箭头能追溯到文档里的明确步骤。",
+        "scenarios": [
+          "为活动报名画办理流程",
+          "给客户端与服务端画请求顺序"
+        ],
+        "preparation": [
+          "提供原始步骤和各角色职责",
+          "标记关键异常、画布方向及导出格式"
+        ],
+        "steps": [
+          {
+            "title": "选图",
+            "body": "步骤和决定用流程图，跨角色请求用时序图。"
+          },
+          {
+            "title": "建节点",
+            "body": "从文字提取参与方和状态转换。"
+          },
+          {
+            "title": "逐路核对",
+            "body": "跟着正常与异常路线走一遍。"
+          }
+        ],
+        "example": "用 Mermaid 给图书借阅画流程图，覆盖查书、未借出、借还和逾期异常。分清读者与馆员，给可编辑源码。",
+        "output": "一份可渲染图形和可编辑的图源。",
+        "checks": [
+          "确认每个分支入口与出口齐全",
+          "检查图中没有加入未定义的规则"
+        ]
+      }
+    },
+    {
+      "id": "archify",
+      "title": "项目架构可视化",
+      "category": "dev",
+      "summary": "根据项目说明梳理模块和接口，生成便于讨论的系统图。",
+      "keywords": [
+        "架构",
+        "系统图",
+        "代码库",
+        "接口",
+        "架构图"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/archify",
+      "guidePath": "guides/archify.md",
+      "guide": {
+        "overview": "从项目的模块、数据或工作流说明整理一张关系图，用于交接或比较架构变化。标注来源可以把讨论拉回实际接口。",
+        "scenarios": [
+          "帮助新同事理解报名系统的组成",
+          "比较架构调整前后的数据走向"
+        ],
+        "preparation": [
+          "准备架构说明、入口和主要目录",
+          "明确系统边界及要解释的层次"
+        ],
+        "steps": [
+          {
+            "title": "定位模块",
+            "body": "区分外部依赖、应用和数据存储。"
+          },
+          {
+            "title": "画关系",
+            "body": "为箭头写清调用、响应或事件方向。"
+          },
+          {
+            "title": "回查变更",
+            "body": "从入口沿关键用户路径验证连线。"
+          }
+        ],
+        "example": "根据报名系统文档画出小程序、报名接口、校验逻辑和数据库的关系。用不同箭头标注读、写和通知。",
+        "output": "一张带模块边界、关系标注及依据的架构图。",
+        "checks": [
+          "核对箭头方向和依赖对象",
+          "把未从资料确认的边界标为待确认"
+        ]
+      }
+    },
+    {
+      "id": "frontend-design",
+      "title": "前端界面设计",
+      "category": "dev",
+      "summary": "把页面需求拆成内容层级、组件、交互状态和布局方案。",
+      "keywords": [
+        "前端",
+        "UI",
+        "交互",
+        "网页",
+        "页面",
+        "界面"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "guidePath": "guides/frontend-design.md",
+      "guide": {
+        "overview": "将界面需求具体化为页面层次、组件、视觉和交互状态。用真实的内容密度和设备尺寸确认方案可用。",
+        "scenarios": [
+          "设计手机端图书查找页",
+          "把现有列表页改成更清晰的筛选界面"
+        ],
+        "preparation": [
+          "提供主要任务、必需字段和目标屏幕",
+          "给现有配色、组件或代表性数据"
+        ],
+        "steps": [
+          {
+            "title": "确定首要任务",
+            "body": "安排用户打开页面后最需要操作的控件。"
+          },
+          {
+            "title": "设计状态",
+            "body": "补充等待、无结果和错误页面。"
+          },
+          {
+            "title": "验证窄屏",
+            "body": "用长文案和少量结果测试布局。"
+          }
+        ],
+        "example": "给图书搜索做手机端方案。放搜索框、分类、结果和无结果入口。以 320px 宽度检查长标题、返回和筛选状态。",
+        "output": "一份页面布局方案和关键状态示意。",
+        "checks": [
+          "检查重要动作在窄屏可见且可触达",
+          "确认无结果时有明确的恢复方式"
+        ]
+      }
+    },
+    {
+      "id": "superpowers",
+      "title": "拆解开发任务",
+      "category": "dev",
+      "summary": "整理需求、实现步骤与验证方式，帮助推进软件改动。",
+      "keywords": [
+        "开发",
+        "代码",
+        "计划",
+        "测试",
+        "调试",
+        "需求"
+      ],
+      "publisher": "Superpowers",
+      "source": "https://github.com/obra/superpowers",
+      "guidePath": "guides/superpowers.md",
+      "guide": {
+        "overview": "将开发任务串成需求确认、计划、实现和验证。适合涉及多个文件、需要区分产品决定和技术步骤的工作。",
+        "scenarios": [
+          "为记笔记工具规划标签筛选",
+          "让多项改动按依赖次序实施和验证"
+        ],
+        "preparation": [
+          "提供当前功能、目标和验收例子",
+          "指出已定约束及需讨论的范围"
+        ],
+        "steps": [
+          {
+            "title": "澄清目标",
+            "body": "用用户路径确定要完成的效果。"
+          },
+          {
+            "title": "拆解执行",
+            "body": "按数据和界面依赖组织改动。"
+          },
+          {
+            "title": "按场景验证",
+            "body": "实现后运行检查并记录实际结果。"
+          }
+        ],
+        "example": "帮我规划读书笔记新增标签筛选，覆盖旧数据、无标签和清空筛选。先给变更计划和验收例子。",
+        "output": "一份可分步执行和审查的开发计划。",
+        "checks": [
+          "确认每个用户结果都对应至少一项验证",
+          "检查旧数据路径已覆盖"
+        ]
+      }
+    },
+    {
+      "id": "skill-auditor",
+      "title": "技能目录体检",
+      "category": "automation",
+      "summary": "盘点 Skill 文件，定位重复项、来源缺失和许可线索。",
+      "keywords": [
+        "Skill",
+        "去重",
+        "许可证",
+        "盘点",
+        "静态检查"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/skill-auditor",
+      "guidePath": "guides/skill-auditor.md",
+      "guide": {
+        "overview": "用静态检查了解 Skill 库的实际结构与重复情况。明确文件位置、来源和许可线索，适合做后续人工复核。",
+        "scenarios": [
+          "为内部 Skill 库找出重复条目",
+          "上线目录前检查来源和许可字段"
+        ],
+        "preparation": [
+          "给出可读的本地 Skill 目录及排除范围",
+          "说明生成报告的位置和要关心的问题"
+        ],
+        "steps": [
+          {
+            "title": "盘点文件",
+            "body": "核对实际目录及可读取的资料。"
+          },
+          {
+            "title": "识别重复",
+            "body": "按同名、引用来源和内容线索归组。"
+          },
+          {
+            "title": "出具证据",
+            "body": "分别列路径、缺失字段和需要核实的项。"
+          }
+        ],
+        "example": "盘点我提供的 Skill 目录，只做静态检查。列出同名或明显同源条目和缺少许可证的目录，每项附文件路径。",
+        "output": "一份能回到原文件核对的清点报告。",
+        "checks": [
+          "检查报告中的路径确实存在",
+          "对相似条目人工确认后再合并"
+        ]
+      }
+    },
+    {
+      "id": "obsidian-skills-integrated",
+      "title": "Obsidian 笔记整理",
+      "category": "automation",
+      "summary": "按 Obsidian 的双链和属性格式维护笔记库。",
+      "keywords": [
+        "Obsidian",
+        "笔记",
+        "知识库",
+        "双链",
+        "Markdown"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/obsidian-skills-integrated",
+      "guidePath": "guides/obsidian-skills-integrated.md",
+      "guide": {
+        "overview": "整理 Obsidian 笔记和画布时，保留双链、属性和已有关系。用小样本预览后，再决定是否批量应用。",
+        "scenarios": [
+          "统一笔记库的标签和属性",
+          "用 Canvas 查看读书笔记之间的关系"
+        ],
+        "preparation": [
+          "准备笔记库副本和可改文件清单",
+          "给现有 YAML 属性、标签和双链示例"
+        ],
+        "steps": [
+          {
+            "title": "读取惯例",
+            "body": "记录属性名称和链接风格。"
+          },
+          {
+            "title": "修改样本",
+            "body": "先整理少量笔记并检查链接。"
+          },
+          {
+            "title": "输出可检查变更",
+            "body": "预览新笔记、属性和画布关系。"
+          }
+        ],
+        "example": "请整理副本中的三篇读书笔记，统一来源与阅读日期，保留双链，另建一张 Canvas 展示它们的关系。",
+        "output": "一组可在 Obsidian 打开的整理版笔记和画布。",
+        "checks": [
+          "检查双链与原链接目标仍一致",
+          "验证新增属性能在软件中识别"
+        ]
+      }
+    },
+    {
+      "id": "agent-team",
+      "title": "多 Agent 任务分工",
+      "category": "automation",
+      "summary": "把复杂任务分配给不同角色，规定它们的交付和复核方式。",
+      "keywords": [
+        "Agent",
+        "协作",
+        "分工",
+        "工作流",
+        "团队"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/agent-team",
+      "guidePath": "guides/agent-team.md",
+      "guide": {
+        "overview": "将一个复杂任务按角色分工，并规定如何交接和复核。适合先确定依赖与合并规则，再并行推进相互独立的部分。",
+        "scenarios": [
+          "组织活动方案的资料、策划和审阅分工",
+          "同时整理几份无依赖的文档输入"
+        ],
+        "preparation": [
+          "明确总体目标、各角色的输入和可用工具",
+          "指定最终由谁整合以及哪些决策要人工确认"
+        ],
+        "steps": [
+          {
+            "title": "分配角色",
+            "body": "按任务而非按人数分配责任。"
+          },
+          {
+            "title": "定义交接",
+            "body": "给出每项交付、依赖和完成条件。"
+          },
+          {
+            "title": "汇总复核",
+            "body": "合并角色结果，核对冲突或缺口。"
+          }
+        ],
+        "example": "为社区环保周拆分资料整理、活动策划和校对三个角色。列每个角色的输入、输出和依赖，并给最终整合顺序。",
+        "output": "一份可执行的角色分工和交接表。",
+        "checks": [
+          "检查同一任务没有重复分给多人",
+          "确认所有输出有明确汇总和复核责任"
+        ]
+      }
+    },
+    {
+      "id": "email-concierge",
+      "title": "邮件整理与回复草稿",
+      "category": "automation",
+      "summary": "分类邮件，提取待办，并为需要回应的消息起草回复。",
+      "keywords": [
+        "邮件",
+        "草稿",
+        "回复",
+        "收件箱",
+        "待办"
+      ],
+      "source": "https://github.com/anbeime/skill/tree/main/skills/email-concierge",
+      "guidePath": "guides/email-concierge.md",
+      "guide": {
+        "overview": "将邮件归类、提取行动项并准备回复草稿。适合先处理模拟或授权范围内的邮件，再由人确认是否发送。",
+        "scenarios": [
+          "整理项目邮件中的行动项和截止时间",
+          "从一封约时间的邮件起草简短回复"
+        ],
+        "preparation": [
+          "准备本人有权处理的邮件或匿名示例",
+          "明确草稿、发送及日历检查的权限边界"
+        ],
+        "steps": [
+          {
+            "title": "归类邮件",
+            "body": "找出需要处理、等待和归档的消息。"
+          },
+          {
+            "title": "起草回复",
+            "body": "保留时间和必要上下文，内容留待确认。"
+          },
+          {
+            "title": "复核待办",
+            "body": "检查收件人、时间区和负责人。"
+          }
+        ],
+        "example": "阅读我给的三封模拟邮件，列出待办和截止时间，再为确认会议时间那封写草稿，等我审阅。",
+        "output": "一份邮件行动列表和待确认回复草稿。",
+        "checks": [
+          "对照原文核实日期、时区和对象",
+          "核实回复没有引入未经确认的承诺"
+        ]
+      }
+    },
+    {
+      "id": "academy-guide",
+      "title": "Claude 学习指南",
+      "category": "dev",
+      "summary": "按学习目标查找 Claude Academy 的课程和教程。",
+      "keywords": [
+        "Claude",
+        "教程",
+        "入门",
+        "课程",
+        "Claude Academy"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
+      "guidePath": "guides/academy-guide.md",
+      "guide": {
+        "overview": "按应用场景挑 Claude Academy 的课程，适合用短路径掌握产品功能。优先列出能完成目标的入门材料。",
+        "scenarios": [
+          "第一次用 Claude Projects 整理文档",
+          "了解 Skills 与连接器适合哪些任务"
+        ],
+        "preparation": [
+          "给出当前经验、可用时间和计划尝试的功能",
+          "说明偏好教程语言与练习方式"
+        ],
+        "steps": [
+          {
+            "title": "锁定目标",
+            "body": "让课程对应具体任务。"
+          },
+          {
+            "title": "核对课程",
+            "body": "检查官方标题、入口和前置知识。"
+          },
+          {
+            "title": "配套练习",
+            "body": "每个环节安排一项可操作的小任务。"
+          }
+        ],
+        "example": "我只有一小时，想练习用 Claude Projects 管理课程笔记。按顺序推荐官方入门材料，并给一个能在十分钟完成的练习。",
+        "output": "一条有官方链接、学习顺序和练习的路径。",
+        "checks": [
+          "核对链接是否通向官方课程",
+          "检查每项内容是否服务于实际目标"
+        ]
+      }
+    },
+    {
+      "id": "algorithmic-art",
+      "title": "用代码生成图案",
+      "category": "media",
+      "summary": "用 p5.js 绘制生成式图案，支持调节颜色、密度等参数。",
+      "keywords": [
+        "p5.js",
+        "生成艺术",
+        "创意编程",
+        "粒子",
+        "图案"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "guidePath": "guides/algorithmic-art.md",
+      "guide": {
+        "overview": "用代码生成可调整的图案。设定随机种子后可以找回同一画面，适合给同一栏目制作一组视觉变体。",
+        "scenarios": [
+          "制作可换色的活动背景",
+          "探索粒子密度或波动参数如何影响构图"
+        ],
+        "preparation": [
+          "明确画布尺寸、色板与图形元素",
+          "准备可运行 p5.js 的环境及是否需要导出静态图"
+        ],
+        "steps": [
+          {
+            "title": "定义参数",
+            "body": "把配色、密度和种子设为可调项。"
+          },
+          {
+            "title": "实现图案",
+            "body": "先验证一种默认构图，再试不同参数。"
+          },
+          {
+            "title": "保存结果",
+            "body": "记录满意画面的种子和参数。"
+          }
+        ],
+        "example": "做一个 p5.js 波纹图案，可调密度和两套配色。让同一个种子复现同一幅图，并给我推荐三个可保存的种子。",
+        "output": "一个可调节并复现图案的网页。",
+        "checks": [
+          "重复输入同一个种子，检查结果一致",
+          "在要求的尺寸上检查边缘和图案密度"
+        ]
+      }
+    },
+    {
+      "id": "brand-guidelines",
+      "title": "应用 Anthropic 品牌样式",
+      "category": "media",
+      "summary": "将 Anthropic 的品牌色和字体规则应用于演示或设计稿。",
+      "keywords": [
+        "品牌规范",
+        "色板",
+        "字体",
+        "视觉规范"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "guidePath": "guides/brand-guidelines.md",
+      "guide": {
+        "overview": "将 Anthropic 品牌规范应用到明确需要采用该风格的演示或参考设计。用色彩和字体层级保持一致，发布时核实品牌使用范围。",
+        "scenarios": [
+          "为品牌风格研究制作参考稿",
+          "给指定风格的演示文稿统一标题和正文"
+        ],
+        "preparation": [
+          "提供需要整理的稿件和输出格式",
+          "说明使用场景及有权使用的品牌资产"
+        ],
+        "steps": [
+          {
+            "title": "核对规范",
+            "body": "从上游确认色值和字体用法。"
+          },
+          {
+            "title": "映射样式",
+            "body": "指定标题、正文、强调项分别应用何种属性。"
+          },
+          {
+            "title": "输出样稿",
+            "body": "用一页示例突出文字对比和层级。"
+          }
+        ],
+        "example": "把我的两页品牌风格研究稿统一为 Anthropic 的配色和字号层级，输出带色值的样稿，明确它是个人研究。",
+        "output": "一份标注样式角色的排版参考稿。",
+        "checks": [
+          "核对颜色和字体对应参考规范",
+          "检查示例没有暗示官方背书"
+        ]
+      }
+    },
+    {
+      "id": "canvas-design",
+      "title": "海报与静态视觉设计",
+      "category": "media",
+      "summary": "从主题和文案出发，制作可导出的海报或静态设计稿。",
+      "keywords": [
+        "海报",
+        "平面设计",
+        "排版",
+        "PNG",
+        "视觉"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "guidePath": "guides/canvas-design.md",
+      "guide": {
+        "overview": "为明确主题制作静态海报或视觉稿。把时间、地点等行动信息和装饰分层，方便实际发布和检查。",
+        "scenarios": [
+          "做线下读书会海报",
+          "为课程做可打印的首页插图"
+        ],
+        "preparation": [
+          "准备准确文案、适用画布尺寸和可用素材",
+          "标记文字安全区、二维码或印刷需求"
+        ],
+        "steps": [
+          {
+            "title": "搭信息层级",
+            "body": "先安排标题、时间地点和行动信息。"
+          },
+          {
+            "title": "生成构图",
+            "body": "用留白和对比突出阅读顺序。"
+          },
+          {
+            "title": "按尺寸验收",
+            "body": "导出所需版本并复看文字和二维码区域。"
+          }
+        ],
+        "example": "做一张 A4 读书交换海报，活动名居首，日期地点可远距离阅读，右下方给报名二维码留方形空位。",
+        "output": "一份按目标画幅制作的海报。",
+        "checks": [
+          "核实活动文字和二维码空位",
+          "检查缩小及打印后仍可读取"
+        ]
+      }
+    },
+    {
+      "id": "claude-api",
+      "title": "Claude API 开发参考",
+      "category": "dev",
+      "summary": "查询 Claude API 和 SDK 的用法，辅助接入流式响应、工具调用等功能。",
+      "keywords": [
+        "Claude",
+        "API",
+        "SDK",
+        "流式响应",
+        "工具调用"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "guidePath": "guides/claude-api.md",
+      "guide": {
+        "overview": "为 Claude API 接入查找官方 SDK 和接口用法。先确认语言、现有版本与功能，再给符合项目结构的示例。",
+        "scenarios": [
+          "在 Python 项目里添加流式回复",
+          "为现有调用补充超时和错误处理"
+        ],
+        "preparation": [
+          "注明语言、SDK 版本和调用场景",
+          "使用环境变量管理密钥，提供去除密钥的错误信息"
+        ],
+        "steps": [
+          {
+            "title": "查文档",
+            "body": "按语言与版本定位官方接口说明。"
+          },
+          {
+            "title": "写最小示例",
+            "body": "演示正常调用和必要的错误处理。"
+          },
+          {
+            "title": "本地检查",
+            "body": "区分连接成功、超时和配置问题。"
+          }
+        ],
+        "example": "为我现有的 Python 工具写 Claude 流式输出的最小示例，密钥从环境变量读取，给出依赖、运行方式和超时处理。",
+        "output": "一份与项目语言匹配的 SDK 示例与配置说明。",
+        "checks": [
+          "检查示例的接口名称和参数出自对应版本文档",
+          "确认日志不包含密钥"
+        ]
+      }
+    },
+    {
+      "id": "discernment-nudge",
+      "title": "帮你审视 AI 生成的方案",
+      "category": "writing",
+      "summary": "针对一份草稿或建议提出复核问题，帮助发现关键假设和待确认的事实。",
+      "keywords": [
+        "事实核对",
+        "复核",
+        "批判性思维",
+        "方案",
+        "判断"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
+      "guidePath": "guides/discernment-nudge.md",
+      "guide": {
+        "overview": "帮你在采纳一份方案前找出最值得复核的假设。用少量具体问题替代重复讨论。",
+        "scenarios": [
+          "复核活动预算的关键假设",
+          "检查项目建议中的依赖和证据空白"
+        ],
+        "preparation": [
+          "准备方案、决策期限和判断标准",
+          "列出已知数据与明确的不确定项"
+        ],
+        "steps": [
+          {
+            "title": "挑关键判断",
+            "body": "定位最可能改变结论的假设。"
+          },
+          {
+            "title": "提出复核问题",
+            "body": "说明要看什么数据或向谁核实。"
+          },
+          {
+            "title": "记录影响",
+            "body": "标出不同答案会怎样改变决策。"
+          }
+        ],
+        "example": "复核这份活动预算，挑出三条最可能影响能否执行的假设。针对每条写一个能核实的问题和一个可查的数据来源。",
+        "output": "一份短而具体的复核问题清单。",
+        "checks": [
+          "检查每个问题都指向可取得的信息",
+          "确认答案可能改变哪项判断"
+        ]
+      }
+    },
+    {
+      "id": "doc-coauthoring",
+      "title": "协作撰写方案与说明",
+      "category": "office",
+      "summary": "把写文档分为梳理背景、组织草稿和检查读者能否理解几个步骤。",
+      "keywords": [
+        "文档协作",
+        "提案",
+        "技术规格",
+        "说明书",
+        "项目文档"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+      "guidePath": "guides/doc-coauthoring.md",
+      "guide": {
+        "overview": "适合与 AI 来回讨论后定稿的提案和技术文档。先补读者需要的背景，再写段落并用陌生读者视角检查。",
+        "scenarios": [
+          "撰写功能变更提案",
+          "和团队共同整理交接或决策记录"
+        ],
+        "preparation": [
+          "提供草稿或零散材料、目标读者和用途",
+          "列出已经定下的事项与还需要讨论的问题"
+        ],
+        "steps": [
+          {
+            "title": "访谈补背景",
+            "body": "先回答读者看不到的关键背景。"
+          },
+          {
+            "title": "逐节写作",
+            "body": "确认提纲后补正文，待定问题保留标记。"
+          },
+          {
+            "title": "读者试读",
+            "body": "用第一次接触项目的视角检查前置知识和术语。"
+          }
+        ],
+        "example": "跟我一起写图书馆预约改版提案。先问现有流程、读者和待决事项，再给提纲。只在我确认后展开，结尾列出仍需团队决定的问题。",
+        "output": "一份带决策背景、方案和待定问题的协作文档。",
+        "checks": [
+          "确认待决问题未被写成定论",
+          "检查新读者能否理解每个术语和下一步"
+        ]
+      }
+    },
+    {
+      "id": "docx",
+      "title": "创建和编辑 Word 文档",
+      "category": "office",
+      "summary": "整理 Word 内容与样式，处理标题层级、表格、目录和页码。",
+      "keywords": [
+        "Word",
+        "DOCX",
+        "文档",
+        "目录",
+        "页码",
+        "排版"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "guidePath": "guides/docx.md",
+      "guide": {
+        "overview": "用来创建或编辑可继续修改的 Word 文件。涉及正式模板时，先明确须沿用的样式，再改内容和结构。",
+        "scenarios": [
+          "排版活动手册或操作规程",
+          "更新现有报告的表格、目录和页码"
+        ],
+        "preparation": [
+          "准备原 DOCX 或模板的副本，提供新内容和插入位置",
+          "列出页眉、编号、批注等必须保留的部分"
+        ],
+        "steps": [
+          {
+            "title": "读取模板",
+            "body": "核对标题样式、段落编号和分节。"
+          },
+          {
+            "title": "编辑副本",
+            "body": "按指定位置替换文字或表格，沿用样式。"
+          },
+          {
+            "title": "打开检查",
+            "body": "核对分页、目录、页眉和表格。"
+          }
+        ],
+        "example": "用我给的 Word 模板制作活动手册。保留页眉页脚，按模板格式新增报名流程和时间表，并将新内容纳入目录。导出可编辑副本。",
+        "output": "一份按模板排版、可继续编辑的 DOCX 文件。",
+        "checks": [
+          "确认目录和标题层级一致",
+          "检查跨页表头和页码是否符合要求"
+        ]
+      }
+    },
+    {
+      "id": "internal-comms",
+      "title": "团队通知与工作周报",
+      "category": "writing",
+      "summary": "把团队工作信息整理为进度更新、内部通知或常见问题。",
+      "keywords": [
+        "写周报",
+        "工作周报",
+        "内部通知",
+        "团队沟通",
+        "FAQ"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "guidePath": "guides/internal-comms.md",
+      "guide": {
+        "overview": "把杂乱的团队信息写成可发送给成员核对的内部通知、周报或 FAQ。突出事项、负责人和时间。",
+        "scenarios": [
+          "汇总几个工作流的周进展",
+          "向团队宣布会议和流程变化"
+        ],
+        "preparation": [
+          "提供工作记录、目标读者和用途",
+          "明确可以转发的范围与截止时间"
+        ],
+        "steps": [
+          {
+            "title": "归类事项",
+            "body": "确认进展、阻塞、决定和待办。"
+          },
+          {
+            "title": "写出责任",
+            "body": "逐项明确负责人和下一次检查点。"
+          },
+          {
+            "title": "校对口径",
+            "body": "把待确认事项留在可见位置。"
+          }
+        ],
+        "example": "把本周项目记录整理成一份团队周报，按已完成、阻塞、下周行动分组。行动项列负责人和日期，未知信息标待确认。",
+        "output": "一份可转发给团队复核的周报草稿。",
+        "checks": [
+          "回查所有责任人和截止日",
+          "区分已做决定和仍待讨论的事项"
+        ]
+      }
+    },
+    {
+      "id": "mcp-builder",
+      "title": "开发 MCP 服务",
+      "category": "dev",
+      "summary": "为 AI 工具接入外部数据或服务，设计 MCP 工具接口与输入结构。",
+      "keywords": [
+        "MCP",
+        "Model Context Protocol",
+        "服务端",
+        "接口",
+        "集成"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "guidePath": "guides/mcp-builder.md",
+      "guide": {
+        "overview": "将现有服务的功能设计成结构清晰的 MCP 工具。合理限制输入、输出和权限，便于 Agent 稳定调用。",
+        "scenarios": [
+          "为图书目录提供关键词查询和详情工具",
+          "把内部文档检索包装成只读工具"
+        ],
+        "preparation": [
+          "提供可访问的数据契约与测试资料",
+          "确认 SDK 语言、可调用范围和身份验证方式"
+        ],
+        "steps": [
+          {
+            "title": "定义工具",
+            "body": "说明每个工具的任务、参数和返回。"
+          },
+          {
+            "title": "实现边界",
+            "body": "对无效参数、无结果和错误给清晰反馈。"
+          },
+          {
+            "title": "本地验证",
+            "body": "用正常和异常样例检查返回。"
+          }
+        ],
+        "example": "用模拟图书数据设计 MCP 服务，提供按书名搜索和查看详情。限制返回条数，并覆盖查询为空和无结果。",
+        "output": "一份工具定义、服务示例和可复查测试。",
+        "checks": [
+          "检查输入校验和出错信息",
+          "确认工具只能访问指定数据范围"
+        ]
+      }
+    },
+    {
+      "id": "pdf",
+      "title": "PDF 阅读与页面整理",
+      "category": "office",
+      "summary": "提取 PDF 文字和图片，合并文件或按指定页码拆分、调整页面。",
+      "keywords": [
+        "PDF",
+        "合并",
+        "拆分",
+        "旋转",
+        "提取文字",
+        "打印"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "guidePath": "guides/pdf.md",
+      "guide": {
+        "overview": "处理 PDF 合并、拆分、旋转或提取。先确定文件在什么位置需要改动，再以新文件交付，保留原件备查。",
+        "scenarios": [
+          "按清单合并活动资料",
+          "从报告中抽取两页表格及文字"
+        ],
+        "preparation": [
+          "准备可以访问的 PDF 副本，提供文件顺序与操作页码",
+          "区分纸面印刷页码和阅读器显示的文件页序"
+        ],
+        "steps": [
+          {
+            "title": "列出操作",
+            "body": "逐个文件标记保留、旋转或提取的页。"
+          },
+          {
+            "title": "生成副本",
+            "body": "按清单处理，记录每段来自哪里。"
+          },
+          {
+            "title": "抽查结果",
+            "body": "打开新文件，检查接缝页和旋转方向。"
+          }
+        ],
+        "example": "将两份活动 PDF 依次合并，第二份仅保留文件页序第 2–4 页，将其中横置的一页转正。给合并版和来源页对照。",
+        "output": "一份可阅读的合并 PDF 和页序对照。",
+        "checks": [
+          "比对成品总页数和页序清单",
+          "打开横置页确认文字方向"
+        ]
+      }
+    },
+    {
+      "id": "pptx",
+      "title": "编辑已有 PPT 演示稿",
+      "category": "office",
+      "summary": "读取和修改 PowerPoint 文件，调整页面布局、替换内容或整理演讲备注。",
+      "keywords": [
+        "PPT",
+        "PPTX",
+        "PowerPoint",
+        "演示稿",
+        "幻灯片",
+        "模板"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "guidePath": "guides/pptx.md",
+      "guide": {
+        "overview": "在已有演示文稿上更新内容或整理版式。适合必须沿用母版、备注或原有图片的汇报。",
+        "scenarios": [
+          "更新周报里的实际进度",
+          "整理旧课件中的讲解备注和图表"
+        ],
+        "preparation": [
+          "准备 PPTX 副本和替换材料",
+          "注明页号、母版限制与允许调整的范围"
+        ],
+        "steps": [
+          {
+            "title": "识别页面",
+            "body": "确认修改页和对应布局。"
+          },
+          {
+            "title": "按模板更新",
+            "body": "替换指定对象，更新相关标题与备注。"
+          },
+          {
+            "title": "放映复核",
+            "body": "逐页看字号、留白、图表标签和重叠。"
+          }
+        ],
+        "example": "把第 3 页进度表换成提供的新数据，更新两句提要并保留配色。第 4 页只补备注。输出新 PPTX，并列出改了哪几页。",
+        "output": "一份可编辑 PPTX 和简短改动记录。",
+        "checks": [
+          "确认未授权页面仍与原稿一致",
+          "检查图表数值、单位和放映布局"
+        ]
+      }
+    },
+    {
+      "id": "skill-creator",
+      "title": "创建和测试你的 Skill",
+      "category": "automation",
+      "summary": "把重复任务写成可复用的 Skill，并用测试用例检查触发与输出。",
+      "keywords": [
+        "SKILL.md",
+        "Agent Skill",
+        "创建技能",
+        "评测",
+        "触发"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "guidePath": "guides/skill-creator.md",
+      "guide": {
+        "overview": "把重复做法写成可复用的 Skill，并用触发和输出用例判断说明是否清晰。先写可靠流程，再根据实测修改。",
+        "scenarios": [
+          "为读书笔记整理建立专用 Skill",
+          "优化一个经常触发错误的操作指南"
+        ],
+        "preparation": [
+          "准备真实任务案例及样例输入输出",
+          "说明目标 Agent、可用工具和不适用场景"
+        ],
+        "steps": [
+          {
+            "title": "写触发说明",
+            "body": "列任务特征和应排除的情况。"
+          },
+          {
+            "title": "编写流程",
+            "body": "定义输入、操作和可验证输出。"
+          },
+          {
+            "title": "验证并迭代",
+            "body": "用正例、反例及边界例调整表述。"
+          }
+        ],
+        "example": "把每周收集读书笔记的流程写成 Skill。给三种应触发、两种不应触发的输入，并检查每个例子输出是否齐全。",
+        "output": "一份可安装的 Skill 草稿及评测用例。",
+        "checks": [
+          "确认反例不会触发该流程",
+          "在两组不同输入中核对输出格式"
+        ]
+      }
+    },
+    {
+      "id": "slack-gif-creator",
+      "title": "制作 Slack 动图",
+      "category": "media",
+      "summary": "制作适合在 Slack 中使用的轻量循环 GIF。",
+      "keywords": [
+        "Slack",
+        "GIF",
+        "动图",
+        "表情",
+        "循环动画"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+      "guidePath": "guides/slack-gif-creator.md",
+      "guide": {
+        "overview": "把一个动作做成轻量、可循环的 GIF，适合小尺寸头像或消息表情。",
+        "scenarios": [
+          "做一个项目完成的团队表情",
+          "给活动频道设计简单的循环提醒"
+        ],
+        "preparation": [
+          "选定主体动作、目标大小和背景",
+          "确认使用自制或有权使用的素材"
+        ],
+        "steps": [
+          {
+            "title": "简化动作",
+            "body": "只保留一眼能看懂的变化。"
+          },
+          {
+            "title": "设置循环",
+            "body": "调整起止帧，让过渡不突兀。"
+          },
+          {
+            "title": "按目标导出",
+            "body": "检查缩小后的轮廓和文件体积。"
+          }
+        ],
+        "example": "做一个纸飞机绕一圈后回到起点的原创 Slack 动图。缩小后也能看清，用两三种颜色即可。",
+        "output": "一张可循环播放的轻量 GIF。",
+        "checks": [
+          "观察循环接缝是否跳帧",
+          "在小尺寸查看边缘和主体是否清晰"
+        ]
+      }
+    },
+    {
+      "id": "theme-factory",
+      "title": "给文档和演示统一主题",
+      "category": "media",
+      "summary": "给演示、文档或网页应用一致的色彩与字体，也可以为内容定制主题。",
+      "keywords": [
+        "主题",
+        "配色",
+        "字体",
+        "PPT 美化",
+        "设计风格"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+      "guidePath": "guides/theme-factory.md",
+      "guide": {
+        "overview": "给一组文档、网页或演示统一主题。明确色值、字体角色和常见应用，便于后续素材保持一致。",
+        "scenarios": [
+          "统一系列演示的标题和配色",
+          "将项目网页与配套文档调整成同一视觉风格"
+        ],
+        "preparation": [
+          "准备现有样稿、目标受众和主题方向",
+          "标出文字可读性以及必须保留的品牌元素"
+        ],
+        "steps": [
+          {
+            "title": "选择主题",
+            "body": "先确定文字和背景的主色关系。"
+          },
+          {
+            "title": "分配角色",
+            "body": "定义标题、正文、辅助和强调样式。"
+          },
+          {
+            "title": "应用到样稿",
+            "body": "用真实内容验证由浅至深的层级。"
+          }
+        ],
+        "example": "为社区植物交换活动做一套浅绿色主题，列出标题、正文、按钮和表格的样式，附一页应用示意。",
+        "output": "一套可复用的主题设置和样稿。",
+        "checks": [
+          "检查背景和文字对比是否足够",
+          "确认同级元素在不同页面使用相同样式"
+        ]
+      }
+    },
+    {
+      "id": "web-artifacts-builder",
+      "title": "制作交互式网页作品",
+      "category": "dev",
+      "summary": "用前端组件制作包含筛选、切换和状态联动的 HTML 作品。",
+      "keywords": [
+        "网页",
+        "HTML",
+        "React",
+        "组件",
+        "交互原型",
+        "Artifacts"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "guidePath": "guides/web-artifacts-builder.md",
+      "guide": {
+        "overview": "把想法做成能实际点击的网页原型。适合验证筛选、详情与状态变化，再交给团队继续实现。",
+        "scenarios": [
+          "为读书计划制作交互原型",
+          "在虚构数据上验证活动看板的浏览路径"
+        ],
+        "preparation": [
+          "准备要展示的虚构数据和页面需求",
+          "明确有无既有组件、框架和输出限制"
+        ],
+        "steps": [
+          {
+            "title": "设计状态",
+            "body": "先把页面中切换与筛选的状态列全。"
+          },
+          {
+            "title": "组装原型",
+            "body": "用复用组件显示数据、空状态和详情。"
+          },
+          {
+            "title": "操作检查",
+            "body": "完成一遍主流程和清空场景。"
+          }
+        ],
+        "example": "做一个读书计划页面，用模拟数据展示未开始、在读和完成。支持筛选，点击读书条目后可查看进度。",
+        "output": "一个可操作的网页原型。",
+        "checks": [
+          "检查筛选与详情之间的状态是否一致",
+          "验证无结果与窄屏时的交互"
+        ]
+      }
+    },
+    {
+      "id": "webapp-testing",
+      "title": "测试网页交互",
+      "category": "dev",
+      "summary": "用 Playwright 验证本地网页的交互流程，记录截图和异常。",
+      "keywords": [
+        "Playwright",
+        "网页测试",
+        "前端测试",
+        "截图",
+        "E2E"
+      ],
+      "publisher": "Anthropic",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "guidePath": "guides/webapp-testing.md",
+      "guide": {
+        "overview": "用浏览器自动化核对自己项目里的常规用户操作。测试以明确的预期结果为基准，保存截图帮助复现界面问题。",
+        "scenarios": [
+          "验证搜索、筛选和重置功能",
+          "检查报名表单的正常提交及必填提示"
+        ],
+        "preparation": [
+          "提供有权测试的本地页面地址和启动方式",
+          "准备模拟数据及要求核对的关键规则"
+        ],
+        "steps": [
+          {
+            "title": "列用户流程",
+            "body": "把操作步骤和预期写成可复查用例。"
+          },
+          {
+            "title": "执行并保存证据",
+            "body": "记录首个失败步骤、页面状态和截图。"
+          },
+          {
+            "title": "复测关键场景",
+            "body": "确认异常是否稳定出现。"
+          }
+        ],
+        "example": "在我的本地笔记网站检查搜索、清空和无结果。对照用例实际操作，记录结果和有问题的复现截图。",
+        "output": "一份带测试预期、实际结果和证据的验证报告。",
+        "checks": [
+          "确认使用模拟数据且测试环境可重复",
+          "检查截图与步骤记录能否对应"
+        ]
+      }
+    },
+    {
+      "id": "baoyu-format-markdown",
+      "title": "公众号文章排版",
+      "category": "writing",
+      "summary": "整理文章的标题、段落和列表，将中文稿件排成便于发布的 Markdown。",
+      "keywords": [
+        "公众号排版",
+        "微信排版",
+        "Markdown",
+        "文章格式",
+        "中文排版"
+      ],
+      "aliases": [
+        "baoyu",
+        "宝玉技能"
+      ],
+      "publisher": "宝玉",
+      "requirements": "运行原项目的排版脚本需要 Bun，也可按项目说明通过 npx 调用。",
+      "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-format-markdown",
+      "guidePath": "guides/baoyu-format-markdown.md",
+      "guide": {
+        "overview": "适合给已有中文稿件梳理标题、列表、引文和重点段落。输出是排好结构的 Markdown，可以先在本地校对，准备发布时再做公众号预览。",
+        "scenarios": [
+          "把活动通知排成读者能扫读的公众号稿件。",
+          "整理访谈或教程里混乱的标题、步骤和引用。"
+        ],
+        "preparation": [
+          "准备纯文本或 Markdown 草稿，并标记不得改动的时间、地点、链接和数字。",
+          "运行上游排版脚本时需要 Bun，也可以按上游说明通过 npx 调用。"
+        ],
+        "steps": [
+          {
+            "title": "说明读者与结构",
+            "body": "告诉工具读者最先需要看到什么，并指定要保留的标题、引文和附件信息。"
+          },
+          {
+            "title": "排出可扫读的层级",
+            "body": "用小标题区分主题，用列表呈现步骤，把报名日期或行动项放在容易找到的位置。"
+          },
+          {
+            "title": "核对并预览",
+            "body": "对照原稿检查名称、链接和数字。准备用于公众号时，到编辑器里再看一次手机预览。"
+          }
+        ],
+        "example": "请把这份图书交换活动通知整理成公众号用的 Markdown 草稿。开头两句说明活动对象和卖点，后面用「时间与地点」「如何报名」「交换规则」三个小节。用列表整理报名步骤，突出截止时间。保留原文里的时间、地点、报名链接和规则，不自行补充信息。",
+        "output": "一份标题层级清楚、重点突出的 Markdown 稿件，可继续编辑和预览。",
+        "checks": [
+          "对照原稿核对时间、报名条件和链接，确认信息齐全。",
+          "在预览中查看标题、列表、图片和链接的显示效果。"
+        ]
+      }
+    },
+    {
+      "id": "baoyu-xhs-images",
+      "title": "小红书图卡",
+      "category": "media",
+      "summary": "把一篇文章拆成多张信息卡片，统一封面、配色与排版。",
+      "keywords": [
+        "自媒体",
+        "小红书图卡",
+        "小红书图文",
+        "小红书排版",
+        "图文卡片",
+        "小红书",
+        "知识卡片",
+        "海报"
+      ],
+      "aliases": [
+        "baoyu",
+        "宝玉技能"
+      ],
+      "publisher": "宝玉",
+      "requirements": "生成图片需要已配置的生图工具，具体选项见上游说明。",
+      "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-xhs-images",
+      "guidePath": "guides/baoyu-xhs-images.md",
+      "guide": {
+        "overview": "把较长的内容拆成一组适合手机浏览的图卡。先做逐页文案和封面，确定每页传达一个信息，再用同一套配色和版式生成整组图片。",
+        "scenarios": [
+          "把读书笔记拆成封面和几张观点卡片。",
+          "把做法清单或活动攻略整理成连贯的步骤图。"
+        ],
+        "preparation": [
+          "准备原稿、希望生成的页数和偏好的风格。如有图片，提供有权使用的素材。",
+          "生成成品图卡需要已配置的生图工具。先预留确认逐页文案和风格的时间。"
+        ],
+        "steps": [
+          {
+            "title": "拆成逐页文案",
+            "body": "先写封面标题，再给每页定一个主要观点。长段落拆短，确认没有漏掉关键说明。"
+          },
+          {
+            "title": "先看封面和样张",
+            "body": "选定配色、版式和图片比例，先做一张封面和一张内容页，确认文字大小。"
+          },
+          {
+            "title": "生成整组并校对",
+            "body": "样张确认后生成剩余页面，逐张检查文字和边距，按阅读顺序给文件命名。"
+          }
+        ],
+        "example": "把我提供的五条读书笔记做成 6 张竖版图卡。第 1 张做封面，后面每张只讲一个观点，标题尽量短，正文最多三行。用米白和深绿色，保留足够边距。请先给我逐页文案和一张样图，确认后再生成全组。",
+        "output": "一组带封面、风格统一且按顺序命名的图卡。",
+        "checks": [
+          "在手机上缩小到正常浏览大小，检查标题、正文和边缘有没有裁切。",
+          "逐张对照原稿，核对中文错字、数字和阅读顺序。"
+        ]
+      }
+    },
+    {
+      "id": "baoyu-infographic",
+      "title": "一键做信息图",
+      "category": "media",
+      "summary": "把步骤、对比或时间线组织成一张易读的信息图。",
+      "keywords": [
+        "信息图",
+        "流程图",
+        "可视化",
+        "时间轴",
+        "对比图"
+      ],
+      "aliases": [
+        "baoyu",
+        "宝玉技能"
+      ],
+      "publisher": "宝玉",
+      "requirements": "生成成品图片需要已配置的生图工具。",
+      "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-infographic",
+      "guidePath": "guides/baoyu-infographic.md",
+      "guide": {
+        "overview": "把流程、比较或时间轴压缩成可扫读的一张信息图。文字、数字和顺序先确认，再生成画面。",
+        "scenarios": [
+          "把报名流程做成手机竖图",
+          "把两种工具的优缺点放在同一张对比图"
+        ],
+        "preparation": [
+          "准备已核对的数据和每步核心动作",
+          "写清目标尺寸和有无可调用的生图工具",
+          "生成成品图片需要已配置的生图工具。"
+        ],
+        "steps": [
+          {
+            "title": "选结构",
+            "body": "按信息关系选择流程、对比或时间线。"
+          },
+          {
+            "title": "做草图",
+            "body": "每个区块给一句标题和少量文字。"
+          },
+          {
+            "title": "出图复查",
+            "body": "核对箭头、数字和显示尺寸。"
+          }
+        ],
+        "example": "把报名、签到、参与、反馈四步做成 3:4 竖图。每步保留一行，箭头方向一致，主标题留在顶部。",
+        "output": "一张竖版信息图及对应文字稿。",
+        "checks": [
+          "逐项核对图中文字和原稿",
+          "检查箭头和阅读方向没有歧义"
+        ]
+      }
+    },
+    {
+      "id": "baoyu-post-to-wechat",
+      "title": "公众号草稿与发布",
+      "category": "writing",
+      "summary": "将 Markdown 或 HTML 稿件整理到微信公众号发布流程。",
+      "keywords": [
+        "公众号发布",
+        "公众号草稿",
+        "微信图文",
+        "文章发布"
+      ],
+      "aliases": [
+        "baoyu",
+        "宝玉技能"
+      ],
+      "publisher": "宝玉",
+      "requirements": "运行脚本需要 Bun，并按所选方式配置公众号 API 或已登录的浏览器。发布前请检查草稿与目标账号。",
+      "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-post-to-wechat",
+      "guidePath": "guides/baoyu-post-to-wechat.md",
+      "guide": {
+        "overview": "将已经完成的 Markdown 或 HTML 稿件整理成公众号草稿。先核对封面、摘要、正文和目标账号，再确认正式发布。",
+        "scenarios": [
+          "为公众号长文存一份预览草稿",
+          "把已排版稿件及配图送编辑复核"
+        ],
+        "preparation": [
+          "准备成稿、封面、摘要与发布账号",
+          "先确认只做草稿还是已有明确的发布安排",
+          "运行脚本需要 Bun，并按所选方式配置公众号 API 或已登录的浏览器。发布前请检查草稿与目标账号。"
+        ],
+        "steps": [
+          {
+            "title": "核对素材",
+            "body": "检查图片文件、引用与标题。"
+          },
+          {
+            "title": "生成或预览草稿",
+            "body": "查看移动端效果和图片加载。"
+          },
+          {
+            "title": "复核账号",
+            "body": "确认草稿进入预期公众号后人工检查。"
+          }
+        ],
+        "example": "把这篇 Markdown 和图片存到指定公众号草稿箱，保留原标题、摘要和图注。生成后给我核对结果，等我确认再发。",
+        "output": "一份可在公众号后台检查的文章草稿。",
+        "checks": [
+          "确认草稿所在账号正确",
+          "在预览里检查封面裁切、正文图和链接"
+        ]
+      }
+    },
+    {
+      "id": "baoyu-cover-image",
+      "title": "文章封面生成",
+      "category": "media",
+      "summary": "根据主题生成文章封面，可调整构图、配色和画面比例。",
+      "keywords": [
+        "自媒体",
+        "公众号封面",
+        "文章封面",
+        "封面图",
+        "生图",
+        "配色"
+      ],
+      "aliases": [
+        "baoyu",
+        "宝玉技能"
+      ],
+      "publisher": "宝玉",
+      "requirements": "生成成品图片需要已配置的生图工具。",
+      "source": "https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-cover-image",
+      "guidePath": "guides/baoyu-cover-image.md",
+      "guide": {
+        "overview": "根据选题和发布位置做文章头图。先明确裁切范围和标题留白，再挑与文章有关的主体。",
+        "scenarios": [
+          "给公众号技术教程做横版封面",
+          "给同一专题制作图形风格统一的头图"
+        ],
+        "preparation": [
+          "准备文章摘要、平台及预期裁切比例",
+          "说明标题是否另加、已启用哪种生图工具",
+          "生成成品图片需要已配置的生图工具。"
+        ],
+        "steps": [
+          {
+            "title": "提炼画面主题",
+            "body": "选一个能指向文章内容的主体。"
+          },
+          {
+            "title": "安排留白",
+            "body": "按封面比例留出标题和裁切安全边缘。"
+          },
+          {
+            "title": "比较缩略图",
+            "body": "看小尺寸下主体是否清楚。"
+          }
+        ],
+        "example": "为旧书交换报道做横版封面。画面只放旧书和纸书签，右侧留字区，先给两个构图方向再出图。",
+        "output": "一张适配文章头图的图片及构图说明。",
+        "checks": [
+          "手机缩略图上确认主体可辨",
+          "检查常见裁切下关键信息没有被切掉"
+        ]
+      }
+    },
+    {
+      "id": "wewrite-topic",
+      "title": "公众号选题与热点整理",
+      "category": "writing",
+      "summary": "结合受众、热点与历史文章提出选题，按相关性排序并查重。",
+      "keywords": [
+        "选题",
+        "公众号",
+        "热点",
+        "灵感",
+        "内容策划"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "WeWrite",
+      "requirements": "先准备账号定位和历史选题。获取实时热点需要联网。",
+      "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-topic",
+      "guidePath": "guides/wewrite-topic.md",
+      "guide": {
+        "overview": "给一人运营的公众号或内容品牌做选题。把读者问题、现有素材和历史文章一起看，方便决定下一篇写什么。",
+        "scenarios": [
+          "为 Excel 教程号排下周选题",
+          "判断一个想到的新题是否和旧稿重复"
+        ],
+        "preparation": [
+          "明确目标读者、一类常见需求与本周可用素材",
+          "准备过去发布的标题、日期及表现记录",
+          "先准备账号定位和历史选题。获取实时热点需要联网。"
+        ],
+        "steps": [
+          {
+            "title": "列候选题",
+            "body": "让每个题聚焦一个具体问题。"
+          },
+          {
+            "title": "去重复核",
+            "body": "对照旧稿主题和交付物，标出相似处。"
+          },
+          {
+            "title": "按可写程度排序",
+            "body": "综合素材和可验证性挑优先项。"
+          }
+        ],
+        "example": "根据我最近 10 篇 Excel 教程和这 3 条读者留言，推荐 5 个新选题，每个列读者问题、不同于旧稿之处和需要准备的示例。",
+        "output": "一张带读者价值、素材线索和优先顺序的选题表。",
+        "checks": [
+          "检查标题变化后内容是否仍与旧稿重复",
+          "确认首选题能拿出样表或截图"
+        ]
+      }
+    },
+    {
+      "id": "wewrite-write",
+      "title": "从素材写成公众号初稿",
+      "category": "writing",
+      "summary": "先明确读者、文章结构和主要观点，再把素材写成带来源线索的初稿。",
+      "keywords": [
+        "公众号",
+        "文章写作",
+        "写稿",
+        "稿件",
+        "素材"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "WeWrite",
+      "requirements": "准备目标读者、主题和可引用资料。可以附自己写过的稿件帮助统一语气。",
+      "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-write",
+      "guidePath": "guides/wewrite-write.md",
+      "guide": {
+        "overview": "把主题、素材和目标读者变成一篇有结构的长文。先将核心主张与证据对齐，再把选择和例子写完整。",
+        "scenarios": [
+          "把个人实测经验写成公众号教程",
+          "根据授权采访笔记写行业观察"
+        ],
+        "preparation": [
+          "准备同意公开的素材、原始数字和读者画像",
+          "提供参考语气、目标篇幅和要回答的问题",
+          "准备目标读者、主题和可引用资料。可以附自己写过的稿件帮助统一语气。"
+        ],
+        "steps": [
+          {
+            "title": "写任务书",
+            "body": "指定读者、核心问题和交付重点。"
+          },
+          {
+            "title": "拆证据",
+            "body": "分开个人经验、公开资料和自己的判断。"
+          },
+          {
+            "title": "完成初稿",
+            "body": "按明确结构写，每处外部主张留下来源。"
+          }
+        ],
+        "example": "用我提供的三段测试记录写一篇 Word 转 Markdown 教程。按场景、步骤、常见错误组织，用自己的示例说明，未测试条件标为待核。",
+        "output": "一篇有小标题、示例及来源备注的长文初稿。",
+        "checks": [
+          "确认每个步骤都对应提供的材料",
+          "检查文章是否保留待验证条件的说明"
+        ]
+      }
+    },
+    {
+      "id": "wewrite-review",
+      "title": "公众号文章审稿与事实核对",
+      "category": "writing",
+      "summary": "检查稿件的事实、引用和表达，标出待补证据的内容和修改建议。",
+      "keywords": [
+        "审稿",
+        "公众号",
+        "校对",
+        "事实核对",
+        "编辑"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "WeWrite",
+      "requirements": "提供稿件和可访问的参考资料。涉及数据、引用和时效的信息由作者复核。",
+      "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-review",
+      "guidePath": "guides/wewrite-review.md",
+      "guide": {
+        "overview": "在文章发布前核验关键证据并改稿。适合检查标题承诺、例子能否支撑结论，以及逻辑跳步。",
+        "scenarios": [
+          "复核工具测评的比较结论",
+          "审读公众号成稿和标题是否匹配"
+        ],
+        "preparation": [
+          "准备完整稿件及可查证的来源材料",
+          "明确审核重点、字数范围和内容受众",
+          "提供稿件和可访问的参考资料。涉及数据、引用和时效的信息由作者复核。"
+        ],
+        "steps": [
+          {
+            "title": "划分主张",
+            "body": "区分可验证事实、经验和观点。"
+          },
+          {
+            "title": "回查并修改",
+            "body": "为事实找可核查出处，缺证据的句子标出来。"
+          },
+          {
+            "title": "对照交付",
+            "body": "给编辑建议与修订稿便于复查。"
+          }
+        ],
+        "example": "审阅我的工具测评，检查版本号、运行环境和速度比较。保留测试条件，厂商说法单独标注，并给出修订稿和待确认清单。",
+        "output": "一份可回查出处的改稿和审稿记录。",
+        "checks": [
+          "抽查修改过的几个数字",
+          "看标题和正文是否仍承诺同一件事"
+        ]
+      }
+    },
+    {
+      "id": "wewrite-rewrite",
+      "title": "一稿改成小红书或抖音版",
+      "category": "writing",
+      "summary": "按目标平台重新组织重点和节奏，把长文改成图文笔记或口播稿。",
+      "keywords": [
+        "一稿多发",
+        "小红书",
+        "小红书图文",
+        "小红书笔记",
+        "抖音",
+        "口播",
+        "跨平台"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "WeWrite",
+      "requirements": "提供可使用的原稿、目标平台和篇幅要求。",
+      "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-rewrite",
+      "guidePath": "guides/wewrite-rewrite.md",
+      "guide": {
+        "overview": "把已有文章重组为不同平台的版本。图文侧重快速扫读和页面结构，口播侧重听得懂的句子与时间分配。",
+        "scenarios": [
+          "把长教程改成小红书步骤笔记",
+          "把项目复盘改成 45 秒抖音口播"
+        ],
+        "preparation": [
+          "准备自己可使用的原稿和图片",
+          "说明平台、受众、字数或口播秒数",
+          "提供可使用的原稿、目标平台和篇幅要求。"
+        ],
+        "steps": [
+          {
+            "title": "抽取核心",
+            "body": "选出必须保留的事实与示例。"
+          },
+          {
+            "title": "按平台重编",
+            "body": "为图文安排卡片，为口播安排开场和段落时长。"
+          },
+          {
+            "title": "对照原文",
+            "body": "复核语义并试读口播版本。"
+          }
+        ],
+        "example": "把我的文件命名教程改成 6 张小红书卡片文案和一段 45 秒口播。两个版本都保留原有三个例子，并分别给标题。",
+        "output": "一套图文卡片文案和一版按时长分段的口播稿。",
+        "checks": [
+          "读一遍口播确认时长",
+          "检查短版本没有省掉关键条件"
+        ]
+      }
+    },
+    {
+      "id": "wewrite-publish",
+      "title": "公众号排版与推送草稿箱",
+      "category": "writing",
+      "summary": "把文章排成公众号兼容的 HTML，配置接口后可推送到草稿箱。",
+      "keywords": [
+        "公众号",
+        "草稿箱",
+        "微信排版",
+        "HTML",
+        "草稿预览"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "WeWrite",
+      "requirements": "排版和推送依赖 WeWrite CLI。推送还需为有权限的公众号配置接口凭证。",
+      "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-publish",
+      "guidePath": "guides/wewrite-publish.md",
+      "guide": {
+        "overview": "把成稿排成适合微信公众号的 HTML。可先核对本地预览，有适用接口权限时再写入草稿箱。",
+        "scenarios": [
+          "给技术文章套用统一排版主题",
+          "把已审稿件整理成待校对的公众号草稿"
+        ],
+        "preparation": [
+          "准备 Markdown、封面、摘要和主题偏好",
+          "明确预览用途、目标账号和稿件审核流程",
+          "排版和推送依赖 WeWrite CLI。推送还需为有权限的公众号配置接口凭证。"
+        ],
+        "steps": [
+          {
+            "title": "生成预览",
+            "body": "先选择样式并生成公众号兼容稿。"
+          },
+          {
+            "title": "检查手机显示",
+            "body": "重点看标题、代码块、图片和表格。"
+          },
+          {
+            "title": "存入草稿",
+            "body": "核对账号权限并在确认后写入草稿箱。"
+          }
+        ],
+        "example": "给我的教程做简洁排版，先输出预览。保留代码块、图片说明和摘要。等我确认预览，再保存到我指定的公众号草稿箱。",
+        "output": "一份可查看的排版稿，有相应配置时可另存为公众号草稿。",
+        "checks": [
+          "检查标题、摘要和公众号账号",
+          "确认图片和代码块在手机端能正常展示"
+        ]
+      }
+    },
+    {
+      "id": "wewrite-stats",
+      "title": "公众号文章数据复盘",
+      "category": "writing",
+      "summary": "回填阅读数据，回顾不同内容的表现并整理下一轮选题建议。",
+      "keywords": [
+        "公众号",
+        "数据复盘",
+        "阅读数据",
+        "内容分析",
+        "选题复盘"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "WeWrite",
+      "requirements": "自动回填需要配置微信数据分析接口。建议事先确认统计周期和口径。",
+      "source": "https://github.com/imraywang/wewrite/tree/main/skills/wewrite-stats",
+      "guidePath": "guides/wewrite-stats.md",
+      "guide": {
+        "overview": "用同一口径比较文章表现，给下一轮选题提出可验证的假设。区分数据波动与内容变化，方便小步试验。",
+        "scenarios": [
+          "比较最近四周教程和经验类文章",
+          "为下期内容确定两个可比较的题目"
+        ],
+        "preparation": [
+          "准备每篇文章标题、发布日期及可取得的阅读数据",
+          "明确统计截止日和希望比较的指标",
+          "自动回填需要配置微信数据分析接口。建议事先确认统计周期和口径。"
+        ],
+        "steps": [
+          {
+            "title": "对齐口径",
+            "body": "区分同等发布时长和不同曝光阶段。"
+          },
+          {
+            "title": "分组回顾",
+            "body": "按题材或形式列出代表文章与差异。"
+          },
+          {
+            "title": "设计下一轮",
+            "body": "把观察写成待验证假设并标记需收集的数据。"
+          }
+        ],
+        "example": "用我的近四周数据，比较每篇文章发布后 7 天的阅读量。按教程、测评和经验归组，给三个下期实验，并说明哪些结论样本不足。",
+        "output": "一份带统计口径、观察和选题实验的复盘。",
+        "checks": [
+          "确认所有文章使用同一观察窗口",
+          "检查哪些组样本太少，结论只作为线索"
+        ]
+      }
+    },
+    {
+      "id": "remotion-create",
+      "title": "创建可复用的短视频模板",
+      "category": "media",
+      "summary": "从素材和脚本创建 Remotion 项目或视频场景，便于系列内容沿用同一套版式。",
+      "keywords": [
+        "短视频",
+        "视频号",
+        "抖音",
+        "视频模板",
+        "片头",
+        "React"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "Remotion",
+      "requirements": "需要可运行 Remotion 的 Node.js 环境，以及有权使用的图片和视频素材。",
+      "source": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-create",
+      "guidePath": "guides/remotion-create.md",
+      "guide": {
+        "overview": "将视频的文字和素材拆成可重复使用的场景。可先预览一个真实样例，再从同一结构生成后续内容。",
+        "scenarios": [
+          "制作 9:16 系列工具教程模板",
+          "将一套产品截图做成可多次使用的演示动画"
+        ],
+        "preparation": [
+          "准备有权使用的截图、脚本、最长标题和视频方向",
+          "明确是否已有 Remotion 项目，给定目标帧率和时长",
+          "需要可运行 Remotion 的 Node.js 环境，以及有权使用的图片和视频素材。"
+        ],
+        "steps": [
+          {
+            "title": "设计时间线",
+            "body": "先分配开头、正文和结尾的帧数。"
+          },
+          {
+            "title": "搭建可替换场景",
+            "body": "为标题、文字和图片提供明确入口。"
+          },
+          {
+            "title": "预览试例",
+            "body": "用长标题和异尺寸图片检查溢出。"
+          }
+        ],
+        "example": "做一套 9:16 教程模板，有 2 秒标题页、三步演示和结尾卡。标题和截图可替换，用两组样例预览。",
+        "output": "一个可预览、可替换素材的 Remotion 项目或场景。",
+        "checks": [
+          "检查文字是否溢出画幅",
+          "更换样例后核对时长、场景顺序和裁切"
+        ]
+      }
+    },
+    {
+      "id": "remotion-captions",
+      "title": "给短视频添加字幕",
+      "category": "media",
+      "summary": "把带时间信息的字幕做成 Remotion 字幕层，控制位置、换行和高亮。",
+      "keywords": [
+        "短视频",
+        "字幕",
+        "口播",
+        "SRT",
+        "视频号",
+        "竖屏"
+      ],
+      "aliases": [
+        "自媒体"
+      ],
+      "publisher": "Remotion",
+      "requirements": "需要 Remotion 项目和带时间的字幕数据。手头只有录音时，可先转写并校对。",
+      "source": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",
+      "guidePath": "guides/remotion-captions.md",
+      "guide": {
+        "overview": "在 Remotion 场景中加入与台词对齐的字幕，并控制断行、可读区域和样式。可以从带时间信息的字幕开始。",
+        "scenarios": [
+          "给自制竖屏口播加中文字幕",
+          "统一不同片段的字幕字号与位置"
+        ],
+        "preparation": [
+          "准备已校对的 SRT 或其他带时间的字幕数据",
+          "给视频尺寸、帧率和需要避开的按钮区域",
+          "需要 Remotion 项目和带时间的字幕数据。手头只有录音时，可先转写并校对。"
+        ],
+        "steps": [
+          {
+            "title": "对齐时间",
+            "body": "将字幕时间映射到场景区间。"
+          },
+          {
+            "title": "设置样式",
+            "body": "限制行长，检查长句和中英文混排。"
+          },
+          {
+            "title": "按段预览",
+            "body": "抽查开头、断句和最后一句。"
+          }
+        ],
+        "example": "使用给定 SRT 为我的 30 秒口播添加字幕。控制最多两行，避开底部操作区，检查最后一句是否完整显示。",
+        "output": "一层可继续调整样式的同步字幕。",
+        "checks": [
+          "抽查第一句、快说段和末句的入出点",
+          "在手机比例预览断行和底部间距"
+        ]
+      }
+    },
+    {
+      "id": "obsidian-markdown",
+      "title": "Obsidian 双链笔记",
+      "category": "automation",
+      "summary": "按 Obsidian 语法整理双链、属性、提示框和嵌入内容。",
+      "keywords": [
+        "Obsidian笔记整理",
+        "知识库",
+        "双链",
+        "Markdown",
+        "Callout",
+        "笔记"
+      ],
+      "publisher": "Obsidian",
+      "requirements": "直接修改现有笔记时，需要让 Agent 访问相应的 Obsidian 库目录。",
+      "source": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown",
+      "guidePath": "guides/obsidian-markdown.md",
+      "guide": {
+        "overview": "用于整理 Obsidian 里的 Markdown 笔记，包括双向链接、属性、标签和嵌入。适合先从少量笔记试做，确认链接规则后再扩大处理范围。",
+        "scenarios": [
+          "把散乱的读书摘记统一成一套标题、标签和主题链接。",
+          "为一组会议或项目笔记补上属性和关联页面。"
+        ],
+        "preparation": [
+          "准备要整理的几份 Markdown 笔记，以及主题页的文件名或所在目录。",
+          "要直接修改现有库时，给运行 Skill 的工具访问相关目录的权限，并先备份或在副本中测试。"
+        ],
+        "steps": [
+          {
+            "title": "约定命名和属性",
+            "body": "说明要统一的标签、日期或来源字段，并明确主题页的文件名。"
+          },
+          {
+            "title": "先整理少量笔记",
+            "body": "让工具保留原内容，只调整结构和属性。用 Obsidian 双链把相关笔记指向主题页。"
+          },
+          {
+            "title": "导入后检查链接",
+            "body": "把整理后的 Markdown 放进库，在 Obsidian 中点开链接，确认能跳到预期页面。"
+          }
+        ],
+        "example": "请整理这三份读书摘记，保留原文和引用，把属性统一为主题、作者、来源和标签。用双链把每份笔记连到「阅读笔记索引」。如果无法确定某个目标文件，请标出待核对，先给我三份新 Markdown 的草稿。",
+        "output": "一组带统一属性和主题双链的 Markdown 笔记。",
+        "checks": [
+          "在 Obsidian 中打开每份笔记，确认双链能跳转到正确文件。",
+          "检查标签和属性能被识别，原引文和文件链接仍然可用。"
+        ]
+      }
+    },
+    {
+      "id": "json-canvas",
+      "title": "Obsidian 画布",
+      "category": "automation",
+      "summary": "用节点、分组和连线整理知识关系，生成可编辑的画布文件。",
+      "keywords": [
+        "Obsidian Canvas",
+        "JSON Canvas",
+        "知识图谱",
+        "思维导图",
+        "画布"
+      ],
+      "publisher": "Obsidian",
+      "requirements": "用 Obsidian 或其他支持 JSON Canvas 的应用查看画布。",
+      "source": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/json-canvas",
+      "guidePath": "guides/json-canvas.md",
+      "guide": {
+        "overview": "将概念关系做成可编辑的 JSON Canvas。用分组、节点和连线表达结构，适合后续在画布里移动和补充。",
+        "scenarios": [
+          "把个人笔记画成主题关系网",
+          "给读书会制作人物和章节的联系图"
+        ],
+        "preparation": [
+          "准备节点名称和关系资料",
+          "注明需链接的本地笔记路径和期望分组",
+          "用 Obsidian 或其他支持 JSON Canvas 的应用查看画布。"
+        ],
+        "steps": [
+          {
+            "title": "列节点",
+            "body": "先确定文字卡片和引用文件。"
+          },
+          {
+            "title": "标连线与分组",
+            "body": "区分阅读顺序、归类和关联关系。"
+          },
+          {
+            "title": "打开校验",
+            "body": "检查无效节点和重叠布局。"
+          }
+        ],
+        "example": "将这三篇读书笔记整理为一张 JSON Canvas，分人物、概念和问题三组，连线注明缘由。",
+        "output": "一份可继续编辑的 Canvas 文件。",
+        "checks": [
+          "检查连线的目标节点实际存在",
+          "确认文件链接和分组在画布内可用"
+        ]
+      }
+    },
+    {
+      "id": "obsidian-bases",
+      "title": "Obsidian 笔记数据库",
+      "category": "automation",
+      "summary": "用笔记属性创建表格或卡片视图，并设置筛选和排序。",
+      "keywords": [
+        "Obsidian Bases",
+        "笔记数据库",
+        "阅读清单",
+        "属性",
+        "笔记看板"
+      ],
+      "publisher": "Obsidian",
+      "requirements": "查看或使用特定视图需要支持相应 Bases 功能的 Obsidian 版本。",
+      "source": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-bases",
+      "guidePath": "guides/obsidian-bases.md",
+      "guide": {
+        "overview": "将具有共同属性的 Obsidian 笔记显示成表格或卡片。重点是统一字段类型，从而让筛选和排序稳定工作。",
+        "scenarios": [
+          "把读书笔记做成可筛选的阅读列表",
+          "将项目笔记按状态和时间汇总"
+        ],
+        "preparation": [
+          "准备一批带属性字段的笔记及副本",
+          "确定需展示的字段、筛选条件和排序方式",
+          "查看或使用特定视图需要支持相应 Bases 功能的 Obsidian 版本。"
+        ],
+        "steps": [
+          {
+            "title": "核对字段",
+            "body": "统一名称与数据类型，标注字段缺失的记录。"
+          },
+          {
+            "title": "建立视图",
+            "body": "按状态和日期设置筛选及排序。"
+          },
+          {
+            "title": "抽查显示",
+            "body": "用近期、缺失和归档样例验证。"
+          }
+        ],
+        "example": "基于读书笔记建一个 Bases 视图，显示书名、状态和完成日期。添加在读视图，另设全部视图按完成日期倒序。",
+        "output": "一组能在 Obsidian 内使用的属性视图设置。",
+        "checks": [
+          "确认笔记漏填字段时仍有可预期的显示",
+          "核对日期排序和状态筛选是否符合要求"
+        ]
+      }
+    },
+    {
+      "id": "composition-patterns",
+      "title": "React 组件组合模式",
+      "category": "dev",
+      "summary": "用组件组合与状态上移整理复杂组件接口，减少难懂的参数组合。",
+      "keywords": [
+        "React",
+        "组件组合",
+        "复合组件",
+        "状态上移",
+        "vercel-composition-patterns"
+      ],
+      "publisher": "Vercel",
+      "requirements": "适用于 React 项目。准备待调整组件与至少两个实际调用位置。",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+      "guidePath": "guides/composition-patterns.md",
+      "guide": {
+        "overview": "组件要在多个页面用不同方式显示时，可以把标题区、内容区和操作区等部分设计成可组合结构。",
+        "scenarios": [
+          "简化多个布尔参数控制的卡片",
+          "统一列表和详情共用的一组组件"
+        ],
+        "preparation": [
+          "提供现有组件、调用示例及需保留的公共行为",
+          "列出哪些状态由调用方决定，哪些属于组件内部",
+          "适用于 React 项目。准备待调整组件与至少两个实际调用位置。"
+        ],
+        "steps": [
+          {
+            "title": "读实际使用方式",
+            "body": "比较各调用点的结构、参数和状态。"
+          },
+          {
+            "title": "设计组合接口",
+            "body": "给可组合部分命名，并确定共享状态放在哪里。"
+          },
+          {
+            "title": "对照迁移",
+            "body": "用两个真实调用点核对新接口是否清晰且能保留行为。"
+          }
+        ],
+        "example": "看一下列表页和详情页里的 React 卡片。给一个由标题区、内容区与操作区组合的方案，演示两个页面的调用方式。",
+        "output": "一份可对照试迁移的组件接口方案和两个使用示例。",
+        "checks": [
+          "核对常用调用点能否覆盖",
+          "验证共享状态与各部分的职责清楚"
+        ]
+      }
+    },
+    {
+      "id": "vercel-react-best-practices",
+      "title": "React 页面性能检查",
+      "category": "dev",
+      "summary": "检查 React 和 Next.js 项目的数据请求、加载体积和重复渲染。",
+      "keywords": [
+        "React性能检查",
+        "React 性能",
+        "Next.js",
+        "前端性能",
+        "重复渲染"
+      ],
+      "publisher": "Vercel",
+      "requirements": "让 Agent 访问 React 或 Next.js 项目的源码。",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "guidePath": "guides/vercel-react-best-practices.md",
+      "guide": {
+        "overview": "检查 React 或 Next.js 项目中可能拖慢加载和更新的代码。先根据调用关系找热点，再用观测数据确认。",
+        "scenarios": [
+          "排查列表页的请求串行",
+          "检查常用路由的客户端打包体积"
+        ],
+        "preparation": [
+          "提供源码、框架版本和性能目标",
+          "准备慢页面和可重复采样的基准环境",
+          "让 Agent 访问 React 或 Next.js 项目的源码。"
+        ],
+        "steps": [
+          {
+            "title": "识别关键路径",
+            "body": "追踪页面从请求到绘制的依赖。"
+          },
+          {
+            "title": "检查候选点",
+            "body": "定位重复渲染、过大依赖或串行加载。"
+          },
+          {
+            "title": "加入对照",
+            "body": "验证前后指标并检查页面行为。"
+          }
+        ],
+        "example": "帮我审查本地商品列表页。重点找请求瀑布和不必要的客户端依赖，列出文件位置、证据和用于验证的指标。",
+        "output": "一份有具体代码位置和验证方法的优化清单。",
+        "checks": [
+          "确认建议没有改变数据新鲜度或页面行为",
+          "在相同条件下比较加载指标"
+        ]
+      }
+    },
+    {
+      "id": "web-design-guidelines",
+      "title": "网页界面可用性检查",
+      "category": "dev",
+      "summary": "从界面代码检查表单、键盘导航、响应式布局和可访问性。",
+      "keywords": [
+        "界面检查",
+        "网页审查",
+        "可访问性",
+        "响应式",
+        "键盘操作",
+        "UX"
+      ],
+      "publisher": "Vercel",
+      "requirements": "运行时会读取上游检查规则，需要网络访问和待检查的界面文件。",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "guidePath": "guides/web-design-guidelines.md",
+      "guide": {
+        "overview": "依据界面规则检查可用性、响应式布局和辅助技术支持，输出开发者能定位到的具体修复建议。",
+        "scenarios": [
+          "排查网页表单缺少标签或提示",
+          "核对窄屏下的按钮、菜单和页面滚动"
+        ],
+        "preparation": [
+          "提供需要审查的组件或页面",
+          "说明目标设备、键盘操作预期和关键流程",
+          "运行时会读取上游检查规则，需要网络访问和待检查的界面文件。"
+        ],
+        "steps": [
+          {
+            "title": "确定范围",
+            "body": "从高频或重要任务优先审查。"
+          },
+          {
+            "title": "核对规则",
+            "body": "逐项看标签、焦点、状态和布局。"
+          },
+          {
+            "title": "输出证据",
+            "body": "给代码位置、触发条件和可验证的修复建议。"
+          }
+        ],
+        "example": "审查报名页的表单、按钮和结果提示。重点覆盖键盘操作、错误提示和窄屏，请按影响给出代码位置和修改建议。",
+        "output": "一份有位置、影响和复查方式的界面清单。",
+        "checks": [
+          "用键盘走一遍主流程",
+          "在窄屏检查标签、错误消息和动作按钮"
+        ]
+      }
+    },
+    {
+      "id": "gh-fix-ci",
+      "title": "排查 GitHub Actions 失败",
+      "category": "dev",
+      "summary": "读取 PR 失败检查和日志，定位出错步骤并提出修复方案。",
+      "keywords": [
+        "GitHub Actions",
+        "CI失败",
+        "gh-fix-ci",
+        "构建日志",
+        "持续集成"
+      ],
+      "aliases": [
+        "Codex",
+        "OpenAI Skills"
+      ],
+      "publisher": "OpenAI",
+      "requirements": "需要 GitHub CLI 已登录，并有权限访问该 PR 的 Actions 检查和日志。",
+      "source": "https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci",
+      "guidePath": "guides/gh-fix-ci.md",
+      "guide": {
+        "overview": "适合本地通过但 PR 检查失败时定位原因。先从失败的 job 和第一条有用的错误走到方案，再确认是否改代码。",
+        "scenarios": [
+          "定位 PR 为什么在安装依赖时失败",
+          "区分测试失败和 CI 环境配置问题"
+        ],
+        "preparation": [
+          "准备仓库、PR 编号及有权限的 GitHub CLI",
+          "记录本地运行的命令和环境版本",
+          "需要 GitHub CLI 已登录，并有权限访问该 PR 的 Actions 检查和日志。"
+        ],
+        "steps": [
+          {
+            "title": "找失败检查",
+            "body": "在 PR 上确认 GitHub Actions 的失败任务。"
+          },
+          {
+            "title": "读关键日志",
+            "body": "标出出错步骤、首条相关错误及其上下文。"
+          },
+          {
+            "title": "给修复方案",
+            "body": "提出可验证的最小改动，等确认后实施。"
+          }
+        ],
+        "example": "检查当前 PR 失败的 GitHub Actions。列出 job、步骤和第一条有效错误，解释是在哪个阶段失败，先给出修复与验证方案。",
+        "output": "一份带失败检查入口、日志摘要和修复建议的记录。",
+        "checks": [
+          "确认记录指向正确的 PR 和运行批次",
+          "区分已由日志证实的事实和待验证的原因"
+        ]
+      }
+    },
+    {
+      "id": "jupyter-notebook",
+      "title": "创建 Jupyter Notebook",
+      "category": "office",
+      "summary": "将数据分析或教学练习组织成有说明、有代码的 Notebook。",
+      "keywords": [
+        "Jupyter",
+        "Notebook",
+        "ipynb",
+        "数据分析",
+        "Python 教程"
+      ],
+      "aliases": [
+        "Codex",
+        "OpenAI Skills"
+      ],
+      "publisher": "OpenAI",
+      "requirements": "生成辅助脚本需要 Python，执行分析单元还需相应的 Jupyter 环境和依赖。",
+      "source": "https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook",
+      "guidePath": "guides/jupyter-notebook.md",
+      "guide": {
+        "overview": "将分析变成可以逐格执行的 Notebook，读者可以查看输入、复现中间结果并重新绘图。",
+        "scenarios": [
+          "用模拟销量 CSV 演示按月汇总",
+          "把数据清洗过程交给同学重跑"
+        ],
+        "preparation": [
+          "提供数据样例、字段解释及预期结果",
+          "确定输入文件名和希望展示的图表",
+          "生成辅助脚本需要 Python，执行分析单元还需相应的 Jupyter 环境和依赖。"
+        ],
+        "steps": [
+          {
+            "title": "先写说明",
+            "body": "把目标、依赖和输入放在开头。"
+          },
+          {
+            "title": "分单元实现",
+            "body": "按读取、清洗、统计和绘图编排。"
+          },
+          {
+            "title": "从头运行",
+            "body": "重启内核后按顺序执行，记录仍需提供的文件。"
+          }
+        ],
+        "example": "用模拟销售 CSV 生成一个 Notebook。将日期解析、缺失值统计、月度汇总和趋势图分别放在独立单元，并给出一段读图说明。",
+        "output": "一份可继续编辑的 ipynb 文件和运行说明。",
+        "checks": [
+          "检查重启内核后能否顺序运行",
+          "核对图表汇总是否和原始 CSV 的统计口径一致"
+        ]
+      }
+    },
+    {
+      "id": "gh-address-comments",
+      "title": "整理 GitHub 评审意见",
+      "category": "dev",
+      "summary": "读取当前分支关联的 PR 评论，归纳需要跟进的修改。",
+      "keywords": [
+        "GitHub 评审",
+        "PR 评论",
+        "Pull Request",
+        "代码评审",
+        "评审意见"
+      ],
+      "aliases": [
+        "Codex",
+        "OpenAI Skills"
+      ],
+      "publisher": "OpenAI",
+      "requirements": "需要已登录并有项目访问权限的 GitHub CLI，以及当前项目对应的 PR。",
+      "source": "https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments",
+      "guidePath": "guides/gh-address-comments.md",
+      "guide": {
+        "overview": "把 PR 的评审意见整理成可执行的修改清单。先确认 PR 和分支，再区分未解决、已经处理和待讨论事项。",
+        "scenarios": [
+          "把多轮 PR 评审意见集中整理",
+          "交接尚未完成的评审待办"
+        ],
+        "preparation": [
+          "确认仓库、分支和 PR 编号",
+          "说明是否只需汇总，或也要修改已确认事项",
+          "需要已登录并有项目访问权限的 GitHub CLI，以及当前项目对应的 PR。"
+        ],
+        "steps": [
+          {
+            "title": "对准上下文",
+            "body": "先核对当前分支的 PR。"
+          },
+          {
+            "title": "分类评论",
+            "body": "记录文件、位置和预期修改。"
+          },
+          {
+            "title": "标记待定",
+            "body": "为需要作者确认的意见列出原因。"
+          }
+        ],
+        "example": "整理这个 PR 尚未解决的评审意见。按文件分组并标原评论位置，列出候选修复。需要讨论的项单列。",
+        "output": "一份可回到原评论核对的评审待办。",
+        "checks": [
+          "确认没有把已解决线程列为待办",
+          "核对行号变动后的评论上下文"
+        ]
+      }
+    },
+    {
+      "id": "git-commit",
+      "title": "整理 Git 提交",
+      "category": "dev",
+      "summary": "查看暂存区与工作区的差异，按改动目的分组，生成清楚的提交说明。",
+      "keywords": [
+        "Git",
+        "Git 提交",
+        "git diff",
+        "git add",
+        "commit message",
+        "暂存区",
+        "分批提交"
+      ],
+      "aliases": [
+        "awesome-copilot"
+      ],
+      "publisher": "GitHub Copilot",
+      "requirements": "需要在 Git 仓库中运行，并能确认哪些改动属于本次任务。",
+      "source": "https://github.com/github/awesome-copilot/tree/main/skills/git-commit",
+      "guidePath": "guides/git-commit.md",
+      "guide": {
+        "overview": "把混在一起的改动整理成便于审查的提交。比如先提交搜索修复与对应测试，再把单独的文档修改归到另一条提交。",
+        "scenarios": [
+          "同一工作区里有 Bug 修复和无关格式调整",
+          "提交前检查暂存区有没有遗漏测试或混入本地配置"
+        ],
+        "preparation": [
+          "阅读项目的提交说明规范或近期提交",
+          "明确哪些变更是本次任务，以及哪些文件需要排除",
+          "需要在 Git 仓库中运行，并能确认哪些改动属于本次任务。"
+        ],
+        "steps": [
+          {
+            "title": "查看两类差异",
+            "body": "分别检查已暂存和未暂存的改动。"
+          },
+          {
+            "title": "按目的分组",
+            "body": "把同一行为的实现和测试放在一起，列出要排除的改动。"
+          },
+          {
+            "title": "复核后提交",
+            "body": "确认暂存内容与提交说明一致，再按已授权范围创建提交。"
+          }
+        ],
+        "example": "看一下我这个分支的 Git 改动，把搜索修复及测试归为一组，文档修改单列。列出每组要暂存的文件或片段和建议的提交说明，先让我确认。",
+        "output": "一份按目的分组的提交清单及提交说明。",
+        "checks": [
+          "检查暂存区只包含预期文件或片段",
+          "确认提交说明反映了改动原因和范围"
+        ]
+      }
+    },
+    {
+      "id": "create-readme",
+      "title": "为项目写 README",
+      "category": "dev",
+      "summary": "根据现有项目结构整理用途、安装、运行和示例。",
+      "keywords": [
+        "README",
+        "项目文档",
+        "安装说明",
+        "快速开始"
+      ],
+      "aliases": [
+        "awesome-copilot"
+      ],
+      "publisher": "GitHub Copilot",
+      "requirements": "让 Agent 读取项目结构与已有配置，以便核对命令。",
+      "source": "https://github.com/github/awesome-copilot/tree/main/skills/create-readme",
+      "guidePath": "guides/create-readme.md",
+      "guide": {
+        "overview": "依据项目实际文件编写 README，方便新用户理解用途、安装、运行和拿第一个结果。",
+        "scenarios": [
+          "给刚创建的工具写首次使用指南",
+          "更新已有 README 中过时的启动步骤"
+        ],
+        "preparation": [
+          "提供项目目录、依赖配置和真实入口",
+          "注明使用人群、平台和可分享的示例",
+          "让 Agent 读取项目结构与已有配置，以便核对命令。"
+        ],
+        "steps": [
+          {
+            "title": "查入口",
+            "body": "确认安装、运行和测试的真实脚本。"
+          },
+          {
+            "title": "写示例",
+            "body": "给出可验证的输入和预期结果。"
+          },
+          {
+            "title": "对照运行",
+            "body": "将无法确认的配置或步骤标注出来。"
+          }
+        ],
+        "example": "给这个读书笔记项目写 README。根据实际配置写运行、功能和一个最小示例，把仍未配置的功能列为待补充。",
+        "output": "一份可放到项目根目录的可核对 README。",
+        "checks": [
+          "确认命令与项目脚本一致",
+          "用最小示例检查步骤顺序和预期结果"
+        ]
+      }
+    },
+    {
+      "id": "unit-test-vue-pinia",
+      "title": "Vue 与 Pinia 单元测试",
+      "category": "dev",
+      "summary": "为 Vue 组件、组合式函数和 Pinia 状态编写可读的单元测试。",
+      "keywords": [
+        "Vue 单元测试",
+        "Vue3",
+        "Pinia",
+        "Vitest",
+        "自动化测试"
+      ],
+      "aliases": [
+        "awesome-copilot"
+      ],
+      "publisher": "GitHub Copilot",
+      "requirements": "适用于 Vue 3 和 Pinia 项目，执行测试需要项目中的 Vitest 等测试依赖。",
+      "source": "https://github.com/github/awesome-copilot/tree/main/skills/unit-test-vue-pinia",
+      "guidePath": "guides/unit-test-vue-pinia.md",
+      "guide": {
+        "overview": "为 Vue 组件和 Pinia 状态行为写测试。关注用户操作可观察的变化，避免过度依赖内部实现。",
+        "scenarios": [
+          "验证购物清单添加和删除功能",
+          "测试空数据、加载中和错误状态"
+        ],
+        "preparation": [
+          "提供目标组件、Store 和测试配置",
+          "定义预期行为与典型测试数据",
+          "适用于 Vue 3 和 Pinia 项目，执行测试需要项目中的 Vitest 等测试依赖。"
+        ],
+        "steps": [
+          {
+            "title": "列行为",
+            "body": "逐一明确操作前状态与预期。"
+          },
+          {
+            "title": "编排测试",
+            "body": "设置 Store、组件和必要的模拟依赖。"
+          },
+          {
+            "title": "执行检查",
+            "body": "查看测试在预期和异常条件下的表现。"
+          }
+        ],
+        "example": "为 Vue 购物清单补添加、删除和空列表用例。按现有 Vitest 约定设置 Pinia，每项从用户行为或可见状态断言。",
+        "output": "一组可运行、能解释预期行为的单元测试。",
+        "checks": [
+          "确认测试之间不会共享残留 Store 状态",
+          "验证断言针对的是可观察行为"
+        ]
+      }
+    },
+    {
+      "id": "using-git-worktrees",
+      "title": "用 Git Worktree 并行开发",
+      "category": "dev",
+      "summary": "为另一个分支开独立工作目录，在保留当前修改的情况下处理其他任务。",
+      "keywords": [
+        "Git",
+        "Git Worktree",
+        "分支开发",
+        "并行开发",
+        "工作树",
+        "独立目录"
+      ],
+      "publisher": "Superpowers",
+      "requirements": "需要有可用的本地 Git 仓库，以及可供新工作目录使用的位置。",
+      "source": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
+      "guidePath": "guides/using-git-worktrees.md",
+      "guide": {
+        "overview": "开发做到一半时，可以为紧急修复另开一套工作目录。两个目录分别检出相应分支，方便独立运行和检查。",
+        "scenarios": [
+          "功能分支有未提交修改，此时需要另开分支修 Bug",
+          "同时运行两个分支的项目，对比改动前后的行为"
+        ],
+        "preparation": [
+          "核对当前分支、目标基准和现有的工作树路径",
+          "确认新工作树的依赖安装方式及端口设置",
+          "需要有可用的本地 Git 仓库，以及可供新工作目录使用的位置。"
+        ],
+        "steps": [
+          {
+            "title": "检查现有工作树",
+            "body": "列出路径和分支，确定可用目录。"
+          },
+          {
+            "title": "创建或选择隔离目录",
+            "body": "按仓库约定准备独立工作树并核对分支。"
+          },
+          {
+            "title": "进入后验证",
+            "body": "确认任务在预期目录运行，执行项目必要的基线检查。"
+          }
+        ],
+        "example": "我当前分支还有未提交的界面改动。请基于主分支另建一个工作树处理搜索 Bug，记录新目录、分支和基准提交，再确认能单独运行该项目。",
+        "output": "一个可单独使用的工作目录，附路径、分支和基线检查结果。",
+        "checks": [
+          "确认两个工作目录的分支和文件改动各自正确",
+          "确认运行命令的当前目录和项目配置属于新工作树"
+        ]
+      }
+    },
+    {
+      "id": "finishing-a-development-branch",
+      "title": "开发分支收尾与交付",
+      "category": "dev",
+      "summary": "交付前核对测试和分支状态，再选择本地合并、发 PR 或保留分支。",
+      "keywords": [
+        "Git",
+        "开发分支收尾",
+        "分支合并",
+        "Pull Request",
+        "开 PR",
+        "交付检查"
+      ],
+      "publisher": "Superpowers",
+      "requirements": "需要知道正确的目标分支，并具备运行相关测试的环境。远程操作按仓库权限和明确授权执行。",
+      "source": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+      "guidePath": "guides/finishing-a-development-branch.md",
+      "guide": {
+        "overview": "把功能做完后的收尾查清楚，比如测试是否通过、改动是否已经提交、目标分支是哪条，以及这次适合走哪种交付方式。",
+        "scenarios": [
+          "功能做完后整理 PR 的变更和测试说明",
+          "准备本地合并，先确认分支关系和未提交文件"
+        ],
+        "preparation": [
+          "准备当前分支、预期合入分支及测试命令",
+          "确认团队的 PR 审核约定及目前允许执行的操作",
+          "需要知道正确的目标分支，并具备运行相关测试的环境。远程操作按仓库权限和明确授权执行。"
+        ],
+        "steps": [
+          {
+            "title": "核对交付状态",
+            "body": "查看未提交改动、测试结果和目标分支。"
+          },
+          {
+            "title": "选择交付方式",
+            "body": "根据团队流程判断本地合并、发 PR 或暂留分支。"
+          },
+          {
+            "title": "完成并读回结果",
+            "body": "按选定方式执行获准操作，再核对目标状态和保留的工作目录。"
+          }
+        ],
+        "example": "检查这条收藏功能分支的测试和提交状态，对照目标分支整理 PR 标题、变更和验证结果。把需要我确认的合并或清理决定单列。",
+        "output": "一份分支交付状态和可复核的合并或 PR 方案。",
+        "checks": [
+          "核对测试结果对应本次提交",
+          "确认目标分支、未提交文件和最终状态都已检查"
+        ]
+      }
+    },
+    {
+      "id": "verification-before-completion",
+      "title": "修复后验证",
+      "category": "dev",
+      "summary": "按验收条件重新执行检查，记录哪些结果已验证、哪些仍需在目标环境确认。",
+      "keywords": [
+        "修复后验证",
+        "Bug复测",
+        "验收检查",
+        "模拟器",
+        "回归验证"
+      ],
+      "publisher": "Superpowers",
+      "requirements": "准备原始复现步骤、预期结果和可运行的目标环境。",
+      "source": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+      "guidePath": "guides/verification-before-completion.md",
+      "guide": {
+        "overview": "在原出错环境复测用户操作，避免把一次构建结果当成完整验收。",
+        "scenarios": [
+          "修复小程序详情页白屏后检查首页、详情和返回",
+          "合并前确认原失败测试已通过"
+        ],
+        "preparation": [
+          "记下原失败的操作、输入和报错",
+          "区分能够在终端执行的检查和需要模拟器的检查",
+          "准备原始复现步骤、预期结果和可运行的目标环境。"
+        ],
+        "steps": [
+          {
+            "title": "列验收条件",
+            "body": "写清需要验证的页面行为、检查项和出错环境。"
+          },
+          {
+            "title": "重做原步骤",
+            "body": "运行对应命令或重新操作页面，记录新结果。"
+          },
+          {
+            "title": "对照报告",
+            "body": "说明实际通过、失败或因环境限制未验证的项目。"
+          }
+        ],
+        "example": "用原有的微信基础库版本复测「首页搜索 Excel → 打开详情 → 返回」。分别记录编译、页面内容、搜索状态和控制台新增错误。",
+        "output": "一份按验收条件整理的验证记录，明确已通过和未验证的项目。",
+        "checks": [
+          "逐项核对验证是否覆盖原报错路径",
+          "检查通过结论是否有对应的实测结果"
+        ]
+      }
+    },
+    {
+      "id": "superpowers-writing-plans",
+      "title": "把需求写成实施计划",
+      "category": "dev",
+      "summary": "把已经确认的需求拆成具体改动、文件位置和验证步骤。",
+      "keywords": [
+        "实施计划",
+        "开发计划",
+        "任务拆分",
+        "writing-plans"
+      ],
+      "publisher": "Superpowers",
+      "requirements": "先准备需求说明和项目结构，便于列出具体文件。",
+      "source": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
+      "guidePath": "guides/superpowers-writing-plans.md",
+      "guide": {
+        "overview": "将已确认设计整理成可交接的实施步骤。每项计划要指出改变的文件、依赖和可执行的验证。",
+        "scenarios": [
+          "规划给笔记应用新增收藏功能",
+          "将搜索改造分成可审查的小步"
+        ],
+        "preparation": [
+          "准备已确认的需求、验收条件和当前目录",
+          "注明暂不实施或待决定的项目范围",
+          "先准备需求说明和项目结构，便于列出具体文件。"
+        ],
+        "steps": [
+          {
+            "title": "找入口",
+            "body": "定位可复用的模块和已有覆盖。"
+          },
+          {
+            "title": "按依赖分步",
+            "body": "先处理底层变更，再打通界面路径。"
+          },
+          {
+            "title": "写验证",
+            "body": "每项说明何时完成和怎样核对。"
+          }
+        ],
+        "example": "把已确认的收藏需求写成实施计划，覆盖旧数据、状态切换和列表过滤。列文件与检查方式。",
+        "output": "一份指定执行顺序和验收检查的计划。",
+        "checks": [
+          "确认计划里的文件真实存在或标为新增",
+          "检查所有验收条件都有对应步骤"
+        ]
+      }
+    },
+    {
+      "id": "superpowers-systematic-debugging",
+      "title": "按证据定位程序故障",
+      "category": "dev",
+      "summary": "从复现步骤、日志和输入输出定位故障，再验证修复。",
+      "keywords": [
+        "系统化调试",
+        "定位故障",
+        "Bug 排查",
+        "报错",
+        "systematic-debugging"
+      ],
+      "publisher": "Superpowers",
+      "requirements": "最好提供可复现步骤、日志或失败的测试。",
+      "source": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+      "guidePath": "guides/superpowers-systematic-debugging.md",
+      "guide": {
+        "overview": "用复现和证据定位程序故障。对比正常和异常输入，先形成可证伪的假设，再处理根因。",
+        "scenarios": [
+          "排查同一关键词偶尔搜索为空",
+          "追踪本地缓存更新后界面没有刷新"
+        ],
+        "preparation": [
+          "提供复现条件、日志和至少一份样例输入",
+          "说明最近变动及能否稳定复现",
+          "最好提供可复现步骤、日志或失败的测试。"
+        ],
+        "steps": [
+          {
+            "title": "建立对照",
+            "body": "记录正常和异常各一条路径。"
+          },
+          {
+            "title": "验证假设",
+            "body": "逐步追踪输入、状态和输出，缩小范围。"
+          },
+          {
+            "title": "检查修复",
+            "body": "用原始复现和邻近场景确认。"
+          }
+        ],
+        "example": "排查为什么笔记搜索有时为空。先比对同一关键词在正常与异常路径中的筛选输入和索引状态，再报告根因证据。",
+        "output": "一份包含复现、定位证据和验证方式的记录。",
+        "checks": [
+          "确认修复能覆盖原始输入",
+          "复核是否引入新的空结果或状态错误"
+        ]
+      }
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "title": "寻找代码重构点",
+      "category": "dev",
+      "summary": "梳理模块职责与依赖，找出便于单独验证的架构改进候选。",
+      "keywords": [
+        "代码重构",
+        "架构审查",
+        "模块边界",
+        "重复逻辑",
+        "代码库分析"
+      ],
+      "publisher": "Matt Pocock",
+      "requirements": "向 Agent 提供项目代码和希望改善的使用场景。",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture",
+      "guidePath": "guides/improve-codebase-architecture.md",
+      "guide": {
+        "overview": "先盘点现有结构，按变更成本与收益筛选候选点，便于逐项讨论是否实施。",
+        "scenarios": [
+          "发现列表和详情分别维护的分类规则",
+          "整理多个功能共用但边界模糊的数据访问逻辑"
+        ],
+        "preparation": [
+          "说明哪类改动最耗时或容易漏改",
+          "准备典型调用路径和项目约定",
+          "向 Agent 提供项目代码和希望改善的使用场景。"
+        ],
+        "steps": [
+          {
+            "title": "追踪使用路径",
+            "body": "定位重复决策、共享代码及其调用方。"
+          },
+          {
+            "title": "整理候选改进",
+            "body": "列出模块边界、影响范围和可测收益。"
+          },
+          {
+            "title": "讨论首个改动",
+            "body": "挑一个能独立实施并对照验证的候选。"
+          }
+        ],
+        "example": "检查列表、搜索与详情如何读取分类。给出两个重构候选，每个列影响文件、应保留的旧行为与验收办法。",
+        "output": "一份架构改进候选清单，附相关模块和验证建议。",
+        "checks": [
+          "核对每个建议引用的实际文件和调用方",
+          "检查首个候选能独立验证旧功能"
+        ]
+      }
+    },
+    {
+      "id": "code-review",
+      "title": "代码改动审查",
+      "category": "dev",
+      "summary": "以基准提交和需求为参照，审查改动是否符合项目规范和验收条件。",
+      "keywords": [
+        "代码审查",
+        "Code Review",
+        "PR评审",
+        "行为回归",
+        "代码规范"
+      ],
+      "publisher": "Matt Pocock",
+      "requirements": "准备变更范围、需求或验收条件，以及项目规范。",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review",
+      "guidePath": "guides/code-review.md",
+      "guide": {
+        "overview": "按项目标准和需求两条线看当前改动，把可复现的行为问题反馈给作者。",
+        "scenarios": [
+          "检查新增分类是否影响原有搜索",
+          "审查一个待合并 PR 的需求遗漏"
+        ],
+        "preparation": [
+          "确定比较分支、提交或已有 PR",
+          "提供需求单和项目现有编码约定",
+          "准备变更范围、需求或验收条件，以及项目规范。"
+        ],
+        "steps": [
+          {
+            "title": "锁定审查范围",
+            "body": "阅读需求、基准和变更内容。"
+          },
+          {
+            "title": "核对规范与行为",
+            "body": "逐项检查正常路径、边界条件和项目约定。"
+          },
+          {
+            "title": "记录可执行发现",
+            "body": "为每条发现写文件位置、触发条件和用户影响。"
+          }
+        ],
+        "example": "审查分类与搜索的改动，重点看空结果、清空筛选和从详情返回。把每个问题对应到需求或代码位置，并写明复现方法。",
+        "output": "一份按影响排序的审查意见，包含可定位的文件和触发条件。",
+        "checks": [
+          "确认每条问题都能回到实际改动",
+          "区分有证据的回归与需要补充验证的猜测"
+        ]
+      }
+    },
+    {
+      "id": "tdd",
+      "title": "测试驱动开发",
+      "category": "dev",
+      "summary": "用失败测试锁定目标行为，最小实现让测试通过，再整理代码。",
+      "keywords": [
+        "TDD",
+        "测试先行",
+        "回归测试",
+        "红绿重构",
+        "单元测试"
+      ],
+      "publisher": "Matt Pocock",
+      "requirements": "需要项目已有测试框架或可运行的测试入口。",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd",
+      "guidePath": "guides/tdd.md",
+      "guide": {
+        "overview": "用一个小的、可复现的行为开始写功能或修 Bug。优先测试对调用方可见的输出与状态。",
+        "scenarios": [
+          "复现搜索词带空格时没有结果",
+          "为收藏状态切换补回归测试"
+        ],
+        "preparation": [
+          "准备可重复的输入及预期结果",
+          "确认现有测试的运行命令与目录约定",
+          "需要项目已有测试框架或可运行的测试入口。"
+        ],
+        "steps": [
+          {
+            "title": "先看测试失败",
+            "body": "写出代表原始问题的用例，并确认失败原因吻合。"
+          },
+          {
+            "title": "实现最小修复",
+            "body": "运行同一用例，确认结果从失败改变为通过。"
+          },
+          {
+            "title": "整理并复测",
+            "body": "在测试保护下清理重复，运行与本次改动有关的检查。"
+          }
+        ],
+        "example": "先写测试复现搜索「 Excel 」返回空结果，而搜索「Excel」有效的问题。看到失败后做最小修改，再测空关键词与普通查询。",
+        "output": "一项可重复运行的回归测试，附修复前后的执行结果。",
+        "checks": [
+          "确认旧代码上的失败确实复现了原问题",
+          "核对测试断言的是用户可见的匹配结果"
+        ]
+      }
+    },
+    {
+      "id": "grill-with-docs",
+      "title": "用项目文档澄清需求",
+      "category": "dev",
+      "summary": "结合项目已有决策和术语，通过提问澄清边界条件。",
+      "keywords": [
+        "需求澄清",
+        "设计评审",
+        "需求访谈",
+        "ADR",
+        "术语表"
+      ],
+      "publisher": "Matt Pocock",
+      "requirements": "提供方案草稿及已有项目文档，便于判断前后是否一致。",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs",
+      "guidePath": "guides/grill-with-docs.md",
+      "guide": {
+        "overview": "结合项目现有术语和文档逐项确认含糊需求。把已经决定的内容与必须由人确认的边界分开。",
+        "scenarios": [
+          "澄清报名系统的候补和取消条件",
+          "核对新需求与架构决策是否冲突"
+        ],
+        "preparation": [
+          "准备方案草稿及可读的项目文档",
+          "指出已知冲突或容易误解的词",
+          "提供方案草稿及已有项目文档，便于判断前后是否一致。"
+        ],
+        "steps": [
+          {
+            "title": "对齐术语",
+            "body": "先查项目已有定义。"
+          },
+          {
+            "title": "按影响提问",
+            "body": "优先确认会改变实现的边界。"
+          },
+          {
+            "title": "记录决策",
+            "body": "写明已确认规则、来源和待决项。"
+          }
+        ],
+        "example": "结合项目现有报名规则和术语，逐项问清候补、取消和名额释放。每次只问一个关键决定，并最终保存规则清单。",
+        "output": "一份带确认依据与待决事项的需求记录。",
+        "checks": [
+          "核对术语沿用了已有文档的定义",
+          "确认未得到答复的问题仍标为待定"
+        ]
+      }
+    },
+    {
+      "id": "domain-modeling",
+      "title": "梳理业务术语与模型",
+      "category": "dev",
+      "summary": "明确代码里的业务对象、状态和边界，整理成团队可查的定义。",
+      "keywords": [
+        "领域建模",
+        "业务术语",
+        "领域模型",
+        "词汇表",
+        "状态"
+      ],
+      "publisher": "Matt Pocock",
+      "requirements": "提供现有的业务描述或相关代码，便于核对术语含义。",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling",
+      "guidePath": "guides/domain-modeling.md",
+      "guide": {
+        "overview": "将业务名词、关系和变化规则变成团队共用的模型。用真实案例验证名称和约束能否解释不同状态。",
+        "scenarios": [
+          "区分书目、馆藏副本和借阅记录",
+          "梳理活动报名、候补和签到状态"
+        ],
+        "preparation": [
+          "提供业务说明、现有术语和代表性样例",
+          "准备异常场景或团队争议案例",
+          "提供现有的业务描述或相关代码，便于核对术语含义。"
+        ],
+        "steps": [
+          {
+            "title": "提取对象",
+            "body": "区分实体、属性和行为。"
+          },
+          {
+            "title": "画关系",
+            "body": "标出多重关系、责任和状态。"
+          },
+          {
+            "title": "用例回放",
+            "body": "把常见和异常业务放进模型检验。"
+          }
+        ],
+        "example": "给图书借阅建立术语表，区分书目、副本和借阅记录。说明借出、归还和丢失的状态变化，用两个例子核对。",
+        "output": "一份领域术语表及可验证的关系和状态说明。",
+        "checks": [
+          "确认同一个词没有描述两种对象",
+          "用边界案例检查状态转换是否完整"
+        ]
+      }
+    },
+    {
+      "id": "merge-conflict-resolution",
+      "title": "解决 Git 合并冲突",
+      "category": "dev",
+      "summary": "对照冲突两侧的提交意图，合并应保留的行为，再用测试检查结果。",
+      "keywords": [
+        "Git",
+        "合并冲突",
+        "代码冲突",
+        "merge conflict",
+        "rebase",
+        "分支合并"
+      ],
+      "publisher": "MLOps Community",
+      "requirements": "需要能访问 Git 工作区和提交历史。验证合并结果需要项目的测试或可重复运行的检查。",
+      "source": "https://github.com/mlopscommunity/Coding-Agents-Conference-skills/tree/master/skills/merge-conflict-resolution",
+      "guidePath": "guides/merge-conflict-resolution.md",
+      "guide": {
+        "overview": "解决冲突时，先了解两边为什么改同一段代码。Git 冲突标记消失后，还要检查调用参数、配置和业务规则是否互相兼容。",
+        "scenarios": [
+          "合并分支后，同一页面同时出现新的分类和搜索改动",
+          "变基过程中，两个提交对同一个函数的入参有不同修改"
+        ],
+        "preparation": [
+          "先确认当前操作是 merge 还是 rebase，并区分已有的未提交改动",
+          "准备双方提交说明、需求背景和可运行的测试",
+          "需要能访问 Git 工作区和提交历史。验证合并结果需要项目的测试或可重复运行的检查。"
+        ],
+        "steps": [
+          {
+            "title": "盘点冲突",
+            "body": "用 git status 确认当前操作和未合并文件，记录两侧都改了什么。"
+          },
+          {
+            "title": "逐处合并",
+            "body": "对照共同基线及双方改动，按预期行为修改。遇到无法判断的业务决定，明确列出两种结果。"
+          },
+          {
+            "title": "验证并汇报",
+            "body": "确认冲突标记和未合并文件都已清理，再运行相关测试，说明哪些行为得到验证。"
+          }
+        ],
+        "example": "查看当前 Git 冲突，先确认处于 merge 还是 rebase。逐个说明双方修改的意图，保留仍然需要的功能。运行相关测试，把需要我判断的规则单列，等我确认后再完成提交或推送。",
+        "output": "已处理的冲突文件、关键取舍、测试结果和仍需确认的事项。",
+        "checks": [
+          "查看 git status 和 git diff --check，确认冲突状态及残留标记",
+          "沿双方各自的用户路径跑一遍，核实必要行为没有丢失"
+        ]
+      }
+    },
+    {
+      "id": "git-advanced-workflows",
+      "title": "Git 进阶操作与恢复",
+      "category": "dev",
+      "summary": "按目标选择变基、拣选提交、二分排查或历史恢复，操作前后核对状态。",
+      "keywords": [
+        "Git",
+        "Git 进阶",
+        "cherry-pick",
+        "rebase",
+        "bisect",
+        "reflog",
+        "找回提交",
+        "回归定位"
+      ],
+      "publisher": "wshobson",
+      "requirements": "需要访问 Git 完整历史。涉及共享分支、改写历史或推送时，先确认操作范围和协作要求。",
+      "source": "https://github.com/wshobson/agents/tree/main/plugins/developer-essentials/skills/git-advanced-workflows",
+      "guidePath": "guides/git-advanced-workflows.md",
+      "guide": {
+        "overview": "Git 有不同工具处理不同问题。想挑一个修复到另一条分支、定位哪个提交引入回归，或找回移动分支前的提交时，先判断处于哪类情况。",
+        "scenarios": [
+          "用 cherry-pick 把一个修复带到维护分支",
+          "用 bisect 定位最早引入回归的提交，或用 reflog 找回旧提交"
+        ],
+        "preparation": [
+          "准备问题前后的已知提交、目标分支和可复跑的检查",
+          "查看当前分支是否共享、工作区是否干净，并记录起点",
+          "需要访问 Git 完整历史。涉及共享分支、改写历史或推送时，先确认操作范围和协作要求。"
+        ],
+        "steps": [
+          {
+            "title": "界定目标",
+            "body": "确认要拣选、找回、诊断，还是整理历史。"
+          },
+          {
+            "title": "核对前置条件",
+            "body": "检查提交范围、分支关系和验证方法，先用只读命令确认判断。"
+          },
+          {
+            "title": "执行后复核",
+            "body": "按授权执行选定操作，核对新的分支指向和验证结果。"
+          }
+        ],
+        "example": "主分支修好了一个 Bug，要补到维护分支。请先查目标提交依赖哪些改动，说明可否单独 cherry-pick，并给出本地验证方案，等我确认再执行。",
+        "output": "一份带起点、目标提交及验证方式的操作方案或执行记录。",
+        "checks": [
+          "核对目标分支只包含预期提交及必要依赖",
+          "若需修改共享历史，单独复核授权和回退依据"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-datasets",
+      "title": "查看公开数据集",
+      "category": "office",
+      "summary": "查看 Hugging Face 数据集的字段、样例、数据划分和统计。",
+      "keywords": [
+        "数据集",
+        "Dataset",
+        "Dataset Viewer",
+        "样本",
+        "Parquet"
+      ],
+      "aliases": [
+        "HF"
+      ],
+      "publisher": "Hugging Face",
+      "requirements": "需要网络访问。访问受限数据集还需要对应的 Hugging Face 权限。",
+      "source": "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets",
+      "guidePath": "guides/huggingface-datasets.md",
+      "guide": {
+        "overview": "在下载或使用数据集前，先查字段、划分、样例和来源，帮助判断数据是否覆盖要研究的问题。",
+        "scenarios": [
+          "查看公开影评数据训练集和验证集结构",
+          "比较两个文本分类数据集的标签和语言范围"
+        ],
+        "preparation": [
+          "提供数据集名或 Hugging Face 链接，指出所需语言和任务",
+          "说明只查元数据还是需要少量样例",
+          "需要网络访问。访问受限数据集还需要对应的 Hugging Face 权限。"
+        ],
+        "steps": [
+          {
+            "title": "确认版本",
+            "body": "记下仓库名、配置和要看的划分。"
+          },
+          {
+            "title": "检查结构",
+            "body": "查看字段类型、记录数和代表性样例。"
+          },
+          {
+            "title": "记录限制",
+            "body": "注明许可、访问状态和不能确认的覆盖范围。"
+          }
+        ],
+        "example": "查看我给的公开数据集链接，只检查数据卡和少量样例。列出各划分行数、字段类型、标签取值与许可证入口，并标明查不到的内容。",
+        "output": "一份能回到上游页面核查的数据概览。",
+        "checks": [
+          "确认没有把不同配置的统计混用",
+          "打开数据卡核对数据来源和许可描述"
+        ]
+      }
+    },
+    {
+      "id": "huggingface-papers",
+      "title": "查找 AI 论文和项目",
+      "category": "office",
+      "summary": "查询论文的作者、摘要及关联的模型、数据集和项目。",
+      "keywords": [
+        "AI 论文",
+        "论文检索",
+        "arXiv",
+        "论文查找",
+        "研究"
+      ],
+      "aliases": [
+        "HF"
+      ],
+      "publisher": "Hugging Face",
+      "requirements": "查询公开论文需要网络访问；公开论文页面无需登录。",
+      "source": "https://github.com/huggingface/skills/tree/main/skills/huggingface-papers",
+      "guidePath": "guides/huggingface-papers.md",
+      "guide": {
+        "overview": "从论文标题或 arXiv 编号定位摘要、原文与关联项目，适合扩大阅读范围和追查作者实现。",
+        "scenarios": [
+          "寻找一篇论文的官方代码",
+          "为一个课题建立带来源的阅读列表"
+        ],
+        "preparation": [
+          "提供标题、arXiv 编号或研究关键词",
+          "注明要寻找原文、代码、模型还是公开数据",
+          "查询公开论文需要网络访问；公开论文页面无需登录。"
+        ],
+        "steps": [
+          {
+            "title": "核对论文",
+            "body": "比对标题、作者与编号。"
+          },
+          {
+            "title": "追查材料",
+            "body": "检查论文和项目页怎么关联。"
+          },
+          {
+            "title": "列成清单",
+            "body": "标注每个链接的用途及作者关系是否确认。"
+          }
+        ],
+        "example": "根据我提供的 arXiv 编号，查论文题目、作者、原文、代码和模型。把作者项目与第三方复现分开，无法确认的关联标明。",
+        "output": "一张含原文索引和相关项目链接的论文卡。",
+        "checks": [
+          "核对 arXiv 编号与版本是否吻合",
+          "检查标为作者实现的链接是否能追溯到论文或作者"
+        ]
+      }
+    },
+    {
+      "id": "self-improvement",
+      "title": "项目经验与报错记录",
+      "category": "dev",
+      "summary": "把有复用价值的报错、用户纠正和已验证经验整理进项目日志。",
+      "keywords": [
+        "项目经验",
+        "报错记录",
+        "复盘",
+        "排错笔记",
+        ".learnings"
+      ],
+      "aliases": [
+        "个人仓库"
+      ],
+      "publisher": "shencongcong",
+      "upstreamLabel": "pskoett · Self-Improving Agent（轻量改版）",
+      "source": "https://github.com/shencongcong/skills/tree/main/self-improvement",
+      "guidePath": "guides/self-improvement.md",
+      "guide": {
+        "overview": "把值得下次复用的项目经验留在代码旁边。报错条目记录如何复现和验证修复，经验条目记录已确认的项目规则或用户更正，方便同一个问题再次出现时直接查找。",
+        "scenarios": [
+          "修复编译或运行报错后，留下能按关键词查到的排查记录。",
+          "用户明确纠正项目做法后，把新规则记下来，方便后续按同一约定处理。"
+        ],
+        "preparation": [
+          "在 Codex 中打开对应项目，准备报错摘要、复现条件和已确认的验证结果。",
+          "写入前去掉日志里的令牌、账号信息和个人数据。"
+        ],
+        "steps": [
+          {
+            "title": "判断记录类型",
+            "body": "报错及修复写入 .learnings/ERRORS.md，用户纠正或已确认的项目经验写入 .learnings/LEARNINGS.md。"
+          },
+          {
+            "title": "先查项目里的旧条目",
+            "body": "用报错关键词和功能名查找类似记录。已有条目时补充新的证据和验证结果。"
+          },
+          {
+            "title": "用可复现的方式写下结论",
+            "body": "简要记录症状、触发条件、确认过的原因和验证动作。信息不足的部分标记为待核对。"
+          }
+        ],
+        "example": "用 self-improvement 把刚解决的本地构建报错记到当前项目。先查 .learnings/ERRORS.md 里有无同类记录，再补上报错摘要、复现步骤、修复后实际执行的检查和结果。删掉日志里的敏感值，最后告诉我写到哪一段。",
+        "output": "一条能在当前项目中查回的经验记录，包含复现条件和验证结果。",
+        "checks": [
+          "用报错关键词搜索，确认能找到记录并看懂如何复现。",
+          "确认记录保留了实际验证结果，敏感值已删除。"
+        ]
+      }
+    },
+    {
+      "id": "playwright-cli",
+      "title": "Playwright 网页自动化",
+      "category": "dev",
+      "summary": "操作浏览器复现网页交互，记录页面结果、截图和测试步骤。",
+      "keywords": [
+        "Playwright",
+        "浏览器自动化",
+        "网页测试",
+        "截图",
+        "回归测试"
+      ],
+      "aliases": [
+        "个人仓库"
+      ],
+      "publisher": "shencongcong",
+      "upstreamLabel": "Microsoft · Playwright CLI",
+      "source": "https://github.com/shencongcong/skills/tree/main/playwright-cli",
+      "guidePath": "guides/playwright-cli.md",
+      "guide": {
+        "overview": "用 Playwright CLI 对自己维护的网页做交互检查。先明确页面、输入和预期结果，再用浏览器实际走一遍，留下可复核的步骤、截图或测试结果。",
+        "scenarios": [
+          "在本地页面验证搜索、表单提示和菜单切换。",
+          "复现手机宽度下的布局问题，保存修改前后的截图。"
+        ],
+        "preparation": [
+          "准备 Playwright CLI 和受支持的浏览器，并启动待检查的本地页面。",
+          "提供页面地址、期望行为和模拟数据。涉及表单时，明确检查到哪一步为止。"
+        ],
+        "steps": [
+          {
+            "title": "打开页面并确认初始状态",
+            "body": "打开指定地址，核对页面标题、关键按钮和输入框是否出现。"
+          },
+          {
+            "title": "按顺序复现操作",
+            "body": "使用给定的模拟数据操作页面，每一步记录看到的结果。测试窄屏时同时记下视口宽度。"
+          },
+          {
+            "title": "保存可复核的结果",
+            "body": "给关键画面截图，记录操作前后的差异。需要重复验证时，再把稳定的步骤写成测试。"
+          }
+        ],
+        "example": "用 Playwright CLI 打开我本地的活动报名页，把视口设为 375 像素宽。检查页面有没有横向溢出，验证未填姓名时能否看到提示，然后用模拟姓名填表，停在预览页。保存两张关键截图并记下复现步骤。",
+        "output": "一份含操作步骤、实际结果和关键截图的网页检查记录。",
+        "checks": [
+          "按记录再走一遍，确认结果能复现。",
+          "核对截图对应正确页面和视口宽度，标清遇到问题的步骤。"
+        ]
+      }
+    },
+    {
+      "id": "skill-installer",
+      "title": "Codex 技能安装助手",
+      "category": "dev",
+      "summary": "列出可安装的 Skills，按名称或 GitHub 目录安装指定技能。",
+      "keywords": [
+        "Codex 安装",
+        "安装技能",
+        "安装 Skill",
+        "精选目录",
+        "GitHub 安装"
+      ],
+      "aliases": [
+        "个人仓库"
+      ],
+      "publisher": "shencongcong",
+      "upstreamLabel": "OpenAI · Codex 内置 Skill",
+      "source": "https://github.com/shencongcong/skills/tree/main/skill-installer",
+      "guidePath": "guides/skill-installer.md",
+      "guide": {
+        "overview": "用于在 Codex 中发现和安装 Skill。可以先查看官方精选目录，也可以给出具体的 GitHub 仓库和目录。安装前核对名称、来源和已有条目，安装后验证 Codex 能找到它。",
+        "scenarios": [
+          "查看 OpenAI 精选目录里有哪些技能已经安装。",
+          "从你确认的 GitHub 源安装一个指定 Skill。"
+        ],
+        "preparation": [
+          "使用支持 Skills 的 Codex 环境，确认可以访问目标 GitHub 仓库。",
+          "安装第三方 Skill 前，先核对仓库作者、对应目录和使用说明。"
+        ],
+        "steps": [
+          {
+            "title": "定位目标",
+            "body": "说清楚是查看精选清单，还是安装你选中的项目。指定仓库时给出含 SKILL.md 的目录。"
+          },
+          {
+            "title": "核对安装状态",
+            "body": "确认显示的来源和技能名称正确。如果目标已经存在，先查看现有版本，再决定是否更新。"
+          },
+          {
+            "title": "安装并验证",
+            "body": "确认目标后安装。重新启动 Codex，使它重新加载技能，再用一个简单请求验证。"
+          }
+        ],
+        "example": "用 skill-installer 列出 OpenAI 精选目录里的可安装技能，并标出已安装的条目。帮我定位 jupyter-notebook，说明它来自哪个目录，等我确认后再安装。",
+        "output": "一份标明安装状态的清单，以及选中技能的来源和安装结果。",
+        "checks": [
+          "确认实际安装的是选中的技能名称和仓库路径。",
+          "重新启动 Codex 后，检查该技能是否可被识别。"
+        ]
+      }
+    },
+    {
+      "id": "wechat-draft",
+      "title": "微信公众号草稿保存",
+      "category": "writing",
+      "summary": "将已有文章和封面存入指定公众号的草稿箱，并读回核对。",
+      "keywords": [
+        "公众号草稿",
+        "草稿箱",
+        "存草稿",
+        "公众号文章",
+        "封面"
+      ],
+      "aliases": [
+        "个人仓库"
+      ],
+      "publisher": "shencongcong",
+      "upstreamLabel": "shencongcong · 自建 Skill",
+      "source": "https://github.com/shencongcong/skills/tree/main/wechat-draft",
+      "guidePath": "guides/wechat-draft.md",
+      "guide": {
+        "overview": "把已经写好的文章与封面存到你指定的微信公众号草稿箱。保存前先确认账号，保存后读回比对标题、正文和封面，适合有多个公众号或需要复核的工作流。",
+        "scenarios": [
+          "把已编辑完成的文章和封面存入指定公众号草稿箱。",
+          "重新检查已有草稿是否保存成功，避免重复创建。"
+        ],
+        "preparation": [
+          "准备定稿文章、封面文件和明确的目标公众号。",
+          "确认工作台或公众号连接已授权，并能核实目标账号及 AppID。"
+        ],
+        "steps": [
+          {
+            "title": "确认草稿与账号",
+            "body": "先核对文章标题、正文和封面，再比对授权列表中的公众号与 AppID。"
+          },
+          {
+            "title": "保存到草稿箱",
+            "body": "用已授权的入口保存草稿。遇到超时或结果不明时，先查草稿箱里是否已经存在同一稿件。"
+          },
+          {
+            "title": "读回核对内容",
+            "body": "打开已保存草稿，检查标题、首尾段落、图片和封面，并确认它属于目标公众号。"
+          }
+        ],
+        "example": "用 wechat-draft 把我提供的这篇文章和封面存入我指定的公众号草稿箱。保存前先核对账号和 AppID，保存后读回并核对标题、正文和封面。请停在草稿状态。",
+        "output": "一份存入指定公众号并已核对标题、正文、封面的草稿。",
+        "checks": [
+          "确认草稿对应正确公众号，标题和封面与交付稿一致。",
+          "核对草稿图片和正文首尾，确认草稿箱里没有重复条目。"
+        ]
+      }
+    },
+    {
+      "id": "universal-file-converter",
+      "title": "万能文件转换",
+      "category": "office",
+      "summary": "把 PDF 页面导出为图片，批量拆合文件，或转换常用数据格式。",
+      "keywords": [
+        "文件转换",
+        "批量转格式",
+        "PDF转图片",
+        "PDF 转 PNG",
+        "合并 PDF",
+        "CSV",
+        "JSON"
+      ],
+      "aliases": [
+        "个人仓库"
+      ],
+      "publisher": "shencongcong",
+      "upstreamLabel": "ReadyKit · SkillHub 发布版",
+      "source": "https://github.com/shencongcong/skills/tree/main/universal-file-converter",
+      "guidePath": "guides/universal-file-converter.md",
+      "guide": {
+        "overview": "适合在本地批量转换常见文件，例如把 PDF 页面导出为图片、拆合 PDF，或在 CSV 和 JSON 之间转换。Office 文档的内容提取与保留原版式的转换是不同任务，选操作前先看仓库的支持矩阵。",
+        "scenarios": [
+          "把 PDF 的指定页面导出为 PNG，发给别人逐页查看。",
+          "合并多份 PDF，或把一批结构化文件转成统一格式。"
+        ],
+        "preparation": [
+          "准备输入文件、目标格式、页码或文件顺序，以及输出目录。",
+          "先核对上游支持矩阵。根据任务，可能需要 PyMuPDF、Pillow 等依赖。"
+        ],
+        "steps": [
+          {
+            "title": "先确定转换目标",
+            "body": "写清希望保留页面外观还是提取可编辑内容，再指定目标格式、范围和输出命名规则。"
+          },
+          {
+            "title": "先转换一个样本",
+            "body": "挑一页或一个文件试跑，检查方向、清晰度和输出路径，再处理剩余文件。"
+          },
+          {
+            "title": "检查批量结果",
+            "body": "核对输出数量和顺序。如果本次批量流程生成了 converted_report.csv，用它查看成功、失败和待重试的文件。"
+          }
+        ],
+        "example": "用 universal-file-converter 把 report.pdf 的第 1–3 页分别转成 PNG，存到新文件夹，按 report-01.png、report-02.png、report-03.png 命名。请保留原 PDF，完成后逐张检查方向和页码。",
+        "output": "三张按页码排列的 PNG，附转换结果和异常说明。",
+        "checks": [
+          "确认文件数量与请求的页数一致，图片顺序和方向正确。",
+          "打开文件抽查图像清晰度，并确认源文件仍可打开。"
+        ]
+      }
+    }
+  ]
+}
